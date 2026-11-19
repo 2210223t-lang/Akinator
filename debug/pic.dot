@@ -1,0 +1,8 @@
+digraph {
+  graph [ rankdir=TB ];
+  n0 [shape=ellipse, label="He is a man?"]
+  n0 -> n1 [ color = "#05ee5a", label="yup"];
+  n1 [shape=box, label="Vitalya"]
+  n0 -> n2 [ color = "#ee0595", label="nope"];
+  n2 [shape=box, label="Poltorashka"]
+}

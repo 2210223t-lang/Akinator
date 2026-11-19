@@ -1,0 +1,81 @@
+#include <stdio.h>
+#include <assert.h>
+#include <string.h>
+
+#include "../akin_config.h"
+#include "../debug/debug_utility.h"
+#include "../convert/read.h"
+#include "../convert/write.h"
+#include "terminal.h"
+#include "speak.h"
+#include "akinator.h"
+#include "compare.h"
+#include "change.h"
+#include "../debug/dump.h"
+
+
+
+int
+Terminal ( int argc, char** argv )
+{
+    if ( argc > 2 )
+    {
+        if ( !strcmp( "-voicemode", argv[ 1 ] ) )
+            if ( open_channel( argv[ 2 ] ) == voiceNotFound )
+                printf( "Cannot find voice specified. Running program with common voice.\n" );
+
+    return VOICE_CHANGE;
+    }
+
+    return NO_VOICE_CHANGE;
+}
+
+
+int
+run_prog ( int argc, char** argv )
+{
+    logger_open();
+    //------------Reading from data-base--------------
+    tree_man data = read_src();
+
+    check( data.status - Failure, "Failed to read from src-file. Data-base corruption " );
+
+    //-----------------Setup------------------
+    Terminal( argc, argv );
+
+    speak( INTRO_AKIN, strlen( INTRO_AKIN ) );
+    speak(  FUNC_AKIN, strlen(  FUNC_AKIN ) );
+
+    char d = 0;
+
+    while ( scanf( " %c", &d ) == 1 && ( d == '1' || d == '2' || d == '3' || d == '4' ) )
+    {
+        switch ( d )
+        {
+            case '1':
+                akinator( &data );
+                break;
+
+            case '2':
+                handle_leaves_cmp( &data );
+                break;
+
+            case '3':
+                handle_changes( &data );
+                break;
+
+            case '4':
+                dump_graph( &data );
+                break;
+
+            default:
+                return Failure;
+                break;
+        }
+        speak( NEW_LOOP_TERM, strlen( NEW_LOOP_TERM ) );
+    }
+
+    speak( BYE_BYE_BAY, strlen( BYE_BYE_BAY ) );
+    logger_close();
+    return Success;
+}
