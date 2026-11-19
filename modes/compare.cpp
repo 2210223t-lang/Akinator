@@ -119,7 +119,6 @@ sayNspeak_dependencies ( char** diff, char** simi, size_t diff_count, size_t sim
             speak( *( simi + j ), my_strlen( *( simi + j ) ) );
         else
             print_my( *( simi + j ), my_strlen( *( simi + j ) ) );
-
 }
 
 
