@@ -1,5 +1,6 @@
 #include <stdlib.h>
 #include <assert.h>
+#include <stdio.h>
 
 
 
@@ -14,4 +15,12 @@ my_strlen ( const char* temp )
         count++;
 
     return count;
+}
+
+
+void
+skip_line ( void )
+{
+    int ch = 0;
+    while ( ( ch = getchar() ) != '\n' && ch != EOF ) {}
 }

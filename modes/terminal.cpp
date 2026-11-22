@@ -24,32 +24,53 @@ Terminal ( int argc, char** argv )
             if ( open_channel( argv[ 2 ] ) == voiceNotFound )
                 printf( "Cannot find voice specified. Running program with common voice.\n" );
 
-    return VOICE_CHANGE;
+        return VOICE_CHANGE;
     }
-
     return NO_VOICE_CHANGE;
+}
+
+
+static void
+exit_prog ( tree_man* data )
+{
+    assert( data );
+
+    write_save( data );
+
+    if ( data->tree )
+        free( data->tree );
+
+    if ( data->tree_mmu.was_used )
+    {
+        for ( int i = 0; i < data->tree_mmu.capacity; i++ )
+        {
+            free( data->tree_mmu.areas[ i ].zone );
+            free( data->tree_mmu.areas[ i ].array );
+        }
+        free( data->tree_mmu.areas );
+    }
 }
 
 
 int
 run_prog ( int argc, char** argv )
 {
+    //-----------------Setup + intro------------------
     logger_open();
-    //------------Reading from data-base--------------
-    tree_man data = read_src();
-
-    check( data.status - Failure, "Failed to read from src-file. Data-base corruption " );
-
-    //-----------------Setup------------------
     Terminal( argc, argv );
 
     speak( INTRO_AKIN, strlen( INTRO_AKIN ) );
     speak(  FUNC_AKIN, strlen(  FUNC_AKIN ) );
 
-    char d = 0;
+    //------------Reading from data-base--------------
+    tree_man data = read_src( 0 );
 
+    char d = 0;
     while ( scanf( " %c", &d ) == 1 && ( d == '1' || d == '2' || d == '3' || d == '4' ) )
     {
+
+    check( data.status - Failure, "Failed to read from src-file. Data-base corruption " );
+
         switch ( d )
         {
             case '1':
@@ -62,6 +83,9 @@ run_prog ( int argc, char** argv )
 
             case '3':
                 handle_changes( &data );
+                exit_prog( &data );
+                read_src( &data );
+                check( data.status - Failure, "Failed to reread from src-file. Data-base corruption " );
                 break;
 
             case '4':
@@ -75,6 +99,7 @@ run_prog ( int argc, char** argv )
         speak( NEW_LOOP_TERM, strlen( NEW_LOOP_TERM ) );
     }
 
+    exit_prog( &data );
     speak( BYE_BYE_BAY, strlen( BYE_BYE_BAY ) );
     logger_close();
     return Success;

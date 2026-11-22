@@ -1,15 +1,17 @@
 #include <assert.h>
+#include <cstdio>
 #include <math.h>
 #include <string.h>
 
 #include "../akin_config.h"
-// #include "mode_utility.h"
-// #include "../debug/debug_utility.h"
+#include "mode_utility.h"
+#include "../debug/debug_utility.h"
 #include "speak.h"
+#include "mmu.h"
 
 
-char plug_txt[ MAX_ANSW_SIZE ] = NO_VARIANT_MENT;
-node plug = { .sentence_size = strlen( NO_VARIANT_MENT ), .sentence = plug_txt };
+char plug_txt[ MAX_ANSW_SIZE ] = PLUG_TEXT;
+node* plug = 0;
 
 
 
@@ -19,21 +21,22 @@ find_leave ( node* curr, char* example, size_t ex_size )
     assert( curr );
     assert( example );
 
-    node* temp = 0;
+    node* temp = {};
 
-    if ( !strncmp( example, curr->sentence, fmin( ex_size, curr->sentence_size ) ) && curr->yup && curr->nope )
+    if ( !strncmp( example, curr->sentence, fmin( ex_size, curr->sentence_size ) ) )
         return curr;
 
-    temp = find_leave( curr->yup, example, ex_size );
+    if ( curr->yup && ( temp = find_leave( curr->yup, example, ex_size ) ) )
+        return temp;
 
-    if ( !temp )
-        temp = find_leave( curr->nope, example, ex_size );
+    if ( curr->nope && ( temp = find_leave( curr->nope, example, ex_size ) ) )
+        return temp;
 
-    return temp;
+    return 0;
 }
 
 
-static void
+static int
 choose_sequence ( node* backup, node* new_elem )
 {
     assert( backup );
@@ -42,12 +45,14 @@ choose_sequence ( node* backup, node* new_elem )
     char sent[ MAX_ANSW_SIZE ] = "";
 
     speak( SEQUENCE_ASK, strlen( SEQUENCE_ASK ) );
-    scanf( "%s", sent );
+    check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
 
     if ( !strcmp( sent, "yup" ) || !strcmp( sent, "yes" ) )
         new_elem->yup = backup;
     else
         new_elem->nope = backup;
+
+    return Success;
 }
 
 
@@ -66,7 +71,8 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
         else
             prev->nope = new_elem;
 
-        *new_elem = { .sentence_size = strlen( plug_txt ), .sentence = plug_txt };
+        new_elem->yup = plug;
+        new_elem->nope = plug;
     }
     else
     {
@@ -81,21 +87,21 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
             prev->nope = new_elem;
         }
 
-        new_elem->yup = &plug;
-        new_elem->nope = &plug;
+        new_elem->yup = plug;
+        new_elem->nope = plug;
 
-        if ( strncmp( backup->sentence, plug_txt, fmin( backup->sentence_size, strlen( plug_txt ) ) ) )
-            choose_sequence( backup, new_elem );
+        choose_sequence( backup, new_elem );
     }
 
 }
 
 
 static int//FIXME add normal mmu
-integrate_node ( node* prev, node* new_elem )
+integrate_node ( node* prev, node* new_elem, tree_man* data )
 {
     assert( prev );
     assert( new_elem );
+    assert( data );
 
     bool keep_going = true;
     char sent[ MAX_ANSW_SIZE ] = "";
@@ -103,30 +109,33 @@ integrate_node ( node* prev, node* new_elem )
     bool is_yup = false;
 
     speak( CHANGING_OPTION, strlen( CHANGING_OPTION ) );
-    scanf( "%s", sent );
 
     while ( keep_going )
     {
+        check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
         if ( !strcmp( sent, "leave" ) )
         {
             is_leave = true;
             keep_going = false;
+            data->amount += 2;
         }
         else if ( !strcmp( sent, "node" ) )
         {
+            data->amount += 2;
             is_leave = false;
             keep_going = false;
         }
         else if ( !strcmp( sent, "e" ) )
-        {
             return Success;
-        }
         else
             speak( CHG_TRY_AGAIN, strlen( CHG_TRY_AGAIN ) );
     }
 
     speak( CHANGING_OPTION, strlen( CHANGING_OPTION ) );
-    scanf( "%s", sent );
+    check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
+
+    if ( !strcmp( "yup", sent ) || !strcmp( "yes", sent ) )
+        is_yup = true;
 
     fill_node( prev, new_elem, is_yup, is_leave );
 
@@ -143,24 +152,26 @@ proceed_addition ( char* to_add, char* add_aft, tree_man* tree )
 
     char sent[ MAX_ANSW_SIZE ] = "";
     bool keep_going = true;
-    node new_elem = {};//FIXME add normal mmu
+    node* new_elem = locate_mmu_node( tree );
     bool is_leave = true;
 
-
-    if ( !find_leave( tree->tree, to_add, strlen( to_add ) ) )
+    if ( find_leave( tree->tree, to_add, strlen( to_add ) ) )
     {
         speak( EXISTING_OPTION, strlen( EXISTING_OPTION ) );
         return Failure;
     }
 
+    new_elem->sentence = to_add;
+    new_elem->sentence_size = strlen( to_add );
+    $db
     node* temp = find_leave( tree->tree, add_aft, strlen( add_aft ) );
     if ( !temp )
     {
-        speak( NO_MENTIONED_OPION, strlen( NO_MENTIONED_OPION ) );
+        speak( NO_MENTIONED_OPTION, strlen( NO_MENTIONED_OPTION ) );
         return Failure;
     }
 
-    return integrate_node( temp, &new_elem );
+    return integrate_node( temp, new_elem, tree );
 }
 
 
@@ -170,23 +181,35 @@ handle_changes ( tree_man* tree )
     assert( tree );
 
     char sent[ MAX_ANSW_SIZE ] = "yup";
-    int ext_stat = 0;
+    int ext_stat = ( tree->tree_mmu.was_used )? true : init_mmu( tree );
+    check( ext_stat - Failure, FAILURE_DETECTED );
+
+    plug = locate_mmu_node( tree );
+    plug->sentence = locate_mmu_str( tree, plug_txt );
+    plug->sentence_size = strlen( plug_txt );
 
     char tmp_to_add[ MAX_ANSW_SIZE ] = "";
     printf( "Enter sentence to add: " );
-    scanf( "%s", tmp_to_add );
-    char* to_add = strdup( tmp_to_add );
+    skip_line();
+    check( fgets( tmp_to_add, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
+    tmp_to_add[ strcspn( tmp_to_add, "\n" ) ] = '\0';
+
+    char* to_add = locate_mmu_str( tree, tmp_to_add );
+    check( to_add, "Failure: can't locate sentence in memory " );
 
     char add_aft[ MAX_ANSW_SIZE ] = "";
-    printf( "Enter sentence which after to add" );
-    scanf( "%s", add_aft );
+    printf( "Enter sentence which after to add: " );
+    check( fgets( add_aft, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
+    add_aft[ strcspn( add_aft, "\n" ) ] = '\0';
 
-    while ( !strcmp( sent, "yup" ) || !strcmp( "yes", sent ) )
+    while ( !strncmp( sent, "yup", 3 ) || !strncmp( "yes", sent, 3 ) )
     {
         ext_stat = proceed_addition( to_add, add_aft, tree );
 
-        speak( REPEATE_CHN, strlen( REPEATE_CHN ) );
-        scanf( "%s", sent );
+        speak( REPEAT_CHN, strlen( REPEAT_CHN ) );
+        printf( "Enter decision: " );
+        check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
     }
+
     return ext_stat;
 }

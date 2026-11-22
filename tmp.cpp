@@ -12,7 +12,7 @@ main()
     int count = 3;
     write( desc, &count, sizeof( int ) );
 
-    char q[ 100 ] = "He is a man?";
+    char q[ 100 ] = "It is a human?";
     unsigned char q1 = 128 + strlen( q );
     write( desc, &q1, sizeof( q1 ) );
     write( desc, q, strlen( q ) );

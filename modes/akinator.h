@@ -3,5 +3,5 @@
 #include "../akin_config.h"
 
 
-void
+int
 akinator ( tree_man* tree );

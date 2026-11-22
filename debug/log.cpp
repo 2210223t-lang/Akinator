@@ -43,7 +43,7 @@ printlg ( const char* text, ... )
 void
 logger_close ( void )
 {
-    // printlg( "<\\pre>" );
+    printlg( "</pre>" );
 
     if ( logger_stream != stderr )
         fclose( logger_stream );

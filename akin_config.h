@@ -24,6 +24,22 @@ node
     node*            nope;
 };
 
+struct
+memory_area
+{
+    node* array;
+    char* zone;
+    size_t size_zone;
+    size_t size_arr;
+};
+
+struct
+mmu
+{
+    memory_area* areas;
+    size_t capacity;
+    bool was_used;
+};
 
 struct
 tree_man
@@ -33,4 +49,5 @@ tree_man
     size_t byn_size;
     int status;
     int amount;
+    mmu tree_mmu;
 };

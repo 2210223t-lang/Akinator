@@ -11,8 +11,8 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<ellipse fill="none" stroke="black" cx="70.88" cy="-106.5" rx="60.05" ry="18"/>
-<text xml:space="preserve" text-anchor="middle" x="70.88" y="-101.45" font-family="Times,serif" font-size="14.00">He is a man?</text>
+<ellipse fill="none" stroke="black" cx="70.88" cy="-106.5" rx="64.15" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="70.88" y="-101.45" font-family="Times,serif" font-size="14.00">It is a human?</text>
 </g>
 <!-- n1 -->
 <g id="node2" class="node">

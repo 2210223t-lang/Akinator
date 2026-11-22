@@ -5,6 +5,7 @@
 
 #include "../akin_config.h"
 #include "speak.h"
+#include "../debug/debug_utility.h"
 
 
 
@@ -18,61 +19,63 @@ print_my ( const char* sent, size_t size )
 }
 
 
-void
+static int
 guess ( tree_man* tree )
 {
     assert( tree );
 
     struct node* curr = tree->tree;
-    char answ[ MAX_ANSW_SIZE ] = "";
+    char sent[ MAX_ANSW_SIZE ] = "";
 
     while ( curr->nope || curr->yup )
     {
         speak( curr->sentence, curr->sentence_size );
 
-        scanf( "%s", answ );
+        check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
 
-        if ( !strcmp( answ, "yup" ) || !strcmp( answ, "yes" ) )
+        if ( !strcmp( sent, "yup" ) || !strcmp( sent, "yes" ) )
             curr = curr->yup;
 
-        else if ( !strcmp( answ, "nope" ) || !strcmp( answ, "no" ) )
+        else if ( !strcmp( sent, "nope" ) || !strcmp( sent, "no" ) )
             curr = curr->nope;
     }
 
-    if ( !strcmp( curr->sentence, "No variants" ) )
+    if ( !strcmp( curr->sentence, PLUG_TEXT ) )
     {
         speak( NO_VARIANT_AKIN, strlen( NO_VARIANT_AKIN ) );
-        scanf( "%s", answ );
+        check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
 
-        if ( !strcmp( answ, "yup" ) || !strcmp( answ, "yes" ) )
+        if ( !strcmp( sent, "yup" ) || !strcmp( sent, "yes" ) )
         {
             printf( "Enter new answer: " );
-            scanf( "%s", answ );
-            curr->sentence = answ;
-            curr->sentence_size = strlen( answ );
+            check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
 
-            return ;
+            curr->sentence = sent;
+            curr->sentence_size = strlen( sent );
+
+            return Success;
         }
     }
     speak( curr->sentence, curr->sentence_size );
     //TODO add asking about satisfied r not user with answer
+    return Success;
 }
 
 
-void
+int
 akinator ( tree_man* tree )
 {
     assert( tree );
 
-    char answ[ MAX_ANSW_SIZE ] = "yes";
+    char sent[ MAX_ANSW_SIZE ] = "yes";
 
-    while ( !strcmp( answ, "yup" ) || !strcmp( answ, "yes" ) )
+    while ( !strcmp( sent, "yup" ) || !strcmp( sent, "yes" ) )
     {
-        guess( tree );
+        check( Failure - guess( tree ), "Failure: guessing mode incorrect exit, can't proceed working" );
 
         speak( AKIN_END, strlen( AKIN_END ) );
 
-        scanf( "%s", answ );
+        check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
     }
-
+    return Success;
 }

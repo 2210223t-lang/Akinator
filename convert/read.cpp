@@ -8,7 +8,7 @@
 #include <sys/stat.h>
 #include <assert.h>
 
-#include "../debug/log.h"
+// #include "../debug/log.h"
 #include "../akin_config.h"
 #include "../debug/debug_utility.h"
 
@@ -73,7 +73,7 @@ read_elem ( char* data, int* offset, node* cell, int cell_offset )
 
 
 tree_man
-read_src ( void )
+read_src ( tree_man* src )
 {
     //----------Initialization------------
     int offset = SIGNATURE_SIZE;
@@ -99,5 +99,7 @@ read_src ( void )
 
     close( desc );
 
+    if ( src )
+        *src = { .tree = tree, .byn = data, .byn_size = byn_size, .status = Success, .amount = size };
     return { .tree = tree, .byn = data, .byn_size = byn_size, .status = Success, .amount = size };
 }

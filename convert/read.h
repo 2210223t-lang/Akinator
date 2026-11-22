@@ -4,4 +4,4 @@
 
 
 tree_man
-read_src ( void );
+read_src ( tree_man* src );
