@@ -40,7 +40,7 @@ exit_prog ( tree_man* data )
     if ( data->tree )
         free( data->tree );
 
-    if ( data->tree_mmu.was_used )
+    if ( data->tree_mmu.areas )
     {
         for ( int i = 0; i < data->tree_mmu.capacity; i++ )
         {
@@ -74,7 +74,7 @@ run_prog ( int argc, char** argv )
         switch ( d )
         {
             case '1':
-                akinator( &data );
+                check( akinator( &data ) - Failure, "Can't proceed working" );
                 if ( data.tree_mmu.was_used )
                 {
                     exit_prog( &data );
@@ -87,7 +87,7 @@ run_prog ( int argc, char** argv )
                 break;
 
             case '3':
-                handle_changes( &data );
+                check( handle_changes( &data ) - Failure, "Can't proceed working" );
                 exit_prog( &data );
                 read_src( &data );
                 check( data.status - Failure, "Failed to reread from src-file. Data-base corruption " );

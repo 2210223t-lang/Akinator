@@ -23,7 +23,7 @@ find_leave ( node* curr, char* example, size_t ex_size )
 
     node* temp = {};
 
-    if ( !strncmp( example, curr->sentence, fmin( ex_size, curr->sentence_size ) ) )
+    if ( !strncmp( example, curr->sentence, fmin( ex_size, curr->sentence_size ) ) && ex_size == curr->sentence_size )
         return curr;
 
     if ( curr->yup && ( temp = find_leave( curr->yup, example, ex_size ) ) )
@@ -56,7 +56,7 @@ choose_sequence ( node* backup, node* new_elem )
 }
 
 
-static void
+static int
 fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
 {
     assert( prev );
@@ -90,9 +90,10 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
         new_elem->yup = plug;
         new_elem->nope = plug;
 
-        choose_sequence( backup, new_elem );
+        check( choose_sequence( backup, new_elem ) -  Failure, "" );
     }
 
+    return Success;
 }
 
 
@@ -135,7 +136,7 @@ integrate_node ( node* prev, node* new_elem, tree_man* data )
     if ( !strcmp( "yup", sent ) || !strcmp( "yes", sent ) )
         is_yup = true;
 
-    fill_node( prev, new_elem, is_yup, is_leave );
+    check( fill_node( prev, new_elem, is_yup, is_leave ) - Failure, "Failure: can't fill new node" );
 
     if ( !is_leave )
         data->amount += 2;
@@ -186,31 +187,34 @@ handle_changes ( tree_man* tree )
     assert( tree );
 
     char sent[ MAX_ANSW_SIZE ] = "yup";
-    int ext_stat = ( tree->tree_mmu.was_used )? true : init_mmu( tree );
+    int ext_stat = ( tree->tree_mmu.areas )? true : init_mmu( tree );
     check( ext_stat - Failure, FAILURE_DETECTED );
 
     plug = locate_mmu_node( tree );
     plug->sentence = locate_mmu_str( tree, plug_txt );
     plug->sentence_size = strlen( plug_txt );
 
-    char tmp_to_add[ MAX_ANSW_SIZE ] = "";
-    printf( "Enter sentence to add: " );
-    skip_line();
-    check( fgets( tmp_to_add, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
-    tmp_to_add[ strcspn( tmp_to_add, "\n" ) ] = '\0';
-
-    char* to_add = locate_mmu_str( tree, tmp_to_add );
-    check( to_add, "Failure: can't locate sentence in memory " );
-
-    char add_aft[ MAX_ANSW_SIZE ] = "";
-    printf( "Enter sentence which after to add: " );
-    check( fgets( add_aft, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
-    add_aft[ strcspn( add_aft, "\n" ) ] = '\0';
-
     while ( !strncmp( sent, "yup", 3 ) || !strncmp( "yes", sent, 3 ) )
     {
+        //-------------What to add------------
+        char tmp_to_add[ MAX_ANSW_SIZE ] = "";
+        printf( "Enter sentence to add: " );
+        skip_line();
+        check( fgets( tmp_to_add, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
+        tmp_to_add[ strcspn( tmp_to_add, "\n" ) ] = '\0';
+
+        char* to_add = locate_mmu_str( tree, tmp_to_add );
+        check( to_add, "Failure: can't locate sentence in memory " );
+
+        //-------------What to add after----------
+        char add_aft[ MAX_ANSW_SIZE ] = "";
+        printf( "Enter sentence which after to add: " );
+        check( fgets( add_aft, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
+        add_aft[ strcspn( add_aft, "\n" ) ] = '\0';
+
         check( Failure - proceed_addition( to_add, add_aft, tree ), "Failure detected" );
 
+        //-------------Loop condition------------
         speak( REPEAT_CHN, strlen( REPEAT_CHN ) );
         printf( "Enter decision: " );
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );

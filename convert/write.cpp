@@ -17,7 +17,6 @@ static char filename[ PATH_MAX ] = "convert/akin.byn";
 static void
 write_tree ( node* node, int fd )
 {
-    assert( node );
 
     unsigned char metadata = 0;
 

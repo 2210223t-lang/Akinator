@@ -10,6 +10,8 @@ int
 init_mmu ( tree_man* data )
 {
     assert( data );
+    if ( data->tree_mmu.areas )
+        return Failure;
 
     data->tree_mmu.capacity = 1;
 

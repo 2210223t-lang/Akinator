@@ -59,7 +59,7 @@ find_leave ( node* curr, const char* leave, stack* stk )
 
 
     if ( !status )
-        status = stack_pop( stk );
+        stack_pop( stk );
 
     return status;
 
@@ -197,7 +197,7 @@ handle_leaves_cmp ( tree_man* tree )
     char leave2 [ MAX_ANSW_SIZE ] = "";
     char sentence [ MAX_ANSW_SIZE ] = "yup";
 
-    while ( !strcmp( sentence, "yup" ) || !strcmp( sentence, "nope" ) )
+    while ( !strcmp( sentence, "yup" ) || !strcmp( sentence, "нуы" ) )
     {
         printf( "Type 1st leave: " );
         scanf( "%127s", leave1 );
