@@ -94,3 +94,21 @@ locate_mmu_node ( tree_man* data )
 
     return 0;
 }
+
+
+void
+destr_mmu ( tree_man* tree )
+{
+    assert( tree );
+
+    if ( tree->tree_mmu.was_used )
+    {
+        for ( int i = 0; i < tree->tree_mmu.capacity; i++ )
+        {
+            free( tree->tree_mmu.areas[ i ].array );
+            free( tree->tree_mmu.areas[ i ].zone );
+        }
+        free( tree->tree_mmu.areas );
+    }
+    tree->tree_mmu = { .was_used = false };
+}

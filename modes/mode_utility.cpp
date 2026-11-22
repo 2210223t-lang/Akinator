@@ -11,7 +11,7 @@ my_strlen ( const char* temp )
 
     size_t count = 0;
 
-    while ( *( temp + count ) || *( temp + count ) != '?' )
+    while ( *( temp + count ) && *( temp + count ) != '?' )
         count++;
 
     return count;

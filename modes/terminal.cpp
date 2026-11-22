@@ -75,6 +75,11 @@ run_prog ( int argc, char** argv )
         {
             case '1':
                 akinator( &data );
+                if ( data.tree_mmu.was_used )
+                {
+                    exit_prog( &data );
+                    read_src( &data );
+                }
                 break;
 
             case '2':

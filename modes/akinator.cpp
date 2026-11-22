@@ -6,6 +6,7 @@
 #include "../akin_config.h"
 #include "speak.h"
 #include "../debug/debug_utility.h"
+#include "mmu.h"
 
 
 
@@ -50,7 +51,7 @@ guess ( tree_man* tree )
             printf( "Enter new answer: " );
             check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
 
-            curr->sentence = sent;
+            curr->sentence = locate_mmu_str( tree, sent );
             curr->sentence_size = strlen( sent );
 
             return Success;
@@ -66,6 +67,8 @@ int
 akinator ( tree_man* tree )
 {
     assert( tree );
+    if ( !tree->tree_mmu.areas )
+        init_mmu( tree );
 
     char sent[ MAX_ANSW_SIZE ] = "yes";
 
@@ -77,5 +80,6 @@ akinator ( tree_man* tree )
 
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
     }
+
     return Success;
 }

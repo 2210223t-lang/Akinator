@@ -71,8 +71,8 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
         else
             prev->nope = new_elem;
 
-        new_elem->yup = plug;
-        new_elem->nope = plug;
+        new_elem->yup = 0;
+        new_elem->nope = 0;
     }
     else
     {
@@ -117,11 +117,9 @@ integrate_node ( node* prev, node* new_elem, tree_man* data )
         {
             is_leave = true;
             keep_going = false;
-            data->amount += 2;
         }
         else if ( !strcmp( sent, "node" ) )
         {
-            data->amount += 2;
             is_leave = false;
             keep_going = false;
         }
@@ -139,6 +137,8 @@ integrate_node ( node* prev, node* new_elem, tree_man* data )
 
     fill_node( prev, new_elem, is_yup, is_leave );
 
+    if ( !is_leave )
+        data->amount += 2;
     return Success;
 }
 
@@ -168,6 +168,11 @@ proceed_addition ( char* to_add, char* add_aft, tree_man* tree )
     if ( !temp )
     {
         speak( NO_MENTIONED_OPTION, strlen( NO_MENTIONED_OPTION ) );
+        return Failure;
+    }
+    if ( !temp->yup || !temp->nope )
+    {
+        speak( ADD_AFTER_LEAVE, strlen( ADD_AFTER_LEAVE ) );
         return Failure;
     }
 
@@ -204,7 +209,7 @@ handle_changes ( tree_man* tree )
 
     while ( !strncmp( sent, "yup", 3 ) || !strncmp( "yes", sent, 3 ) )
     {
-        ext_stat = proceed_addition( to_add, add_aft, tree );
+        check( Failure - proceed_addition( to_add, add_aft, tree ), "Failure detected" );
 
         speak( REPEAT_CHN, strlen( REPEAT_CHN ) );
         printf( "Enter decision: " );

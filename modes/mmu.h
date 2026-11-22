@@ -18,3 +18,5 @@ locate_mmu_str ( tree_man* data, const char* sentence );
 node*
 locate_mmu_node ( tree_man* data );
 
+void
+destr_mmu ( tree_man* tree );

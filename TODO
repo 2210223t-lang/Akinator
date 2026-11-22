@@ -1,1 +1,0 @@
-//TODO add into documentation that i can return only values < than MAX_uint32_t in compare.cpp( max depth is max_uint32t )

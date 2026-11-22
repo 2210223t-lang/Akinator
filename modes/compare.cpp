@@ -44,7 +44,7 @@ find_leave ( node* curr, const char* leave, stack* stk )
 
     if ( !curr->yup && !curr->nope )
     {
-        if ( !strncmp( curr->sentence, leave, fmin( curr->sentence_size, strlen( leave ) ) ) )
+        if ( !strncmp( curr->sentence, leave, fmin( curr->sentence_size, strlen( leave ) ) ) && strlen( leave ) == curr->sentence_size )
             return true;
         else
             return false;
@@ -55,11 +55,11 @@ find_leave ( node* curr, const char* leave, stack* stk )
     bool status = find_leave( curr->yup,  leave, stk );
 
     if ( !status )
-        find_leave( curr->nope, leave, stk );
+        status = find_leave( curr->nope, leave, stk );
 
 
     if ( !status )
-        stack_pop( stk );
+        status = stack_pop( stk );
 
     return status;
 
@@ -67,7 +67,7 @@ find_leave ( node* curr, const char* leave, stack* stk )
 
 
 uint64_t
-organise_dependencies ( stack* high, stack* deep, char** simi, char** diff, size_t* diff_count, size_t* simi_count )
+organise_dependencies ( stack* high, stack* deep, char** diff, char** simi, size_t* diff_count, size_t* simi_count )
 {
     assert( high );
     assert( deep );
@@ -113,7 +113,7 @@ sayNspeak_dependencies ( char** diff, char** simi, size_t diff_count, size_t sim
         else
             print_my( *( diff + i ), my_strlen( *( diff + i ) ) );
 
-    speak( "Similiarities:", 13 );
+    speak( "Similarities:", 13 );
     for ( int j = 0; j < simi_count; j++ )
         if ( need_speak )
             speak( *( simi + j ), my_strlen( *( simi + j ) ) );
@@ -132,11 +132,11 @@ handle_dependencies ( stack* high, stack* deep )
     bool need_to_speak = false;
 
     char** diff = ( char** ) calloc( 2 * deep->size, sizeof( char* ) );
-    check( !diff, "Memory allocation failure" );
+    check( diff, "Memory allocation failure" );
     size_t diff_count = 0;
 
     char** simi = ( char** ) calloc(  high->size, sizeof( char* ) );
-    check( !simi, "Memory allocation failure" );
+    check( simi, "Memory allocation failure" );
     size_t simi_count = 0;
 
     organise_dependencies( high, deep, diff, simi, &diff_count, &simi_count );
@@ -146,7 +146,7 @@ handle_dependencies ( stack* high, stack* deep )
 
     speak( buff, strlen( buff ) );
 
-    scanf( "%s", buff );
+    scanf( "%127s", buff );
 
     if ( !strcmp( buff, "yup" ) || !strcmp( buff, "yes" ) )
         need_to_speak = true;
@@ -200,9 +200,9 @@ handle_leaves_cmp ( tree_man* tree )
     while ( !strcmp( sentence, "yup" ) || !strcmp( sentence, "nope" ) )
     {
         printf( "Type 1st leave: " );
-        scanf( "%s", leave1 );
+        scanf( "%127s", leave1 );
         printf( "Type 2nd leave: " );
-        scanf( "%s", leave2 );
+        scanf( "%127s", leave2 );
 
         switch( leaves_cmp( tree, leave1, leave2 ) )
         {
@@ -223,7 +223,7 @@ handle_leaves_cmp ( tree_man* tree )
 
         speak( CONTINUE_CMP, strlen( CONTINUE_CMP ) );
 
-        scanf( "%s", sentence );
+        scanf( "%127s", sentence );
     }
 
 }

@@ -34,3 +34,4 @@ open_channel ( const char* name );
 #define NEW_LOOP_TERM "Choose mode once more, or press e to escape."
 #define FAILURE_DETECTED "Detected failure, pushing you out of ASS. "
 #define PLUG_TEXT "No appropriate answer"
+#define ADD_AFTER_LEAVE "Can't proceed addition after leave"
