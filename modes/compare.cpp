@@ -8,6 +8,7 @@
 #include "speak.h"
 #include "../debug/debug_utility.h"
 #include "mode_utility.h"
+#include "../Stack/utility/colours.h"
 
 
 enum
@@ -45,12 +46,18 @@ find_leave ( node* curr, const char* leave, stack* stk )
     if ( !curr->yup && !curr->nope )
     {
         if ( !strncmp( curr->sentence, leave, fmin( curr->sentence_size, strlen( leave ) ) ) && strlen( leave ) == curr->sentence_size )
+        {
+            stack_push( stk, curr );
             return true;
+        }
         else
             return false;
     }
 
-    stack_push( stk, curr->sentence );
+    stack_push( stk, curr );
+
+    if ( !strcmp( curr->sentence, leave ) && curr->sentence_size == strlen( leave ) )
+        return true;
 
     bool status = find_leave( curr->yup,  leave, stk );
 
@@ -62,63 +69,53 @@ find_leave ( node* curr, const char* leave, stack* stk )
         stack_pop( stk );
 
     return status;
-
-}
-
-
-uint64_t
-organise_dependencies ( stack* high, stack* deep, char** diff, char** simi, size_t* diff_count, size_t* simi_count )
-{
-    assert( high );
-    assert( deep );
-    assert( simi );
-    assert( diff );
-
-    char* deep_buff = 0;
-    char* high_buff = 0;
-
-    for ( int i = 0; i < deep->size; i++ )
-    {
-        if ( deep->size - i > high->size )
-            diff[ ( *diff_count )++ ] = stack_pop( high );
-        else
-        {
-            deep_buff = stack_pop( deep );
-            high_buff = stack_pop( high );
-
-            if ( !strncmp( deep_buff, high_buff, fmin( my_strlen( deep_buff ), my_strlen( high_buff ) ) ) )
-                simi[ ( *simi_count )++ ] = deep_buff;
-            else
-            {
-                diff[ *diff_count ] = deep_buff;
-                diff[ deep->size + ( *diff_count )++ ] = high_buff;
-            }
-        }
-    }
-
-    return ( *simi_count ) * pow( 2, 32 ) + *diff_count;//< I'm returning
 }
 
 
 static void
-sayNspeak_dependencies ( char** diff, char** simi, size_t diff_count, size_t simi_count, bool need_speak )
+prep_cycle( stack* to_print, size_t num, char answ[ 5 ] )
 {
-    assert( diff );
-    assert( simi );
+    assert( to_print );
 
-    speak( "Differences:", 12 );
-    for ( int i = 0; i < diff_count; i++ )
-        if ( need_speak )
-            speak( *( diff + i ), my_strlen( *( diff + i ) ) );
-        else
-            print_my( *( diff + i ), my_strlen( *( diff + i ) ) );
+    print_my( to_print->data[ num ]->sentence, to_print->data[ num ]->sentence_size );
 
-    speak( "Similarities:", 13 );
-    for ( int j = 0; j < simi_count; j++ )
-        if ( need_speak )
-            speak( *( simi + j ), my_strlen( *( simi + j ) ) );
+    if ( to_print->data[ num ]->yup == to_print->data[ num + 1 ] )
+        memcpy( answ, "yup", 3 );
+    else
+        memcpy( answ, "nope", 4 );
+
+}
+
+
+static void
+print_dependencies ( stack* high, stack* deep )
+{
+    assert( high );
+    assert( deep );
+
+    char answ[ 5 ] = "yup";
+
+    for ( int i = 0; i < deep->size - 1; i++ )
+    {
+        prep_cycle( deep, i, answ );
+
+        if ( i < high->size && deep->data[ i ]->sentence_size == high->data[ i ]->sentence_size &&
+             !strncmp( deep->data[ i ]->sentence, high->data[ i ]->sentence, deep->data[ i ]->sentence_size ) )
+            printf( GRN "--(%s)->" reset, answ );
         else
-            print_my( *( simi + j ), my_strlen( *( simi + j ) ) );
+            printf( RED "--(%s)->" reset, answ );
+    }
+
+    for ( int i = 0 ; i < high->size - 1; i++ )
+    {
+        prep_cycle( high, i, answ );
+
+        if ( deep->data[ i ]->sentence_size == high->data[ i ]->sentence_size &&
+             !strncmp( deep->data[ i ]->sentence, high->data[ i ]->sentence, deep->data[ i ]->sentence_size ) )
+            printf( GRN "--(%s)->" reset, answ );
+        else
+            printf( RED "--(%s)->" reset, answ );
+    }
 }
 
 
@@ -128,34 +125,10 @@ handle_dependencies ( stack* high, stack* deep )
     assert( high );
     assert( deep );
 
-    char buff[ MAX_ANSW_SIZE ] = "";
-    bool need_to_speak = false;
+    print_dependencies( high, deep );
 
-    char** diff = ( char** ) calloc( 2 * deep->size, sizeof( char* ) );
-    check( diff, "Memory allocation failure" );
-    size_t diff_count = 0;
-
-    char** simi = ( char** ) calloc(  high->size, sizeof( char* ) );
-    check( simi, "Memory allocation failure" );
-    size_t simi_count = 0;
-
-    organise_dependencies( high, deep, diff, simi, &diff_count, &simi_count );
-
-    snprintf( buff, MAX_ANSW_SIZE, "Program detected %zd similarities and %zd differences, do you want to hear them?"
-                                   " Otherwise they will be printed in terminal", simi_count, diff_count );
-
-    speak( buff, strlen( buff ) );
-
-    scanf( "%127s", buff );
-
-    if ( !strcmp( buff, "yup" ) || !strcmp( buff, "yes" ) )
-        need_to_speak = true;
-
-    sayNspeak_dependencies( diff, simi, diff_count, simi_count, need_to_speak );
-
-
-    free( diff );
-    free( simi );
+    stack_destr( high );
+    stack_destr( deep );
     return CMP_SUCCESS;
 }
 

@@ -41,7 +41,7 @@ guess ( tree_man* tree )
             curr = curr->nope;
     }
 
-    if ( !strcmp( curr->sentence, PLUG_TEXT ) )
+    if ( !strncmp( curr->sentence, PLUG_TEXT, fmin( strlen( PLUG_TEXT ), curr->sentence_size ) ) && strlen( PLUG_TEXT ) == curr->sentence_size )
     {
         speak( NO_VARIANT_AKIN, strlen( NO_VARIANT_AKIN ) );
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
