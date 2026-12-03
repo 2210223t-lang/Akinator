@@ -1,8 +1,9 @@
 #include <stdio.h>
 #include <fcntl.h>
 
-#include "modes/speak.h"
 #include "modes/terminal.h"
+
+
 
 int
 main ( int argc, char** argv )
