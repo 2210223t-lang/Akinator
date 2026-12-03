@@ -52,7 +52,7 @@ dump_node ( node* curr, FILE* file, size_t* id )
     size_t curr_id = ( *id )++;
     bool leaf = !curr->yup && !curr->nope;
 
-    fprintf( file, "  n%zd [shape=%s, label=", curr_id, leaf ? "box" : "ellipse");
+    fprintf( file, "  n%zd [shape=%s, color = \"%s\", style = filled, label=", curr_id, leaf ? "box" : "ellipse", leaf ? "#86d14d" : "#6fa0d5" );
     print_label( file, curr );
 
     if ( curr->yup )
@@ -67,7 +67,6 @@ dump_node ( node* curr, FILE* file, size_t* id )
                     curr_id, *id, "nope" );
         dump_node( curr->nope, file, id );
     }
-
 }
 
 

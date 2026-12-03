@@ -11,13 +11,13 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<ellipse fill="none" stroke="black" cx="4046.12" cy="-1080" rx="50.33" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4046.12" cy="-1080" rx="50.33" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4046.12" y="-1074.95" font-family="Times,serif" font-size="14.00">is_moving</text>
 </g>
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<ellipse fill="none" stroke="black" cx="3673.12" cy="-991.5" rx="28.83" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3673.12" cy="-991.5" rx="28.83" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3673.12" y="-986.45" font-family="Times,serif" font-size="14.00">alive</text>
 </g>
 <!-- n0&#45;&gt;n1 -->
@@ -30,7 +30,7 @@
 <!-- n180 -->
 <g id="node181" class="node">
 <title>n180</title>
-<ellipse fill="none" stroke="black" cx="4259.12" cy="-991.5" rx="94.34" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4259.12" cy="-991.5" rx="94.34" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4259.12" y="-986.45" font-family="Times,serif" font-size="14.00">building_1_or_spell_0</text>
 </g>
 <!-- n0&#45;&gt;n180 -->
@@ -43,7 +43,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<ellipse fill="none" stroke="black" cx="2396.12" cy="-903" rx="35.49" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2396.12" cy="-903" rx="35.49" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2396.12" y="-897.95" font-family="Times,serif" font-size="14.00">person</text>
 </g>
 <!-- n1&#45;&gt;n2 -->
@@ -56,7 +56,7 @@
 <!-- n165 -->
 <g id="node166" class="node">
 <title>n165</title>
-<ellipse fill="none" stroke="black" cx="3673.12" cy="-903" rx="42.65" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3673.12" cy="-903" rx="42.65" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3673.12" y="-897.95" font-family="Times,serif" font-size="14.00">machine</text>
 </g>
 <!-- n1&#45;&gt;n165 -->
@@ -69,7 +69,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<ellipse fill="none" stroke="black" cx="1282.12" cy="-814.5" rx="33.95" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1282.12" cy="-814.5" rx="33.95" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1282.12" y="-809.45" font-family="Times,serif" font-size="14.00">magic</text>
 </g>
 <!-- n2&#45;&gt;n3 -->
@@ -82,7 +82,7 @@
 <!-- n92 -->
 <g id="node93" class="node">
 <title>n92</title>
-<ellipse fill="none" stroke="black" cx="2396.12" cy="-814.5" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2396.12" cy="-814.5" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2396.12" y="-809.45" font-family="Times,serif" font-size="14.00">fly</text>
 </g>
 <!-- n2&#45;&gt;n92 -->
@@ -95,7 +95,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<ellipse fill="none" stroke="black" cx="436.12" cy="-726" rx="27.3" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="436.12" cy="-726" rx="27.3" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="436.12" y="-720.95" font-family="Times,serif" font-size="14.00">man</text>
 </g>
 <!-- n3&#45;&gt;n4 -->
@@ -108,7 +108,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<ellipse fill="none" stroke="black" cx="1282.12" cy="-726" rx="51.86" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1282.12" cy="-726" rx="51.86" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1282.12" y="-720.95" font-family="Times,serif" font-size="14.00">close_fight</text>
 </g>
 <!-- n3&#45;&gt;n25 -->
@@ -121,7 +121,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<ellipse fill="none" stroke="black" cx="135.12" cy="-637.5" rx="60.05" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="135.12" cy="-637.5" rx="60.05" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="135.12" y="-632.45" font-family="Times,serif" font-size="14.00">he_is_electro</text>
 </g>
 <!-- n4&#45;&gt;n5 -->
@@ -134,7 +134,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<ellipse fill="none" stroke="black" cx="436.12" cy="-637.5" rx="67.73" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="436.12" cy="-637.5" rx="67.73" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="436.12" y="-632.45" font-family="Times,serif" font-size="14.00">legendary_card</text>
 </g>
 <!-- n4&#45;&gt;n14 -->
@@ -147,7 +147,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<polygon fill="none" stroke="black" points="81,-567 13.25,-567 13.25,-531 81,-531 81,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="81,-567 13.25,-567 13.25,-531 81,-531 81,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="47.12" y="-543.95" font-family="Times,serif" font-size="14.00">thunderer</text>
 </g>
 <!-- n5&#45;&gt;n6 -->
@@ -160,7 +160,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<ellipse fill="none" stroke="black" cx="135.12" cy="-549" rx="36.51" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="135.12" cy="-549" rx="36.51" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="135.12" y="-543.95" font-family="Times,serif" font-size="14.00">flashes</text>
 </g>
 <!-- n5&#45;&gt;n7 -->
@@ -173,7 +173,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<polygon fill="none" stroke="black" points="90.25,-478.5 0,-478.5 0,-442.5 90.25,-442.5 90.25,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="90.25,-478.5 0,-478.5 0,-442.5 90.25,-442.5 90.25,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="45.12" y="-455.45" font-family="Times,serif" font-size="14.00">magic_archer</text>
 </g>
 <!-- n7&#45;&gt;n8 -->
@@ -186,7 +186,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<ellipse fill="none" stroke="black" cx="135.12" cy="-460.5" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="135.12" cy="-460.5" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="135.12" y="-455.45" font-family="Times,serif" font-size="14.00">Ice</text>
 </g>
 <!-- n7&#45;&gt;n9 -->
@@ -199,7 +199,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<polygon fill="none" stroke="black" points="123.75,-390 48.5,-390 48.5,-354 123.75,-354 123.75,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="123.75,-390 48.5,-390 48.5,-354 123.75,-354 123.75,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="86.12" y="-366.95" font-family="Times,serif" font-size="14.00">ice_wizard</text>
 </g>
 <!-- n9&#45;&gt;n10 -->
@@ -212,7 +212,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<ellipse fill="none" stroke="black" cx="173.12" cy="-372" rx="30.88" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="173.12" cy="-372" rx="30.88" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="173.12" y="-366.95" font-family="Times,serif" font-size="14.00">prays</text>
 </g>
 <!-- n9&#45;&gt;n11 -->
@@ -225,7 +225,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<polygon fill="none" stroke="black" points="164.12,-301.5 110.12,-301.5 110.12,-265.5 164.12,-265.5 164.12,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="164.12,-301.5 110.12,-301.5 110.12,-265.5 164.12,-265.5 164.12,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="137.12" y="-278.45" font-family="Times,serif" font-size="14.00">monk</text>
 </g>
 <!-- n11&#45;&gt;n12 -->
@@ -238,7 +238,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<polygon fill="none" stroke="black" points="236.12,-301.5 182.12,-301.5 182.12,-265.5 236.12,-265.5 236.12,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="236.12,-301.5 182.12,-301.5 182.12,-265.5 236.12,-265.5 236.12,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="209.12" y="-278.45" font-family="Times,serif" font-size="14.00">wizard</text>
 </g>
 <!-- n11&#45;&gt;n13 -->
@@ -251,7 +251,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<ellipse fill="none" stroke="black" cx="361.12" cy="-549" rx="103.56" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="361.12" cy="-549" rx="103.56" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="361.12" y="-543.95" font-family="Times,serif" font-size="14.00">turns_enemies_into_pigs</text>
 </g>
 <!-- n14&#45;&gt;n15 -->
@@ -264,7 +264,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<ellipse fill="none" stroke="black" cx="511.12" cy="-549" rx="28.32" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="511.12" cy="-549" rx="28.32" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="511.12" y="-543.95" font-family="Times,serif" font-size="14.00">Heal</text>
 </g>
 <!-- n14&#45;&gt;n20 -->
@@ -277,7 +277,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<polygon fill="none" stroke="black" points="272,-478.5 180.25,-478.5 180.25,-442.5 272,-442.5 272,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="272,-478.5 180.25,-478.5 180.25,-442.5 272,-442.5 272,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="226.12" y="-455.45" font-family="Times,serif" font-size="14.00">mother_witch</text>
 </g>
 <!-- n15&#45;&gt;n16 -->
@@ -290,7 +290,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<ellipse fill="none" stroke="black" cx="369.12" cy="-460.5" rx="79.5" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="369.12" cy="-460.5" rx="79.5" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="369.12" y="-455.45" font-family="Times,serif" font-size="14.00">flies_on_a_dragon</text>
 </g>
 <!-- n15&#45;&gt;n17 -->
@@ -303,7 +303,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<polygon fill="none" stroke="black" points="348.88,-390 253.38,-390 253.38,-354 348.88,-354 348.88,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="348.88,-390 253.38,-390 253.38,-354 348.88,-354 348.88,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="301.12" y="-366.95" font-family="Times,serif" font-size="14.00">spirit_empress</text>
 </g>
 <!-- n17&#45;&gt;n18 -->
@@ -316,7 +316,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<polygon fill="none" stroke="black" points="447.38,-390 366.88,-390 366.88,-354 447.38,-354 447.38,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="447.38,-390 366.88,-390 366.88,-354 447.38,-354 447.38,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="407.12" y="-366.95" font-family="Times,serif" font-size="14.00">night_witch</text>
 </g>
 <!-- n17&#45;&gt;n19 -->
@@ -329,7 +329,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<polygon fill="none" stroke="black" points="552,-478.5 466.25,-478.5 466.25,-442.5 552,-442.5 552,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="552,-478.5 466.25,-478.5 466.25,-442.5 552,-442.5 552,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="509.12" y="-455.45" font-family="Times,serif" font-size="14.00">battle_healer</text>
 </g>
 <!-- n20&#45;&gt;n21 -->
@@ -342,7 +342,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<ellipse fill="none" stroke="black" cx="606.12" cy="-460.5" rx="36" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="606.12" cy="-460.5" rx="36" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="606.12" y="-455.45" font-family="Times,serif" font-size="14.00">Gigant</text>
 </g>
 <!-- n20&#45;&gt;n22 -->
@@ -355,7 +355,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<polygon fill="none" stroke="black" points="561.38,-390 480.88,-390 480.88,-354 561.38,-354 561.38,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="561.38,-390 480.88,-390 480.88,-354 561.38,-354 561.38,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="521.12" y="-366.95" font-family="Times,serif" font-size="14.00">rune_gigant</text>
 </g>
 <!-- n22&#45;&gt;n23 -->
@@ -368,7 +368,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<polygon fill="none" stroke="black" points="633.12,-390 579.12,-390 579.12,-354 633.12,-354 633.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="633.12,-390 579.12,-390 579.12,-354 633.12,-354 633.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="606.12" y="-366.95" font-family="Times,serif" font-size="14.00">witch</text>
 </g>
 <!-- n22&#45;&gt;n24 -->
@@ -381,7 +381,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<ellipse fill="none" stroke="black" cx="1129.12" cy="-637.5" rx="64.66" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1129.12" cy="-637.5" rx="64.66" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1129.12" y="-632.45" font-family="Times,serif" font-size="14.00">many_fighters</text>
 </g>
 <!-- n25&#45;&gt;n26 -->
@@ -394,7 +394,7 @@
 <!-- n71 -->
 <g id="node72" class="node">
 <title>n71</title>
-<ellipse fill="none" stroke="black" cx="1648.12" cy="-637.5" rx="189.54" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1648.12" cy="-637.5" rx="189.54" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1648.12" y="-632.45" font-family="Times,serif" font-size="14.00">does_not_increase_damage_in_close_proximity</text>
 </g>
 <!-- n25&#45;&gt;n71 -->
@@ -407,7 +407,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<ellipse fill="none" stroke="black" cx="835.12" cy="-549" rx="127.61" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="835.12" cy="-549" rx="127.61" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="835.12" y="-543.95" font-family="Times,serif" font-size="14.00">they_are_attacking_only_tower</text>
 </g>
 <!-- n26&#45;&gt;n27 -->
@@ -420,7 +420,7 @@
 <!-- n36 -->
 <g id="node37" class="node">
 <title>n36</title>
-<ellipse fill="none" stroke="black" cx="1129.12" cy="-549" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1129.12" cy="-549" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1129.12" y="-543.95" font-family="Times,serif" font-size="14.00">fast</text>
 </g>
 <!-- n26&#45;&gt;n36 -->
@@ -433,7 +433,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<polygon fill="none" stroke="black" points="744.38,-478.5 669.88,-478.5 669.88,-442.5 744.38,-442.5 744.38,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="744.38,-478.5 669.88,-478.5 669.88,-442.5 744.38,-442.5 744.38,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="707.12" y="-455.45" font-family="Times,serif" font-size="14.00">battle_ram</text>
 </g>
 <!-- n27&#45;&gt;n28 -->
@@ -446,7 +446,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<ellipse fill="none" stroke="black" cx="835.12" cy="-460.5" rx="72.34" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="835.12" cy="-460.5" rx="72.34" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="835.12" y="-455.45" font-family="Times,serif" font-size="14.00">they_are_yellow</text>
 </g>
 <!-- n27&#45;&gt;n29 -->
@@ -459,7 +459,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<ellipse fill="none" stroke="black" cx="686.12" cy="-372" rx="34.97" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="686.12" cy="-372" rx="34.97" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="686.12" y="-366.95" font-family="Times,serif" font-size="14.00">LGBT</text>
 </g>
 <!-- n29&#45;&gt;n30 -->
@@ -472,7 +472,7 @@
 <!-- n33 -->
 <g id="node34" class="node">
 <title>n33</title>
-<ellipse fill="none" stroke="black" cx="835.12" cy="-372" rx="96.39" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="835.12" cy="-372" rx="96.39" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="835.12" y="-366.95" font-family="Times,serif" font-size="14.00">across_the_entire_map</text>
 </g>
 <!-- n29&#45;&gt;n33 -->
@@ -485,7 +485,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<polygon fill="none" stroke="black" points="633.25,-301.5 531,-301.5 531,-265.5 633.25,-265.5 633.25,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="633.25,-301.5 531,-301.5 531,-265.5 633.25,-265.5 633.25,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="582.12" y="-278.45" font-family="Times,serif" font-size="14.00">elite_barbarians</text>
 </g>
 <!-- n30&#45;&gt;n31 -->
@@ -498,7 +498,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<polygon fill="none" stroke="black" points="723.25,-301.5 651,-301.5 651,-265.5 723.25,-265.5 723.25,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="723.25,-301.5 651,-301.5 651,-265.5 723.25,-265.5 723.25,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="687.12" y="-278.45" font-family="Times,serif" font-size="14.00">barbarians</text>
 </g>
 <!-- n30&#45;&gt;n32 -->
@@ -511,7 +511,7 @@
 <!-- n34 -->
 <g id="node35" class="node">
 <title>n34</title>
-<polygon fill="none" stroke="black" points="834.62,-301.5 743.62,-301.5 743.62,-265.5 834.62,-265.5 834.62,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="834.62,-301.5 743.62,-301.5 743.62,-265.5 834.62,-265.5 834.62,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="789.12" y="-278.45" font-family="Times,serif" font-size="14.00">royal_recruits</text>
 </g>
 <!-- n33&#45;&gt;n34 -->
@@ -524,7 +524,7 @@
 <!-- n35 -->
 <g id="node36" class="node">
 <title>n35</title>
-<polygon fill="none" stroke="black" points="949.25,-301.5 853,-301.5 853,-265.5 949.25,-265.5 949.25,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="949.25,-301.5 853,-301.5 853,-265.5 949.25,-265.5 949.25,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="901.12" y="-278.45" font-family="Times,serif" font-size="14.00">skeleton_army</text>
 </g>
 <!-- n33&#45;&gt;n35 -->
@@ -537,7 +537,7 @@
 <!-- n37 -->
 <g id="node38" class="node">
 <title>n37</title>
-<ellipse fill="none" stroke="black" cx="1067.12" cy="-460.5" rx="94.34" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1067.12" cy="-460.5" rx="94.34" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1067.12" y="-455.45" font-family="Times,serif" font-size="14.00">drop_rage_after_death</text>
 </g>
 <!-- n36&#45;&gt;n37 -->
@@ -550,7 +550,7 @@
 <!-- n56 -->
 <g id="node57" class="node">
 <title>n56</title>
-<ellipse fill="none" stroke="black" cx="1269.12" cy="-460.5" rx="89.74" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1269.12" cy="-460.5" rx="89.74" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1269.12" y="-455.45" font-family="Times,serif" font-size="14.00">many_units_attacked</text>
 </g>
 <!-- n36&#45;&gt;n56 -->
@@ -563,7 +563,7 @@
 <!-- n38 -->
 <g id="node39" class="node">
 <title>n38</title>
-<polygon fill="none" stroke="black" points="1026.88,-390 949.38,-390 949.38,-354 1026.88,-354 1026.88,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1026.88,-390 949.38,-390 949.38,-354 1026.88,-354 1026.88,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="988.12" y="-366.95" font-family="Times,serif" font-size="14.00">lumberjack</text>
 </g>
 <!-- n37&#45;&gt;n38 -->
@@ -576,7 +576,7 @@
 <!-- n39 -->
 <g id="node40" class="node">
 <title>n39</title>
-<ellipse fill="none" stroke="black" cx="1079.12" cy="-372" rx="34.46" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1079.12" cy="-372" rx="34.46" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1079.12" y="-366.95" font-family="Times,serif" font-size="14.00">nigger</text>
 </g>
 <!-- n37&#45;&gt;n39 -->
@@ -589,7 +589,7 @@
 <!-- n40 -->
 <g id="node41" class="node">
 <title>n40</title>
-<ellipse fill="none" stroke="black" cx="994.12" cy="-283.5" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="994.12" cy="-283.5" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="994.12" y="-278.45" font-family="Times,serif" font-size="14.00">ram</text>
 </g>
 <!-- n39&#45;&gt;n40 -->
@@ -602,7 +602,7 @@
 <!-- n43 -->
 <g id="node44" class="node">
 <title>n43</title>
-<ellipse fill="none" stroke="black" cx="1093.12" cy="-283.5" rx="54.42" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1093.12" cy="-283.5" rx="54.42" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1093.12" y="-278.45" font-family="Times,serif" font-size="14.00">fast_attacks</text>
 </g>
 <!-- n39&#45;&gt;n43 -->
@@ -615,7 +615,7 @@
 <!-- n41 -->
 <g id="node42" class="node">
 <title>n41</title>
-<polygon fill="none" stroke="black" points="943.38,-213 868.88,-213 868.88,-177 943.38,-177 943.38,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="943.38,-213 868.88,-213 868.88,-177 943.38,-177 943.38,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="906.12" y="-189.95" font-family="Times,serif" font-size="14.00">Ram_rider</text>
 </g>
 <!-- n40&#45;&gt;n41 -->
@@ -628,7 +628,7 @@
 <!-- n42 -->
 <g id="node43" class="node">
 <title>n42</title>
-<polygon fill="none" stroke="black" points="1030.38,-213 961.88,-213 961.88,-177 1030.38,-177 1030.38,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1030.38,-213 961.88,-213 961.88,-177 1030.38,-177 1030.38,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="996.12" y="-189.95" font-family="Times,serif" font-size="14.00">hog_rider</text>
 </g>
 <!-- n40&#45;&gt;n42 -->
@@ -641,7 +641,7 @@
 <!-- n44 -->
 <g id="node45" class="node">
 <title>n44</title>
-<ellipse fill="none" stroke="black" cx="1081.12" cy="-195" rx="30.37" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1081.12" cy="-195" rx="30.37" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1081.12" y="-189.95" font-family="Times,serif" font-size="14.00">jump</text>
 </g>
 <!-- n43&#45;&gt;n44 -->
@@ -654,7 +654,7 @@
 <!-- n51 -->
 <g id="node52" class="node">
 <title>n51</title>
-<ellipse fill="none" stroke="black" cx="1187.12" cy="-195" rx="27.3" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1187.12" cy="-195" rx="27.3" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1187.12" y="-189.95" font-family="Times,serif" font-size="14.00">dark</text>
 </g>
 <!-- n43&#45;&gt;n51 -->
@@ -667,7 +667,7 @@
 <!-- n45 -->
 <g id="node46" class="node">
 <title>n45</title>
-<ellipse fill="none" stroke="black" cx="965.12" cy="-106.5" rx="49.82" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="965.12" cy="-106.5" rx="49.82" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="965.12" y="-101.45" font-family="Times,serif" font-size="14.00">Champion</text>
 </g>
 <!-- n44&#45;&gt;n45 -->
@@ -680,7 +680,7 @@
 <!-- n48 -->
 <g id="node49" class="node">
 <title>n48</title>
-<ellipse fill="none" stroke="black" cx="1081.12" cy="-106.5" rx="47.77" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1081.12" cy="-106.5" rx="47.77" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1081.12" y="-101.45" font-family="Times,serif" font-size="14.00">champion</text>
 </g>
 <!-- n44&#45;&gt;n48 -->
@@ -693,7 +693,7 @@
 <!-- n46 -->
 <g id="node47" class="node">
 <title>n46</title>
-<polygon fill="none" stroke="black" points="926.38,-36 845.88,-36 845.88,0 926.38,0 926.38,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="926.38,-36 845.88,-36 845.88,0 926.38,0 926.38,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="886.12" y="-12.95" font-family="Times,serif" font-size="14.00">boss_bandit</text>
 </g>
 <!-- n45&#45;&gt;n46 -->
@@ -706,7 +706,7 @@
 <!-- n47 -->
 <g id="node48" class="node">
 <title>n47</title>
-<polygon fill="none" stroke="black" points="998.12,-36 944.12,-36 944.12,0 998.12,0 998.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="998.12,-36 944.12,-36 944.12,0 998.12,0 998.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="971.12" y="-12.95" font-family="Times,serif" font-size="14.00">bandit</text>
 </g>
 <!-- n45&#45;&gt;n47 -->
@@ -719,7 +719,7 @@
 <!-- n49 -->
 <g id="node50" class="node">
 <title>n49</title>
-<polygon fill="none" stroke="black" points="1116.12,-36 1022.12,-36 1022.12,0 1116.12,0 1116.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1116.12,-36 1022.12,-36 1022.12,0 1116.12,0 1116.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1069.12" y="-12.95" font-family="Times,serif" font-size="14.00">mighty_miner</text>
 </g>
 <!-- n48&#45;&gt;n49 -->
@@ -732,7 +732,7 @@
 <!-- n50 -->
 <g id="node51" class="node">
 <title>n50</title>
-<polygon fill="none" stroke="black" points="1200.25,-36 1134,-36 1134,0 1200.25,0 1200.25,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1200.25,-36 1134,-36 1134,0 1200.25,0 1200.25,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1167.12" y="-12.95" font-family="Times,serif" font-size="14.00">berserker</text>
 </g>
 <!-- n48&#45;&gt;n50 -->
@@ -745,7 +745,7 @@
 <!-- n52 -->
 <g id="node53" class="node">
 <title>n52</title>
-<polygon fill="none" stroke="black" points="1227.38,-124.5 1146.88,-124.5 1146.88,-88.5 1227.38,-88.5 1227.38,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1227.38,-124.5 1146.88,-124.5 1146.88,-88.5 1227.38,-88.5 1227.38,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1187.12" y="-101.45" font-family="Times,serif" font-size="14.00">dark_prince</text>
 </g>
 <!-- n51&#45;&gt;n52 -->
@@ -758,7 +758,7 @@
 <!-- n53 -->
 <g id="node54" class="node">
 <title>n53</title>
-<ellipse fill="none" stroke="black" cx="1280.12" cy="-106.5" rx="34.97" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1280.12" cy="-106.5" rx="34.97" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1280.12" y="-101.45" font-family="Times,serif" font-size="14.00">shovel</text>
 </g>
 <!-- n51&#45;&gt;n53 -->
@@ -771,7 +771,7 @@
 <!-- n54 -->
 <g id="node55" class="node">
 <title>n54</title>
-<polygon fill="none" stroke="black" points="1289.12,-36 1235.12,-36 1235.12,0 1289.12,0 1289.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1289.12,-36 1235.12,-36 1235.12,0 1289.12,0 1289.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1262.12" y="-12.95" font-family="Times,serif" font-size="14.00">miner</text>
 </g>
 <!-- n53&#45;&gt;n54 -->
@@ -784,7 +784,7 @@
 <!-- n55 -->
 <g id="node56" class="node">
 <title>n55</title>
-<polygon fill="none" stroke="black" points="1361.12,-36 1307.12,-36 1307.12,0 1361.12,0 1361.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1361.12,-36 1307.12,-36 1307.12,0 1361.12,0 1361.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1334.12" y="-12.95" font-family="Times,serif" font-size="14.00">prince</text>
 </g>
 <!-- n53&#45;&gt;n55 -->
@@ -797,7 +797,7 @@
 <!-- n57 -->
 <g id="node58" class="node">
 <title>n57</title>
-<ellipse fill="none" stroke="black" cx="1218.12" cy="-372" rx="86.67" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1218.12" cy="-372" rx="86.67" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1218.12" y="-366.95" font-family="Times,serif" font-size="14.00">attacks_only_towers</text>
 </g>
 <!-- n56&#45;&gt;n57 -->
@@ -810,7 +810,7 @@
 <!-- n62 -->
 <g id="node63" class="node">
 <title>n62</title>
-<ellipse fill="none" stroke="black" cx="1388.12" cy="-372" rx="65.68" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1388.12" cy="-372" rx="65.68" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1388.12" y="-366.95" font-family="Times,serif" font-size="14.00">attacks_towers</text>
 </g>
 <!-- n56&#45;&gt;n62 -->
@@ -823,7 +823,7 @@
 <!-- n58 -->
 <g id="node59" class="node">
 <title>n58</title>
-<polygon fill="none" stroke="black" points="1259.75,-301.5 1166.5,-301.5 1166.5,-265.5 1259.75,-265.5 1259.75,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1259.75,-301.5 1166.5,-301.5 1166.5,-265.5 1259.75,-265.5 1259.75,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1213.12" y="-278.45" font-family="Times,serif" font-size="14.00">electro_gigant</text>
 </g>
 <!-- n57&#45;&gt;n58 -->
@@ -836,7 +836,7 @@
 <!-- n59 -->
 <g id="node60" class="node">
 <title>n59</title>
-<ellipse fill="none" stroke="black" cx="1309.12" cy="-283.5" rx="30.88" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1309.12" cy="-283.5" rx="30.88" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1309.12" y="-278.45" font-family="Times,serif" font-size="14.00">GAY</text>
 </g>
 <!-- n57&#45;&gt;n59 -->
@@ -849,7 +849,7 @@
 <!-- n60 -->
 <g id="node61" class="node">
 <title>n60</title>
-<polygon fill="none" stroke="black" points="1325.75,-213 1238.5,-213 1238.5,-177 1325.75,-177 1325.75,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1325.75,-213 1238.5,-213 1238.5,-177 1325.75,-177 1325.75,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="1282.12" y="-189.95" font-family="Times,serif" font-size="14.00">mega_knight</text>
 </g>
 <!-- n59&#45;&gt;n60 -->
@@ -862,7 +862,7 @@
 <!-- n61 -->
 <g id="node62" class="node">
 <title>n61</title>
-<polygon fill="none" stroke="black" points="1404.25,-213 1344,-213 1344,-177 1404.25,-177 1404.25,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1404.25,-213 1344,-213 1344,-177 1404.25,-177 1404.25,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="1374.12" y="-189.95" font-family="Times,serif" font-size="14.00">valkyrie</text>
 </g>
 <!-- n59&#45;&gt;n61 -->
@@ -875,7 +875,7 @@
 <!-- n63 -->
 <g id="node64" class="node">
 <title>n63</title>
-<polygon fill="none" stroke="black" points="1415.12,-301.5 1361.12,-301.5 1361.12,-265.5 1415.12,-265.5 1415.12,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1415.12,-301.5 1361.12,-301.5 1361.12,-265.5 1415.12,-265.5 1415.12,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1388.12" y="-278.45" font-family="Times,serif" font-size="14.00">gigant</text>
 </g>
 <!-- n62&#45;&gt;n63 -->
@@ -888,7 +888,7 @@
 <!-- n64 -->
 <g id="node65" class="node">
 <title>n64</title>
-<ellipse fill="none" stroke="black" cx="1469.12" cy="-283.5" rx="36" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1469.12" cy="-283.5" rx="36" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1469.12" y="-278.45" font-family="Times,serif" font-size="14.00">anchor</text>
 </g>
 <!-- n62&#45;&gt;n64 -->
@@ -901,7 +901,7 @@
 <!-- n65 -->
 <g id="node66" class="node">
 <title>n65</title>
-<polygon fill="none" stroke="black" points="1499.5,-213 1428.75,-213 1428.75,-177 1499.5,-177 1499.5,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1499.5,-213 1428.75,-213 1428.75,-177 1499.5,-177 1499.5,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="1464.12" y="-189.95" font-family="Times,serif" font-size="14.00">fisherman</text>
 </g>
 <!-- n64&#45;&gt;n65 -->
@@ -914,7 +914,7 @@
 <!-- n66 -->
 <g id="node67" class="node">
 <title>n66</title>
-<ellipse fill="none" stroke="black" cx="1544.12" cy="-195" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1544.12" cy="-195" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1544.12" y="-189.95" font-family="Times,serif" font-size="14.00">hat</text>
 </g>
 <!-- n64&#45;&gt;n66 -->
@@ -927,7 +927,7 @@
 <!-- n67 -->
 <g id="node68" class="node">
 <title>n67</title>
-<polygon fill="none" stroke="black" points="1540.12,-124.5 1486.12,-124.5 1486.12,-88.5 1540.12,-88.5 1540.12,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1540.12,-124.5 1486.12,-124.5 1486.12,-88.5 1540.12,-88.5 1540.12,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1513.12" y="-101.45" font-family="Times,serif" font-size="14.00">ronin</text>
 </g>
 <!-- n66&#45;&gt;n67 -->
@@ -940,7 +940,7 @@
 <!-- n68 -->
 <g id="node69" class="node">
 <title>n68</title>
-<ellipse fill="none" stroke="black" cx="1594.12" cy="-106.5" rx="36" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1594.12" cy="-106.5" rx="36" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1594.12" y="-101.45" font-family="Times,serif" font-size="14.00">golden</text>
 </g>
 <!-- n66&#45;&gt;n68 -->
@@ -953,7 +953,7 @@
 <!-- n69 -->
 <g id="node70" class="node">
 <title>n69</title>
-<polygon fill="none" stroke="black" points="1595.12,-36 1501.12,-36 1501.12,0 1595.12,0 1595.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1595.12,-36 1501.12,-36 1501.12,0 1595.12,0 1595.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1548.12" y="-12.95" font-family="Times,serif" font-size="14.00">golden_knight</text>
 </g>
 <!-- n68&#45;&gt;n69 -->
@@ -966,7 +966,7 @@
 <!-- n70 -->
 <g id="node71" class="node">
 <title>n70</title>
-<polygon fill="none" stroke="black" points="1667.12,-36 1613.12,-36 1613.12,0 1667.12,0 1667.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1667.12,-36 1613.12,-36 1613.12,0 1667.12,0 1667.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1640.12" y="-12.95" font-family="Times,serif" font-size="14.00">knight</text>
 </g>
 <!-- n68&#45;&gt;n70 -->
@@ -979,7 +979,7 @@
 <!-- n72 -->
 <g id="node73" class="node">
 <title>n72</title>
-<ellipse fill="none" stroke="black" cx="1648.12" cy="-549" rx="104.07" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1648.12" cy="-549" rx="104.07" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1648.12" y="-543.95" font-family="Times,serif" font-size="14.00">there_are_three_of_them</text>
 </g>
 <!-- n71&#45;&gt;n72 -->
@@ -992,7 +992,7 @@
 <!-- n89 -->
 <g id="node90" class="node">
 <title>n89</title>
-<ellipse fill="none" stroke="black" cx="1871.12" cy="-549" rx="53.91" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1871.12" cy="-549" rx="53.91" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1871.12" y="-543.95" font-family="Times,serif" font-size="14.00">have_guard</text>
 </g>
 <!-- n71&#45;&gt;n89 -->
@@ -1005,7 +1005,7 @@
 <!-- n73 -->
 <g id="node74" class="node">
 <title>n73</title>
-<ellipse fill="none" stroke="black" cx="1538.12" cy="-460.5" rx="63.63" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1538.12" cy="-460.5" rx="63.63" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1538.12" y="-455.45" font-family="Times,serif" font-size="14.00">chewing_gum</text>
 </g>
 <!-- n72&#45;&gt;n73 -->
@@ -1018,7 +1018,7 @@
 <!-- n76 -->
 <g id="node77" class="node">
 <title>n76</title>
-<ellipse fill="none" stroke="black" cx="1716.12" cy="-460.5" rx="96.39" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1716.12" cy="-460.5" rx="96.39" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1716.12" y="-455.45" font-family="Times,serif" font-size="14.00">only_attacks_buildings</text>
 </g>
 <!-- n72&#45;&gt;n76 -->
@@ -1031,7 +1031,7 @@
 <!-- n74 -->
 <g id="node75" class="node">
 <title>n74</title>
-<polygon fill="none" stroke="black" points="1526.12,-390 1472.12,-390 1472.12,-354 1526.12,-354 1526.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1526.12,-390 1472.12,-390 1472.12,-354 1526.12,-354 1526.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="1499.12" y="-366.95" font-family="Times,serif" font-size="14.00">rascals</text>
 </g>
 <!-- n73&#45;&gt;n74 -->
@@ -1044,7 +1044,7 @@
 <!-- n75 -->
 <g id="node76" class="node">
 <title>n75</title>
-<polygon fill="none" stroke="black" points="1655.75,-390 1544.5,-390 1544.5,-354 1655.75,-354 1655.75,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1655.75,-390 1544.5,-390 1544.5,-354 1655.75,-354 1655.75,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="1600.12" y="-366.95" font-family="Times,serif" font-size="14.00">three_musketeers</text>
 </g>
 <!-- n73&#45;&gt;n75 -->
@@ -1057,7 +1057,7 @@
 <!-- n77 -->
 <g id="node78" class="node">
 <title>n77</title>
-<polygon fill="none" stroke="black" points="1758.25,-390 1674,-390 1674,-354 1758.25,-354 1758.25,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1758.25,-390 1674,-390 1674,-354 1758.25,-354 1758.25,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="1716.12" y="-366.95" font-family="Times,serif" font-size="14.00">royal_gigant</text>
 </g>
 <!-- n76&#45;&gt;n77 -->
@@ -1070,7 +1070,7 @@
 <!-- n78 -->
 <g id="node79" class="node">
 <title>n78</title>
-<ellipse fill="none" stroke="black" cx="1834.12" cy="-372" rx="57.49" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1834.12" cy="-372" rx="57.49" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1834.12" y="-366.95" font-family="Times,serif" font-size="14.00">have_a_bow</text>
 </g>
 <!-- n76&#45;&gt;n78 -->
@@ -1083,7 +1083,7 @@
 <!-- n79 -->
 <g id="node80" class="node">
 <title>n79</title>
-<ellipse fill="none" stroke="black" cx="1684.12" cy="-283.5" rx="74.89" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1684.12" cy="-283.5" rx="74.89" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1684.12" y="-278.45" font-family="Times,serif" font-size="14.00">she_is_legendary</text>
 </g>
 <!-- n78&#45;&gt;n79 -->
@@ -1096,7 +1096,7 @@
 <!-- n82 -->
 <g id="node83" class="node">
 <title>n82</title>
-<ellipse fill="none" stroke="black" cx="1851.12" cy="-283.5" rx="73.87" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1851.12" cy="-283.5" rx="73.87" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1851.12" y="-278.45" font-family="Times,serif" font-size="14.00">wearing_a_mask</text>
 </g>
 <!-- n78&#45;&gt;n82 -->
@@ -1109,7 +1109,7 @@
 <!-- n80 -->
 <g id="node81" class="node">
 <title>n80</title>
-<polygon fill="none" stroke="black" points="1656.25,-213 1596,-213 1596,-177 1656.25,-177 1656.25,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1656.25,-213 1596,-213 1596,-177 1656.25,-177 1656.25,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="1626.12" y="-189.95" font-family="Times,serif" font-size="14.00">princess</text>
 </g>
 <!-- n79&#45;&gt;n80 -->
@@ -1122,7 +1122,7 @@
 <!-- n81 -->
 <g id="node82" class="node">
 <title>n81</title>
-<polygon fill="none" stroke="black" points="1729.62,-213 1674.62,-213 1674.62,-177 1729.62,-177 1729.62,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1729.62,-213 1674.62,-213 1674.62,-177 1729.62,-177 1729.62,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="1702.12" y="-189.95" font-family="Times,serif" font-size="14.00">archers</text>
 </g>
 <!-- n79&#45;&gt;n81 -->
@@ -1135,7 +1135,7 @@
 <!-- n83 -->
 <g id="node84" class="node">
 <title>n83</title>
-<polygon fill="none" stroke="black" points="1842.62,-213 1763.62,-213 1763.62,-177 1842.62,-177 1842.62,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1842.62,-213 1763.62,-213 1763.62,-177 1842.62,-177 1842.62,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="1803.12" y="-189.95" font-family="Times,serif" font-size="14.00">executioner</text>
 </g>
 <!-- n82&#45;&gt;n83 -->
@@ -1148,7 +1148,7 @@
 <!-- n84 -->
 <g id="node85" class="node">
 <title>n84</title>
-<ellipse fill="none" stroke="black" cx="1896.12" cy="-195" rx="36" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1896.12" cy="-195" rx="36" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1896.12" y="-189.95" font-family="Times,serif" font-size="14.00">further</text>
 </g>
 <!-- n82&#45;&gt;n84 -->
@@ -1161,7 +1161,7 @@
 <!-- n85 -->
 <g id="node86" class="node">
 <title>n85</title>
-<polygon fill="none" stroke="black" points="1899.38,-124.5 1824.88,-124.5 1824.88,-88.5 1899.38,-88.5 1899.38,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1899.38,-124.5 1824.88,-124.5 1824.88,-88.5 1899.38,-88.5 1899.38,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1862.12" y="-101.45" font-family="Times,serif" font-size="14.00">firecracker</text>
 </g>
 <!-- n84&#45;&gt;n85 -->
@@ -1174,7 +1174,7 @@
 <!-- n86 -->
 <g id="node87" class="node">
 <title>n86</title>
-<ellipse fill="none" stroke="black" cx="1955.12" cy="-106.5" rx="38.04" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="1955.12" cy="-106.5" rx="38.04" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="1955.12" y="-101.45" font-family="Times,serif" font-size="14.00">X_bow</text>
 </g>
 <!-- n84&#45;&gt;n86 -->
@@ -1187,7 +1187,7 @@
 <!-- n87 -->
 <g id="node88" class="node">
 <title>n87</title>
-<polygon fill="none" stroke="black" points="1949.5,-36 1860.75,-36 1860.75,0 1949.5,0 1949.5,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1949.5,-36 1860.75,-36 1860.75,0 1949.5,0 1949.5,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="1905.12" y="-12.95" font-family="Times,serif" font-size="14.00">archer_queen</text>
 </g>
 <!-- n86&#45;&gt;n87 -->
@@ -1200,7 +1200,7 @@
 <!-- n88 -->
 <g id="node89" class="node">
 <title>n88</title>
-<polygon fill="none" stroke="black" points="2040.25,-36 1968,-36 1968,0 2040.25,0 2040.25,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2040.25,-36 1968,-36 1968,0 2040.25,0 2040.25,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="2004.12" y="-12.95" font-family="Times,serif" font-size="14.00">musketeer</text>
 </g>
 <!-- n86&#45;&gt;n88 -->
@@ -1213,7 +1213,7 @@
 <!-- n90 -->
 <g id="node91" class="node">
 <title>n90</title>
-<polygon fill="none" stroke="black" points="1911.75,-478.5 1830.5,-478.5 1830.5,-442.5 1911.75,-442.5 1911.75,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1911.75,-478.5 1830.5,-478.5 1830.5,-442.5 1911.75,-442.5 1911.75,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1871.12" y="-455.45" font-family="Times,serif" font-size="14.00">little_prince</text>
 </g>
 <!-- n89&#45;&gt;n90 -->
@@ -1226,7 +1226,7 @@
 <!-- n91 -->
 <g id="node92" class="node">
 <title>n91</title>
-<polygon fill="none" stroke="black" points="1984.12,-478.5 1930.12,-478.5 1930.12,-442.5 1984.12,-442.5 1984.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="1984.12,-478.5 1930.12,-478.5 1930.12,-442.5 1984.12,-442.5 1984.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="1957.12" y="-455.45" font-family="Times,serif" font-size="14.00">hunter</text>
 </g>
 <!-- n89&#45;&gt;n91 -->
@@ -1239,7 +1239,7 @@
 <!-- n93 -->
 <g id="node94" class="node">
 <title>n93</title>
-<ellipse fill="none" stroke="black" cx="2245.12" cy="-726" rx="36" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2245.12" cy="-726" rx="36" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2245.12" y="-720.95" font-family="Times,serif" font-size="14.00">electro</text>
 </g>
 <!-- n92&#45;&gt;n93 -->
@@ -1252,7 +1252,7 @@
 <!-- n114 -->
 <g id="node115" class="node">
 <title>n114</title>
-<ellipse fill="none" stroke="black" cx="2613.12" cy="-726" rx="38.04" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2613.12" cy="-726" rx="38.04" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2613.12" y="-720.95" font-family="Times,serif" font-size="14.00">go_fast</text>
 </g>
 <!-- n92&#45;&gt;n114 -->
@@ -1265,7 +1265,7 @@
 <!-- n94 -->
 <g id="node95" class="node">
 <title>n94</title>
-<polygon fill="none" stroke="black" points="2121.25,-655.5 2031,-655.5 2031,-619.5 2121.25,-619.5 2121.25,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2121.25,-655.5 2031,-655.5 2031,-619.5 2121.25,-619.5 2121.25,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2076.12" y="-632.45" font-family="Times,serif" font-size="14.00">eletcrogragon</text>
 </g>
 <!-- n93&#45;&gt;n94 -->
@@ -1278,7 +1278,7 @@
 <!-- n95 -->
 <g id="node96" class="node">
 <title>n95</title>
-<ellipse fill="none" stroke="black" cx="2245.12" cy="-637.5" rx="106.11" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2245.12" cy="-637.5" rx="106.11" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2245.12" y="-632.45" font-family="Times,serif" font-size="14.00">they_are_made_of_bones</text>
 </g>
 <!-- n93&#45;&gt;n95 -->
@@ -1291,7 +1291,7 @@
 <!-- n96 -->
 <g id="node97" class="node">
 <title>n96</title>
-<polygon fill="none" stroke="black" points="2164.38,-567 2053.88,-567 2053.88,-531 2164.38,-531 2164.38,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2164.38,-567 2053.88,-567 2053.88,-531 2164.38,-531 2164.38,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="2109.12" y="-543.95" font-family="Times,serif" font-size="14.00">skeleton_dragons</text>
 </g>
 <!-- n95&#45;&gt;n96 -->
@@ -1304,7 +1304,7 @@
 <!-- n97 -->
 <g id="node98" class="node">
 <title>n97</title>
-<ellipse fill="none" stroke="black" cx="2245.12" cy="-549" rx="63.12" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2245.12" cy="-549" rx="63.12" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2245.12" y="-543.95" font-family="Times,serif" font-size="14.00">they_are_blue</text>
 </g>
 <!-- n95&#45;&gt;n97 -->
@@ -1317,7 +1317,7 @@
 <!-- n98 -->
 <g id="node99" class="node">
 <title>n98</title>
-<ellipse fill="none" stroke="black" cx="2072.12" cy="-460.5" rx="31.9" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2072.12" cy="-460.5" rx="31.9" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2072.12" y="-455.45" font-family="Times,serif" font-size="14.00">horde</text>
 </g>
 <!-- n97&#45;&gt;n98 -->
@@ -1330,7 +1330,7 @@
 <!-- n105 -->
 <g id="node106" class="node">
 <title>n105</title>
-<ellipse fill="none" stroke="black" cx="2245.12" cy="-460.5" rx="37.53" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2245.12" cy="-460.5" rx="37.53" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2245.12" y="-455.45" font-family="Times,serif" font-size="14.00">inferno</text>
 </g>
 <!-- n97&#45;&gt;n105 -->
@@ -1343,7 +1343,7 @@
 <!-- n99 -->
 <g id="node100" class="node">
 <title>n99</title>
-<polygon fill="none" stroke="black" points="2007,-390 1909.25,-390 1909.25,-354 2007,-354 2007,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2007,-390 1909.25,-390 1909.25,-354 2007,-354 2007,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="1958.12" y="-366.95" font-family="Times,serif" font-size="14.00">minions_horde</text>
 </g>
 <!-- n98&#45;&gt;n99 -->
@@ -1356,7 +1356,7 @@
 <!-- n100 -->
 <g id="node101" class="node">
 <title>n100</title>
-<ellipse fill="none" stroke="black" cx="2072.12" cy="-372" rx="46.75" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2072.12" cy="-372" rx="46.75" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2072.12" y="-366.95" font-family="Times,serif" font-size="14.00">he_is_big</text>
 </g>
 <!-- n98&#45;&gt;n100 -->
@@ -1369,7 +1369,7 @@
 <!-- n101 -->
 <g id="node102" class="node">
 <title>n101</title>
-<ellipse fill="none" stroke="black" cx="2009.12" cy="-283.5" rx="58" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2009.12" cy="-283.5" rx="58" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2009.12" y="-278.45" font-family="Times,serif" font-size="14.00">he_is_gigant</text>
 </g>
 <!-- n100&#45;&gt;n101 -->
@@ -1382,7 +1382,7 @@
 <!-- n104 -->
 <g id="node105" class="node">
 <title>n104</title>
-<polygon fill="none" stroke="black" points="2145.25,-301.5 2085,-301.5 2085,-265.5 2145.25,-265.5 2145.25,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2145.25,-301.5 2085,-301.5 2085,-265.5 2145.25,-265.5 2145.25,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2115.12" y="-278.45" font-family="Times,serif" font-size="14.00">minions</text>
 </g>
 <!-- n100&#45;&gt;n104 -->
@@ -1395,7 +1395,7 @@
 <!-- n102 -->
 <g id="node103" class="node">
 <title>n102</title>
-<polygon fill="none" stroke="black" points="2053.88,-213 1958.38,-213 1958.38,-177 2053.88,-177 2053.88,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2053.88,-213 1958.38,-213 1958.38,-177 2053.88,-177 2053.88,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="2006.12" y="-189.95" font-family="Times,serif" font-size="14.00">minion_gigant</text>
 </g>
 <!-- n101&#45;&gt;n102 -->
@@ -1408,7 +1408,7 @@
 <!-- n103 -->
 <g id="node104" class="node">
 <title>n103</title>
-<polygon fill="none" stroke="black" points="2156.62,-213 2071.62,-213 2071.62,-177 2156.62,-177 2156.62,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2156.62,-213 2071.62,-213 2071.62,-177 2156.62,-177 2156.62,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="2114.12" y="-189.95" font-family="Times,serif" font-size="14.00">megaminion</text>
 </g>
 <!-- n101&#45;&gt;n103 -->
@@ -1421,7 +1421,7 @@
 <!-- n106 -->
 <g id="node107" class="node">
 <title>n106</title>
-<polygon fill="none" stroke="black" points="2235.75,-390 2136.5,-390 2136.5,-354 2235.75,-354 2235.75,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2235.75,-390 2136.5,-390 2136.5,-354 2235.75,-354 2235.75,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="2186.12" y="-366.95" font-family="Times,serif" font-size="14.00">inferno_dragon</text>
 </g>
 <!-- n105&#45;&gt;n106 -->
@@ -1434,7 +1434,7 @@
 <!-- n107 -->
 <g id="node108" class="node">
 <title>n107</title>
-<ellipse fill="none" stroke="black" cx="2304.12" cy="-372" rx="50.33" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2304.12" cy="-372" rx="50.33" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2304.12" y="-366.95" font-family="Times,serif" font-size="14.00">five_mobs</text>
 </g>
 <!-- n105&#45;&gt;n107 -->
@@ -1447,7 +1447,7 @@
 <!-- n108 -->
 <g id="node109" class="node">
 <title>n108</title>
-<polygon fill="none" stroke="black" points="2218.12,-301.5 2164.12,-301.5 2164.12,-265.5 2218.12,-265.5 2218.12,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2218.12,-301.5 2164.12,-301.5 2164.12,-265.5 2218.12,-265.5 2218.12,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2191.12" y="-278.45" font-family="Times,serif" font-size="14.00">bats</text>
 </g>
 <!-- n107&#45;&gt;n108 -->
@@ -1460,7 +1460,7 @@
 <!-- n109 -->
 <g id="node110" class="node">
 <title>n109</title>
-<ellipse fill="none" stroke="black" cx="2309.12" cy="-283.5" rx="72.85" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2309.12" cy="-283.5" rx="72.85" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2309.12" y="-278.45" font-family="Times,serif" font-size="14.00">may_be_revived</text>
 </g>
 <!-- n107&#45;&gt;n109 -->
@@ -1473,7 +1473,7 @@
 <!-- n110 -->
 <g id="node111" class="node">
 <title>n110</title>
-<polygon fill="none" stroke="black" points="2309.88,-213 2250.38,-213 2250.38,-177 2309.88,-177 2309.88,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2309.88,-213 2250.38,-213 2250.38,-177 2309.88,-177 2309.88,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="2280.12" y="-189.95" font-family="Times,serif" font-size="14.00">phoenix</text>
 </g>
 <!-- n109&#45;&gt;n110 -->
@@ -1486,7 +1486,7 @@
 <!-- n111 -->
 <g id="node112" class="node">
 <title>n111</title>
-<ellipse fill="none" stroke="black" cx="2355.12" cy="-195" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2355.12" cy="-195" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2355.12" y="-189.95" font-family="Times,serif" font-size="14.00">fat</text>
 </g>
 <!-- n109&#45;&gt;n111 -->
@@ -1499,7 +1499,7 @@
 <!-- n112 -->
 <g id="node113" class="node">
 <title>n112</title>
-<polygon fill="none" stroke="black" points="2344.62,-124.5 2265.62,-124.5 2265.62,-88.5 2344.62,-88.5 2344.62,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2344.62,-124.5 2265.62,-124.5 2265.62,-88.5 2344.62,-88.5 2344.62,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2305.12" y="-101.45" font-family="Times,serif" font-size="14.00">lava_hound</text>
 </g>
 <!-- n111&#45;&gt;n112 -->
@@ -1512,7 +1512,7 @@
 <!-- n113 -->
 <g id="node114" class="node">
 <title>n113</title>
-<polygon fill="none" stroke="black" points="2449.38,-124.5 2362.88,-124.5 2362.88,-88.5 2449.38,-88.5 2449.38,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2449.38,-124.5 2362.88,-124.5 2362.88,-88.5 2449.38,-88.5 2449.38,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2406.12" y="-101.45" font-family="Times,serif" font-size="14.00">baby_dragon</text>
 </g>
 <!-- n111&#45;&gt;n113 -->
@@ -1525,7 +1525,7 @@
 <!-- n115 -->
 <g id="node116" class="node">
 <title>n115</title>
-<ellipse fill="none" stroke="black" cx="2613.12" cy="-637.5" rx="92.81" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2613.12" cy="-637.5" rx="92.81" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2613.12" y="-632.45" font-family="Times,serif" font-size="14.00">only_attack_buildings</text>
 </g>
 <!-- n114&#45;&gt;n115 -->
@@ -1538,7 +1538,7 @@
 <!-- n138 -->
 <g id="node139" class="node">
 <title>n138</title>
-<ellipse fill="none" stroke="black" cx="3264.12" cy="-637.5" rx="68.24" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3264.12" cy="-637.5" rx="68.24" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3264.12" y="-632.45" font-family="Times,serif" font-size="14.00">not_close_fight</text>
 </g>
 <!-- n114&#45;&gt;n138 -->
@@ -1551,7 +1551,7 @@
 <!-- n116 -->
 <g id="node117" class="node">
 <title>n116</title>
-<ellipse fill="none" stroke="black" cx="2562.12" cy="-549" rx="28.32" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2562.12" cy="-549" rx="28.32" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2562.12" y="-543.95" font-family="Times,serif" font-size="14.00">blast</text>
 </g>
 <!-- n115&#45;&gt;n116 -->
@@ -1564,7 +1564,7 @@
 <!-- n119 -->
 <g id="node120" class="node">
 <title>n119</title>
-<ellipse fill="none" stroke="black" cx="2670.12" cy="-549" rx="47.26" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2670.12" cy="-549" rx="47.26" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2670.12" y="-543.95" font-family="Times,serif" font-size="14.00">Light_def</text>
 </g>
 <!-- n115&#45;&gt;n119 -->
@@ -1577,7 +1577,7 @@
 <!-- n117 -->
 <g id="node118" class="node">
 <title>n117</title>
-<polygon fill="none" stroke="black" points="2506,-478.5 2414.25,-478.5 2414.25,-442.5 2506,-442.5 2506,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2506,-478.5 2414.25,-478.5 2414.25,-442.5 2506,-442.5 2506,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2460.12" y="-455.45" font-family="Times,serif" font-size="14.00">wall_breakers</text>
 </g>
 <!-- n116&#45;&gt;n117 -->
@@ -1590,7 +1590,7 @@
 <!-- n118 -->
 <g id="node119" class="node">
 <title>n118</title>
-<polygon fill="none" stroke="black" points="2600.12,-478.5 2524.12,-478.5 2524.12,-442.5 2600.12,-442.5 2600.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2600.12,-478.5 2524.12,-478.5 2524.12,-442.5 2600.12,-442.5 2600.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2562.12" y="-455.45" font-family="Times,serif" font-size="14.00">royal_hogs</text>
 </g>
 <!-- n116&#45;&gt;n118 -->
@@ -1603,7 +1603,7 @@
 <!-- n120 -->
 <g id="node121" class="node">
 <title>n120</title>
-<ellipse fill="none" stroke="black" cx="2670.12" cy="-460.5" rx="52.38" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2670.12" cy="-460.5" rx="52.38" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2670.12" y="-455.45" font-family="Times,serif" font-size="14.00">two_elixirs</text>
 </g>
 <!-- n119&#45;&gt;n120 -->
@@ -1616,7 +1616,7 @@
 <!-- n131 -->
 <g id="node132" class="node">
 <title>n131</title>
-<ellipse fill="none" stroke="black" cx="2882.12" cy="-460.5" rx="60.05" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2882.12" cy="-460.5" rx="60.05" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2882.12" y="-455.45" font-family="Times,serif" font-size="14.00">light_support</text>
 </g>
 <!-- n119&#45;&gt;n131 -->
@@ -1629,7 +1629,7 @@
 <!-- n121 -->
 <g id="node122" class="node">
 <title>n121</title>
-<ellipse fill="none" stroke="black" cx="2447.12" cy="-372" rx="74.89" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2447.12" cy="-372" rx="74.89" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2447.12" y="-366.95" font-family="Times,serif" font-size="14.00">attack_from_afar</text>
 </g>
 <!-- n120&#45;&gt;n121 -->
@@ -1642,7 +1642,7 @@
 <!-- n124 -->
 <g id="node125" class="node">
 <title>n124</title>
-<ellipse fill="none" stroke="black" cx="2670.12" cy="-372" rx="130.17" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2670.12" cy="-372" rx="130.17" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2670.12" y="-366.95" font-family="Times,serif" font-size="14.00">rapid_damage_from_a_distance</text>
 </g>
 <!-- n120&#45;&gt;n124 -->
@@ -1655,7 +1655,7 @@
 <!-- n122 -->
 <g id="node123" class="node">
 <title>n122</title>
-<polygon fill="none" stroke="black" points="2491.62,-301.5 2400.62,-301.5 2400.62,-265.5 2491.62,-265.5 2491.62,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2491.62,-301.5 2400.62,-301.5 2400.62,-265.5 2491.62,-265.5 2491.62,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2446.12" y="-278.45" font-family="Times,serif" font-size="14.00">spear_goblins</text>
 </g>
 <!-- n121&#45;&gt;n122 -->
@@ -1668,7 +1668,7 @@
 <!-- n123 -->
 <g id="node124" class="node">
 <title>n123</title>
-<polygon fill="none" stroke="black" points="2565,-301.5 2509.25,-301.5 2509.25,-265.5 2565,-265.5 2565,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2565,-301.5 2509.25,-301.5 2509.25,-265.5 2565,-265.5 2565,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2537.12" y="-278.45" font-family="Times,serif" font-size="14.00">goblins</text>
 </g>
 <!-- n121&#45;&gt;n123 -->
@@ -1681,7 +1681,7 @@
 <!-- n125 -->
 <g id="node126" class="node">
 <title>n125</title>
-<polygon fill="none" stroke="black" points="2663.25,-301.5 2585,-301.5 2585,-265.5 2663.25,-265.5 2663.25,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2663.25,-301.5 2585,-301.5 2585,-265.5 2663.25,-265.5 2663.25,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2624.12" y="-278.45" font-family="Times,serif" font-size="14.00">dart_goblin</text>
 </g>
 <!-- n124&#45;&gt;n125 -->
@@ -1694,7 +1694,7 @@
 <!-- n126 -->
 <g id="node127" class="node">
 <title>n126</title>
-<ellipse fill="none" stroke="black" cx="2728.12" cy="-283.5" rx="46.75" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2728.12" cy="-283.5" rx="46.75" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2728.12" y="-278.45" font-family="Times,serif" font-size="14.00">six_mobs</text>
 </g>
 <!-- n124&#45;&gt;n126 -->
@@ -1707,7 +1707,7 @@
 <!-- n127 -->
 <g id="node128" class="node">
 <title>n127</title>
-<polygon fill="none" stroke="black" points="2734.88,-213 2651.38,-213 2651.38,-177 2734.88,-177 2734.88,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2734.88,-213 2651.38,-213 2651.38,-177 2734.88,-177 2734.88,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="2693.12" y="-189.95" font-family="Times,serif" font-size="14.00">goblin_gang</text>
 </g>
 <!-- n126&#45;&gt;n127 -->
@@ -1720,7 +1720,7 @@
 <!-- n128 -->
 <g id="node129" class="node">
 <title>n128</title>
-<ellipse fill="none" stroke="black" cx="2786.12" cy="-195" rx="32.93" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2786.12" cy="-195" rx="32.93" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2786.12" y="-189.95" font-family="Times,serif" font-size="14.00">shield</text>
 </g>
 <!-- n126&#45;&gt;n128 -->
@@ -1733,7 +1733,7 @@
 <!-- n129 -->
 <g id="node130" class="node">
 <title>n129</title>
-<polygon fill="none" stroke="black" points="2774.12,-124.5 2720.12,-124.5 2720.12,-88.5 2774.12,-88.5 2774.12,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2774.12,-124.5 2720.12,-124.5 2720.12,-88.5 2774.12,-88.5 2774.12,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2747.12" y="-101.45" font-family="Times,serif" font-size="14.00">guards</text>
 </g>
 <!-- n128&#45;&gt;n129 -->
@@ -1746,7 +1746,7 @@
 <!-- n130 -->
 <g id="node131" class="node">
 <title>n130</title>
-<polygon fill="none" stroke="black" points="2858.25,-124.5 2792,-124.5 2792,-88.5 2858.25,-88.5 2858.25,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2858.25,-124.5 2792,-124.5 2792,-88.5 2858.25,-88.5 2858.25,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2825.12" y="-101.45" font-family="Times,serif" font-size="14.00">ice_spirit</text>
 </g>
 <!-- n128&#45;&gt;n130 -->
@@ -1759,7 +1759,7 @@
 <!-- n132 -->
 <g id="node133" class="node">
 <title>n132</title>
-<ellipse fill="none" stroke="black" cx="2882.12" cy="-372" rx="64.15" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2882.12" cy="-372" rx="64.15" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2882.12" y="-366.95" font-family="Times,serif" font-size="14.00">light_stunning</text>
 </g>
 <!-- n131&#45;&gt;n132 -->
@@ -1772,7 +1772,7 @@
 <!-- n137 -->
 <g id="node138" class="node">
 <title>n137</title>
-<polygon fill="none" stroke="black" points="3044.38,-390 2963.88,-390 2963.88,-354 3044.38,-354 3044.38,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3044.38,-390 2963.88,-390 2963.88,-354 3044.38,-354 3044.38,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3004.12" y="-366.95" font-family="Times,serif" font-size="14.00">mini_pekka</text>
 </g>
 <!-- n131&#45;&gt;n137 -->
@@ -1785,7 +1785,7 @@
 <!-- n133 -->
 <g id="node134" class="node">
 <title>n133</title>
-<polygon fill="none" stroke="black" points="2904.75,-301.5 2817.5,-301.5 2817.5,-265.5 2904.75,-265.5 2904.75,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2904.75,-301.5 2817.5,-301.5 2817.5,-265.5 2904.75,-265.5 2904.75,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="2861.12" y="-278.45" font-family="Times,serif" font-size="14.00">electro_spirit</text>
 </g>
 <!-- n132&#45;&gt;n133 -->
@@ -1798,7 +1798,7 @@
 <!-- n134 -->
 <g id="node135" class="node">
 <title>n134</title>
-<ellipse fill="none" stroke="black" cx="2950.12" cy="-283.5" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="2950.12" cy="-283.5" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="2950.12" y="-278.45" font-family="Times,serif" font-size="14.00">heal</text>
 </g>
 <!-- n132&#45;&gt;n134 -->
@@ -1811,7 +1811,7 @@
 <!-- n135 -->
 <g id="node136" class="node">
 <title>n135</title>
-<polygon fill="none" stroke="black" points="2942.62,-213 2869.62,-213 2869.62,-177 2942.62,-177 2942.62,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="2942.62,-213 2869.62,-213 2869.62,-177 2942.62,-177 2942.62,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="2906.12" y="-189.95" font-family="Times,serif" font-size="14.00">heal_spirit</text>
 </g>
 <!-- n134&#45;&gt;n135 -->
@@ -1824,7 +1824,7 @@
 <!-- n136 -->
 <g id="node137" class="node">
 <title>n136</title>
-<polygon fill="none" stroke="black" points="3029.75,-213 2960.5,-213 2960.5,-177 3029.75,-177 3029.75,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3029.75,-213 2960.5,-213 2960.5,-177 3029.75,-177 3029.75,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="2995.12" y="-189.95" font-family="Times,serif" font-size="14.00">fire_spirit</text>
 </g>
 <!-- n134&#45;&gt;n136 -->
@@ -1837,7 +1837,7 @@
 <!-- n139 -->
 <g id="node140" class="node">
 <title>n139</title>
-<ellipse fill="none" stroke="black" cx="3264.12" cy="-549" rx="65.68" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3264.12" cy="-549" rx="65.68" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3264.12" y="-543.95" font-family="Times,serif" font-size="14.00">throws_bombs</text>
 </g>
 <!-- n138&#45;&gt;n139 -->
@@ -1850,7 +1850,7 @@
 <!-- n146 -->
 <g id="node147" class="node">
 <title>n146</title>
-<ellipse fill="none" stroke="black" cx="3465.12" cy="-549" rx="44.19" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3465.12" cy="-549" rx="44.19" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3465.12" y="-543.95" font-family="Times,serif" font-size="14.00">light_def</text>
 </g>
 <!-- n138&#45;&gt;n146 -->
@@ -1863,7 +1863,7 @@
 <!-- n140 -->
 <g id="node141" class="node">
 <title>n140</title>
-<ellipse fill="none" stroke="black" cx="3223.12" cy="-460.5" rx="36.51" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3223.12" cy="-460.5" rx="36.51" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3223.12" y="-455.45" font-family="Times,serif" font-size="14.00">Goblin</text>
 </g>
 <!-- n139&#45;&gt;n140 -->
@@ -1876,7 +1876,7 @@
 <!-- n143 -->
 <g id="node144" class="node">
 <title>n143</title>
-<ellipse fill="none" stroke="black" cx="3305.12" cy="-460.5" rx="27" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3305.12" cy="-460.5" rx="27" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3305.12" y="-455.45" font-family="Times,serif" font-size="14.00">fire</text>
 </g>
 <!-- n139&#45;&gt;n143 -->
@@ -1889,7 +1889,7 @@
 <!-- n141 -->
 <g id="node142" class="node">
 <title>n141</title>
-<polygon fill="none" stroke="black" points="3180.12,-390 3062.12,-390 3062.12,-354 3180.12,-354 3180.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3180.12,-390 3062.12,-390 3062.12,-354 3180.12,-354 3180.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3121.12" y="-366.95" font-family="Times,serif" font-size="14.00">goblin_demolisher</text>
 </g>
 <!-- n140&#45;&gt;n141 -->
@@ -1902,7 +1902,7 @@
 <!-- n142 -->
 <g id="node143" class="node">
 <title>n142</title>
-<polygon fill="none" stroke="black" points="3256.12,-390 3198.12,-390 3198.12,-354 3256.12,-354 3256.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3256.12,-390 3198.12,-390 3198.12,-354 3256.12,-354 3256.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3227.12" y="-366.95" font-family="Times,serif" font-size="14.00">bomber</text>
 </g>
 <!-- n140&#45;&gt;n142 -->
@@ -1915,7 +1915,7 @@
 <!-- n144 -->
 <g id="node145" class="node">
 <title>n144</title>
-<polygon fill="none" stroke="black" points="3330.38,-390 3273.88,-390 3273.88,-354 3330.38,-354 3330.38,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3330.38,-390 3273.88,-390 3273.88,-354 3330.38,-354 3330.38,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3302.12" y="-366.95" font-family="Times,serif" font-size="14.00">furnace</text>
 </g>
 <!-- n143&#45;&gt;n144 -->
@@ -1928,7 +1928,7 @@
 <!-- n145 -->
 <g id="node146" class="node">
 <title>n145</title>
-<polygon fill="none" stroke="black" points="3402.12,-390 3348.12,-390 3348.12,-354 3402.12,-354 3402.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3402.12,-390 3348.12,-390 3348.12,-354 3402.12,-354 3402.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3375.12" y="-366.95" font-family="Times,serif" font-size="14.00">bowler</text>
 </g>
 <!-- n143&#45;&gt;n145 -->
@@ -1941,7 +1941,7 @@
 <!-- n147 -->
 <g id="node148" class="node">
 <title>n147</title>
-<ellipse fill="none" stroke="black" cx="3465.12" cy="-460.5" rx="102.53" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3465.12" cy="-460.5" rx="102.53" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3465.12" y="-455.45" font-family="Times,serif" font-size="14.00">transfer_to_another_side</text>
 </g>
 <!-- n146&#45;&gt;n147 -->
@@ -1954,7 +1954,7 @@
 <!-- n150 -->
 <g id="node151" class="node">
 <title>n150</title>
-<ellipse fill="none" stroke="black" cx="3645.12" cy="-460.5" rx="42.65" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3645.12" cy="-460.5" rx="42.65" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3645.12" y="-455.45" font-family="Times,serif" font-size="14.00">invisible</text>
 </g>
 <!-- n146&#45;&gt;n150 -->
@@ -1967,7 +1967,7 @@
 <!-- n148 -->
 <g id="node149" class="node">
 <title>n148</title>
-<polygon fill="none" stroke="black" points="3493.62,-390 3420.62,-390 3420.62,-354 3493.62,-354 3493.62,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3493.62,-390 3420.62,-390 3420.62,-354 3493.62,-354 3493.62,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3457.12" y="-366.95" font-family="Times,serif" font-size="14.00">ice_golem</text>
 </g>
 <!-- n147&#45;&gt;n148 -->
@@ -1980,7 +1980,7 @@
 <!-- n149 -->
 <g id="node150" class="node">
 <title>n149</title>
-<polygon fill="none" stroke="black" points="3584.25,-390 3512,-390 3512,-354 3584.25,-354 3584.25,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3584.25,-390 3512,-390 3512,-354 3584.25,-354 3584.25,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3548.12" y="-366.95" font-family="Times,serif" font-size="14.00">skeletones</text>
 </g>
 <!-- n147&#45;&gt;n149 -->
@@ -1993,7 +1993,7 @@
 <!-- n151 -->
 <g id="node152" class="node">
 <title>n151</title>
-<polygon fill="none" stroke="black" points="3706.38,-390 3601.88,-390 3601.88,-354 3706.38,-354 3706.38,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3706.38,-390 3601.88,-390 3601.88,-354 3706.38,-354 3706.38,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="3654.12" y="-366.95" font-family="Times,serif" font-size="14.00">suspicious_bush</text>
 </g>
 <!-- n150&#45;&gt;n151 -->
@@ -2006,7 +2006,7 @@
 <!-- n152 -->
 <g id="node153" class="node">
 <title>n152</title>
-<ellipse fill="none" stroke="black" cx="3755.12" cy="-372" rx="30.37" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3755.12" cy="-372" rx="30.37" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3755.12" y="-366.95" font-family="Times,serif" font-size="14.00">stone</text>
 </g>
 <!-- n150&#45;&gt;n152 -->
@@ -2019,7 +2019,7 @@
 <!-- n153 -->
 <g id="node154" class="node">
 <title>n153</title>
-<polygon fill="none" stroke="black" points="3748.12,-301.5 3694.12,-301.5 3694.12,-265.5 3748.12,-265.5 3748.12,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3748.12,-301.5 3694.12,-301.5 3694.12,-265.5 3748.12,-265.5 3748.12,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3721.12" y="-278.45" font-family="Times,serif" font-size="14.00">golem</text>
 </g>
 <!-- n152&#45;&gt;n153 -->
@@ -2032,7 +2032,7 @@
 <!-- n154 -->
 <g id="node155" class="node">
 <title>n154</title>
-<ellipse fill="none" stroke="black" cx="3812.12" cy="-283.5" rx="45.72" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3812.12" cy="-283.5" rx="45.72" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3812.12" y="-278.45" font-family="Times,serif" font-size="14.00">skeletone</text>
 </g>
 <!-- n152&#45;&gt;n154 -->
@@ -2045,7 +2045,7 @@
 <!-- n155 -->
 <g id="node156" class="node">
 <title>n155</title>
-<ellipse fill="none" stroke="black" cx="3776.12" cy="-195" rx="27.3" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3776.12" cy="-195" rx="27.3" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3776.12" y="-189.95" font-family="Times,serif" font-size="14.00">king</text>
 </g>
 <!-- n154&#45;&gt;n155 -->
@@ -2058,7 +2058,7 @@
 <!-- n158 -->
 <g id="node159" class="node">
 <title>n158</title>
-<ellipse fill="none" stroke="black" cx="3875.12" cy="-195" rx="34.46" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3875.12" cy="-195" rx="34.46" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3875.12" y="-189.95" font-family="Times,serif" font-size="14.00">goblin</text>
 </g>
 <!-- n154&#45;&gt;n158 -->
@@ -2071,7 +2071,7 @@
 <!-- n156 -->
 <g id="node157" class="node">
 <title>n156</title>
-<polygon fill="none" stroke="black" points="3707,-124.5 3615.25,-124.5 3615.25,-88.5 3707,-88.5 3707,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3707,-124.5 3615.25,-124.5 3615.25,-88.5 3707,-88.5 3707,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3661.12" y="-101.45" font-family="Times,serif" font-size="14.00">skeleton_king</text>
 </g>
 <!-- n155&#45;&gt;n156 -->
@@ -2084,7 +2084,7 @@
 <!-- n157 -->
 <g id="node158" class="node">
 <title>n157</title>
-<polygon fill="none" stroke="black" points="3826.88,-124.5 3725.38,-124.5 3725.38,-88.5 3826.88,-88.5 3826.88,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3826.88,-124.5 3725.38,-124.5 3725.38,-88.5 3826.88,-88.5 3826.88,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3776.12" y="-101.45" font-family="Times,serif" font-size="14.00">gigant_skeleton</text>
 </g>
 <!-- n155&#45;&gt;n157 -->
@@ -2097,7 +2097,7 @@
 <!-- n159 -->
 <g id="node160" class="node">
 <title>n159</title>
-<ellipse fill="none" stroke="black" cx="3875.12" cy="-106.5" rx="29.86" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3875.12" cy="-106.5" rx="29.86" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3875.12" y="-101.45" font-family="Times,serif" font-size="14.00">since</text>
 </g>
 <!-- n158&#45;&gt;n159 -->
@@ -2110,7 +2110,7 @@
 <!-- n162 -->
 <g id="node163" class="node">
 <title>n162</title>
-<ellipse fill="none" stroke="black" cx="3978.12" cy="-106.5" rx="55.45" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3978.12" cy="-106.5" rx="55.45" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3978.12" y="-101.45" font-family="Times,serif" font-size="14.00">have_sword</text>
 </g>
 <!-- n158&#45;&gt;n162 -->
@@ -2123,7 +2123,7 @@
 <!-- n160 -->
 <g id="node161" class="node">
 <title>n160</title>
-<polygon fill="none" stroke="black" points="3814.12,-36 3738.12,-36 3738.12,0 3814.12,0 3814.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3814.12,-36 3738.12,-36 3738.12,0 3814.12,0 3814.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="3776.12" y="-12.95" font-family="Times,serif" font-size="14.00">goblinstein</text>
 </g>
 <!-- n159&#45;&gt;n160 -->
@@ -2136,7 +2136,7 @@
 <!-- n161 -->
 <g id="node162" class="node">
 <title>n161</title>
-<polygon fill="none" stroke="black" points="3923.62,-36 3832.62,-36 3832.62,0 3923.62,0 3923.62,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3923.62,-36 3832.62,-36 3832.62,0 3923.62,0 3923.62,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="3878.12" y="-12.95" font-family="Times,serif" font-size="14.00">goblin_gigant</text>
 </g>
 <!-- n159&#45;&gt;n161 -->
@@ -2149,7 +2149,7 @@
 <!-- n163 -->
 <g id="node164" class="node">
 <title>n163</title>
-<polygon fill="none" stroke="black" points="4002.12,-36 3948.12,-36 3948.12,0 4002.12,0 4002.12,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4002.12,-36 3948.12,-36 3948.12,0 4002.12,0 4002.12,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="3975.12" y="-12.95" font-family="Times,serif" font-size="14.00">pekka</text>
 </g>
 <!-- n162&#45;&gt;n163 -->
@@ -2162,7 +2162,7 @@
 <!-- n164 -->
 <g id="node165" class="node">
 <title>n164</title>
-<polygon fill="none" stroke="black" points="4106,-36 4020.25,-36 4020.25,0 4106,0 4106,-36"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4106,-36 4020.25,-36 4020.25,0 4106,0 4106,-36"/>
 <text xml:space="preserve" text-anchor="middle" x="4063.12" y="-12.95" font-family="Times,serif" font-size="14.00">elixir_golem</text>
 </g>
 <!-- n162&#45;&gt;n164 -->
@@ -2175,7 +2175,7 @@
 <!-- n166 -->
 <g id="node167" class="node">
 <title>n166</title>
-<ellipse fill="none" stroke="black" cx="3587.12" cy="-814.5" rx="32.93" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3587.12" cy="-814.5" rx="32.93" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3587.12" y="-809.45" font-family="Times,serif" font-size="14.00">flying</text>
 </g>
 <!-- n165&#45;&gt;n166 -->
@@ -2188,7 +2188,7 @@
 <!-- n175 -->
 <g id="node176" class="node">
 <title>n175</title>
-<ellipse fill="none" stroke="black" cx="3717.12" cy="-814.5" rx="78.99" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3717.12" cy="-814.5" rx="78.99" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3717.12" y="-809.45" font-family="Times,serif" font-size="14.00">delivers_skeletons</text>
 </g>
 <!-- n165&#45;&gt;n175 -->
@@ -2201,7 +2201,7 @@
 <!-- n167 -->
 <g id="node168" class="node">
 <title>n167</title>
-<polygon fill="none" stroke="black" points="3553.88,-744 3452.38,-744 3452.38,-708 3553.88,-708 3553.88,-744"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3553.88,-744 3452.38,-744 3452.38,-708 3553.88,-708 3553.88,-744"/>
 <text xml:space="preserve" text-anchor="middle" x="3503.12" y="-720.95" font-family="Times,serif" font-size="14.00">fluing_machine</text>
 </g>
 <!-- n166&#45;&gt;n167 -->
@@ -2214,7 +2214,7 @@
 <!-- n168 -->
 <g id="node169" class="node">
 <title>n168</title>
-<ellipse fill="none" stroke="black" cx="3600.12" cy="-726" rx="28.32" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3600.12" cy="-726" rx="28.32" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3600.12" y="-720.95" font-family="Times,serif" font-size="14.00">mini</text>
 </g>
 <!-- n166&#45;&gt;n168 -->
@@ -2227,7 +2227,7 @@
 <!-- n169 -->
 <g id="node170" class="node">
 <title>n169</title>
-<polygon fill="none" stroke="black" points="3489.38,-655.5 3432.88,-655.5 3432.88,-619.5 3489.38,-619.5 3489.38,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3489.38,-655.5 3432.88,-655.5 3432.88,-619.5 3489.38,-619.5 3489.38,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3461.12" y="-632.45" font-family="Times,serif" font-size="14.00">zappies</text>
 </g>
 <!-- n168&#45;&gt;n169 -->
@@ -2240,7 +2240,7 @@
 <!-- n170 -->
 <g id="node171" class="node">
 <title>n170</title>
-<ellipse fill="none" stroke="black" cx="3609.12" cy="-637.5" rx="101.51" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3609.12" cy="-637.5" rx="101.51" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3609.12" y="-632.45" font-family="Times,serif" font-size="14.00">can_become_a_building</text>
 </g>
 <!-- n168&#45;&gt;n170 -->
@@ -2253,7 +2253,7 @@
 <!-- n171 -->
 <g id="node172" class="node">
 <title>n171</title>
-<polygon fill="none" stroke="black" points="3650.12,-567 3568.12,-567 3568.12,-531 3650.12,-531 3650.12,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3650.12,-567 3568.12,-567 3568.12,-531 3650.12,-531 3650.12,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="3609.12" y="-543.95" font-family="Times,serif" font-size="14.00">cannon_cart</text>
 </g>
 <!-- n170&#45;&gt;n171 -->
@@ -2266,7 +2266,7 @@
 <!-- n172 -->
 <g id="node173" class="node">
 <title>n172</title>
-<ellipse fill="none" stroke="black" cx="3758.12" cy="-549" rx="90.25" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3758.12" cy="-549" rx="90.25" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3758.12" y="-543.95" font-family="Times,serif" font-size="14.00">controlled_by_goblin</text>
 </g>
 <!-- n170&#45;&gt;n172 -->
@@ -2279,7 +2279,7 @@
 <!-- n173 -->
 <g id="node174" class="node">
 <title>n173</title>
-<polygon fill="none" stroke="black" points="3810,-478.5 3706.25,-478.5 3706.25,-442.5 3810,-442.5 3810,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3810,-478.5 3706.25,-478.5 3706.25,-442.5 3810,-442.5 3810,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3758.12" y="-455.45" font-family="Times,serif" font-size="14.00">goblin_machine</text>
 </g>
 <!-- n172&#45;&gt;n173 -->
@@ -2292,7 +2292,7 @@
 <!-- n174 -->
 <g id="node175" class="node">
 <title>n174</title>
-<polygon fill="none" stroke="black" points="3882.12,-478.5 3828.12,-478.5 3828.12,-442.5 3882.12,-442.5 3882.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3882.12,-478.5 3828.12,-478.5 3828.12,-442.5 3882.12,-442.5 3882.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3855.12" y="-455.45" font-family="Times,serif" font-size="14.00">sparky</text>
 </g>
 <!-- n172&#45;&gt;n174 -->
@@ -2305,7 +2305,7 @@
 <!-- n176 -->
 <g id="node177" class="node">
 <title>n176</title>
-<polygon fill="none" stroke="black" points="3762.75,-744 3663.5,-744 3663.5,-708 3762.75,-708 3762.75,-744"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3762.75,-744 3663.5,-744 3663.5,-708 3762.75,-708 3762.75,-744"/>
 <text xml:space="preserve" text-anchor="middle" x="3713.12" y="-720.95" font-family="Times,serif" font-size="14.00">skeleton_barrel</text>
 </g>
 <!-- n175&#45;&gt;n176 -->
@@ -2318,7 +2318,7 @@
 <!-- n177 -->
 <g id="node178" class="node">
 <title>n177</title>
-<ellipse fill="none" stroke="black" cx="3812.12" cy="-726" rx="31.39" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="3812.12" cy="-726" rx="31.39" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="3812.12" y="-720.95" font-family="Times,serif" font-size="14.00">beard</text>
 </g>
 <!-- n175&#45;&gt;n177 -->
@@ -2331,7 +2331,7 @@
 <!-- n178 -->
 <g id="node179" class="node">
 <title>n178</title>
-<polygon fill="none" stroke="black" points="3810,-655.5 3730.25,-655.5 3730.25,-619.5 3810,-619.5 3810,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3810,-655.5 3730.25,-655.5 3730.25,-619.5 3810,-619.5 3810,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3770.12" y="-632.45" font-family="Times,serif" font-size="14.00">royal_ghost</text>
 </g>
 <!-- n177&#45;&gt;n178 -->
@@ -2344,7 +2344,7 @@
 <!-- n179 -->
 <g id="node180" class="node">
 <title>n179</title>
-<polygon fill="none" stroke="black" points="3882.12,-655.5 3828.12,-655.5 3828.12,-619.5 3882.12,-619.5 3882.12,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3882.12,-655.5 3828.12,-655.5 3828.12,-619.5 3882.12,-619.5 3882.12,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3855.12" y="-632.45" font-family="Times,serif" font-size="14.00">baloon</text>
 </g>
 <!-- n177&#45;&gt;n179 -->
@@ -2357,7 +2357,7 @@
 <!-- n181 -->
 <g id="node182" class="node">
 <title>n181</title>
-<ellipse fill="none" stroke="black" cx="4259.12" cy="-903" rx="41.63" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4259.12" cy="-903" rx="41.63" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4259.12" y="-897.95" font-family="Times,serif" font-size="14.00">spawner</text>
 </g>
 <!-- n180&#45;&gt;n181 -->
@@ -2370,7 +2370,7 @@
 <!-- n204 -->
 <g id="node205" class="node">
 <title>n204</title>
-<ellipse fill="none" stroke="black" cx="4950.12" cy="-903" rx="52.89" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4950.12" cy="-903" rx="52.89" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4950.12" y="-897.95" font-family="Times,serif" font-size="14.00">lightweight</text>
 </g>
 <!-- n180&#45;&gt;n204 -->
@@ -2383,7 +2383,7 @@
 <!-- n182 -->
 <g id="node183" class="node">
 <title>n182</title>
-<ellipse fill="none" stroke="black" cx="4032.12" cy="-814.5" rx="120.96" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4032.12" cy="-814.5" rx="120.96" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4032.12" y="-809.45" font-family="Times,serif" font-size="14.00">spawn_depends_on_the_zone</text>
 </g>
 <!-- n181&#45;&gt;n182 -->
@@ -2396,7 +2396,7 @@
 <!-- n191 -->
 <g id="node192" class="node">
 <title>n191</title>
-<ellipse fill="none" stroke="black" cx="4311.12" cy="-814.5" rx="139.89" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4311.12" cy="-814.5" rx="139.89" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4311.12" y="-809.45" font-family="Times,serif" font-size="14.00">The_damage_increases_over_time</text>
 </g>
 <!-- n181&#45;&gt;n191 -->
@@ -2409,7 +2409,7 @@
 <!-- n183 -->
 <g id="node184" class="node">
 <title>n183</title>
-<polygon fill="none" stroke="black" points="3940.75,-744 3865.5,-744 3865.5,-708 3940.75,-708 3940.75,-744"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3940.75,-744 3865.5,-744 3865.5,-708 3940.75,-708 3940.75,-744"/>
 <text xml:space="preserve" text-anchor="middle" x="3903.12" y="-720.95" font-family="Times,serif" font-size="14.00">goblin_huf</text>
 </g>
 <!-- n182&#45;&gt;n183 -->
@@ -2422,7 +2422,7 @@
 <!-- n184 -->
 <g id="node185" class="node">
 <title>n184</title>
-<ellipse fill="none" stroke="black" cx="4057.12" cy="-726" rx="97.93" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4057.12" cy="-726" rx="97.93" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4057.12" y="-720.95" font-family="Times,serif" font-size="14.00">almost_no_one_uses_it</text>
 </g>
 <!-- n182&#45;&gt;n184 -->
@@ -2435,7 +2435,7 @@
 <!-- n185 -->
 <g id="node186" class="node">
 <title>n185</title>
-<polygon fill="none" stroke="black" points="3993,-655.5 3901.25,-655.5 3901.25,-619.5 3993,-619.5 3993,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3993,-655.5 3901.25,-655.5 3901.25,-619.5 3993,-619.5 3993,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="3947.12" y="-632.45" font-family="Times,serif" font-size="14.00">barbarian_huf</text>
 </g>
 <!-- n184&#45;&gt;n185 -->
@@ -2448,7 +2448,7 @@
 <!-- n186 -->
 <g id="node187" class="node">
 <title>n186</title>
-<ellipse fill="none" stroke="black" cx="4081.12" cy="-637.5" rx="70.29" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4081.12" cy="-637.5" rx="70.29" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4081.12" y="-632.45" font-family="Times,serif" font-size="14.00">ships_anywhere</text>
 </g>
 <!-- n184&#45;&gt;n186 -->
@@ -2461,7 +2461,7 @@
 <!-- n187 -->
 <g id="node188" class="node">
 <title>n187</title>
-<polygon fill="none" stroke="black" points="3946,-567 3866.25,-567 3866.25,-531 3946,-531 3946,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="3946,-567 3866.25,-567 3866.25,-531 3946,-531 3946,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="3906.12" y="-543.95" font-family="Times,serif" font-size="14.00">goblin_drill</text>
 </g>
 <!-- n186&#45;&gt;n187 -->
@@ -2474,7 +2474,7 @@
 <!-- n188 -->
 <g id="node189" class="node">
 <title>n188</title>
-<ellipse fill="none" stroke="black" cx="4085.12" cy="-549" rx="121.47" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4085.12" cy="-549" rx="121.47" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4085.12" y="-543.95" font-family="Times,serif" font-size="14.00">spawn_only_at_the_very_end</text>
 </g>
 <!-- n186&#45;&gt;n188 -->
@@ -2487,7 +2487,7 @@
 <!-- n189 -->
 <g id="node190" class="node">
 <title>n189</title>
-<polygon fill="none" stroke="black" points="4078.12,-478.5 3996.12,-478.5 3996.12,-442.5 4078.12,-442.5 4078.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4078.12,-478.5 3996.12,-478.5 3996.12,-442.5 4078.12,-442.5 4078.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="4037.12" y="-455.45" font-family="Times,serif" font-size="14.00">goblin_cage</text>
 </g>
 <!-- n188&#45;&gt;n189 -->
@@ -2500,7 +2500,7 @@
 <!-- n190 -->
 <g id="node191" class="node">
 <title>n190</title>
-<polygon fill="none" stroke="black" points="4170.38,-478.5 4095.88,-478.5 4095.88,-442.5 4170.38,-442.5 4170.38,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4170.38,-478.5 4095.88,-478.5 4095.88,-442.5 4170.38,-442.5 4170.38,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="4133.12" y="-455.45" font-family="Times,serif" font-size="14.00">gravestone</text>
 </g>
 <!-- n188&#45;&gt;n190 -->
@@ -2513,7 +2513,7 @@
 <!-- n192 -->
 <g id="node193" class="node">
 <title>n192</title>
-<polygon fill="none" stroke="black" points="4311.38,-744 4218.88,-744 4218.88,-708 4311.38,-708 4311.38,-744"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4311.38,-744 4218.88,-744 4218.88,-708 4311.38,-708 4311.38,-744"/>
 <text xml:space="preserve" text-anchor="middle" x="4265.12" y="-720.95" font-family="Times,serif" font-size="14.00">inferno_tower</text>
 </g>
 <!-- n191&#45;&gt;n192 -->
@@ -2526,7 +2526,7 @@
 <!-- n193 -->
 <g id="node194" class="node">
 <title>n193</title>
-<ellipse fill="none" stroke="black" cx="4450.12" cy="-726" rx="120.96" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4450.12" cy="-726" rx="120.96" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4450.12" y="-720.95" font-family="Times,serif" font-size="14.00">can_fire_at_the_royal_towers</text>
 </g>
 <!-- n191&#45;&gt;n193 -->
@@ -2539,7 +2539,7 @@
 <!-- n194 -->
 <g id="node195" class="node">
 <title>n194</title>
-<ellipse fill="none" stroke="black" cx="4318.12" cy="-637.5" rx="147.57" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4318.12" cy="-637.5" rx="147.57" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4318.12" y="-632.45" font-family="Times,serif" font-size="14.00">goblin_could_be_riding_on_a_bullet</text>
 </g>
 <!-- n193&#45;&gt;n194 -->
@@ -2552,7 +2552,7 @@
 <!-- n197 -->
 <g id="node198" class="node">
 <title>n197</title>
-<ellipse fill="none" stroke="black" cx="4561.12" cy="-637.5" rx="77.45" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4561.12" cy="-637.5" rx="77.45" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4561.12" y="-632.45" font-family="Times,serif" font-size="14.00">scattered_damage</text>
 </g>
 <!-- n193&#45;&gt;n197 -->
@@ -2565,7 +2565,7 @@
 <!-- n195 -->
 <g id="node196" class="node">
 <title>n195</title>
-<polygon fill="none" stroke="black" points="4278.12,-567 4224.12,-567 4224.12,-531 4278.12,-531 4278.12,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4278.12,-567 4224.12,-567 4224.12,-531 4278.12,-531 4278.12,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="4251.12" y="-543.95" font-family="Times,serif" font-size="14.00">mortar</text>
 </g>
 <!-- n194&#45;&gt;n195 -->
@@ -2578,7 +2578,7 @@
 <!-- n196 -->
 <g id="node197" class="node">
 <title>n196</title>
-<polygon fill="none" stroke="black" points="4350.12,-567 4296.12,-567 4296.12,-531 4350.12,-531 4350.12,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4350.12,-567 4296.12,-567 4296.12,-531 4350.12,-531 4350.12,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="4323.12" y="-543.95" font-family="Times,serif" font-size="14.00">x_bow</text>
 </g>
 <!-- n194&#45;&gt;n196 -->
@@ -2591,7 +2591,7 @@
 <!-- n198 -->
 <g id="node199" class="node">
 <title>n198</title>
-<polygon fill="none" stroke="black" points="4453.62,-567 4368.62,-567 4368.62,-531 4453.62,-531 4453.62,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4453.62,-567 4368.62,-567 4368.62,-531 4453.62,-531 4453.62,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="4411.12" y="-543.95" font-family="Times,serif" font-size="14.00">bomb_tower</text>
 </g>
 <!-- n197&#45;&gt;n198 -->
@@ -2604,7 +2604,7 @@
 <!-- n199 -->
 <g id="node200" class="node">
 <title>n199</title>
-<ellipse fill="none" stroke="black" cx="4596.12" cy="-549" rx="124.03" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4596.12" cy="-549" rx="124.03" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4596.12" y="-543.95" font-family="Times,serif" font-size="14.00">sometimes_hides_from_spells</text>
 </g>
 <!-- n197&#45;&gt;n199 -->
@@ -2617,7 +2617,7 @@
 <!-- n200 -->
 <g id="node201" class="node">
 <title>n200</title>
-<polygon fill="none" stroke="black" points="4587.12,-478.5 4533.12,-478.5 4533.12,-442.5 4587.12,-442.5 4587.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4587.12,-478.5 4533.12,-478.5 4533.12,-442.5 4587.12,-442.5 4587.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="4560.12" y="-455.45" font-family="Times,serif" font-size="14.00">tesla</text>
 </g>
 <!-- n199&#45;&gt;n200 -->
@@ -2630,7 +2630,7 @@
 <!-- n201 -->
 <g id="node202" class="node">
 <title>n201</title>
-<ellipse fill="none" stroke="black" cx="4660.12" cy="-460.5" rx="54.93" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4660.12" cy="-460.5" rx="54.93" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4660.12" y="-455.45" font-family="Times,serif" font-size="14.00">elixir_boost</text>
 </g>
 <!-- n199&#45;&gt;n201 -->
@@ -2643,7 +2643,7 @@
 <!-- n202 -->
 <g id="node203" class="node">
 <title>n202</title>
-<polygon fill="none" stroke="black" points="4661.38,-390 4562.88,-390 4562.88,-354 4661.38,-354 4661.38,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4661.38,-390 4562.88,-390 4562.88,-354 4661.38,-354 4661.38,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="4612.12" y="-366.95" font-family="Times,serif" font-size="14.00">elixir_collector</text>
 </g>
 <!-- n201&#45;&gt;n202 -->
@@ -2656,7 +2656,7 @@
 <!-- n203 -->
 <g id="node204" class="node">
 <title>n203</title>
-<polygon fill="none" stroke="black" points="4734.62,-390 4679.62,-390 4679.62,-354 4734.62,-354 4734.62,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4734.62,-390 4679.62,-390 4679.62,-354 4734.62,-354 4734.62,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="4707.12" y="-366.95" font-family="Times,serif" font-size="14.00">cannon</text>
 </g>
 <!-- n201&#45;&gt;n203 -->
@@ -2669,7 +2669,7 @@
 <!-- n205 -->
 <g id="node206" class="node">
 <title>n205</title>
-<ellipse fill="none" stroke="black" cx="4950.12" cy="-814.5" rx="89.23" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4950.12" cy="-814.5" rx="89.23" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4950.12" y="-809.45" font-family="Times,serif" font-size="14.00">damage_flying_units</text>
 </g>
 <!-- n204&#45;&gt;n205 -->
@@ -2682,7 +2682,7 @@
 <!-- n230 -->
 <g id="node231" class="node">
 <title>n230</title>
-<ellipse fill="none" stroke="black" cx="5212.12" cy="-814.5" rx="109.19" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5212.12" cy="-814.5" rx="109.19" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5212.12" y="-809.45" font-family="Times,serif" font-size="14.00">can_spawn_it_everywhere</text>
 </g>
 <!-- n204&#45;&gt;n230 -->
@@ -2695,7 +2695,7 @@
 <!-- n206 -->
 <g id="node207" class="node">
 <title>n206</title>
-<ellipse fill="none" stroke="black" cx="4855.12" cy="-726" rx="42.65" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4855.12" cy="-726" rx="42.65" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4855.12" y="-720.95" font-family="Times,serif" font-size="14.00">stunning</text>
 </g>
 <!-- n205&#45;&gt;n206 -->
@@ -2708,7 +2708,7 @@
 <!-- n221 -->
 <g id="node222" class="node">
 <title>n221</title>
-<ellipse fill="none" stroke="black" cx="5047.12" cy="-726" rx="106.63" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5047.12" cy="-726" rx="106.63" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5047.12" y="-720.95" font-family="Times,serif" font-size="14.00">spawn_goblins_anywhere</text>
 </g>
 <!-- n205&#45;&gt;n221 -->
@@ -2721,7 +2721,7 @@
 <!-- n207 -->
 <g id="node208" class="node">
 <title>n207</title>
-<polygon fill="none" stroke="black" points="4710.12,-655.5 4656.12,-655.5 4656.12,-619.5 4710.12,-619.5 4710.12,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4710.12,-655.5 4656.12,-655.5 4656.12,-619.5 4710.12,-619.5 4710.12,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="4683.12" y="-632.45" font-family="Times,serif" font-size="14.00">zap</text>
 </g>
 <!-- n206&#45;&gt;n207 -->
@@ -2734,7 +2734,7 @@
 <!-- n208 -->
 <g id="node209" class="node">
 <title>n208</title>
-<ellipse fill="none" stroke="black" cx="4855.12" cy="-637.5" rx="126.59" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4855.12" cy="-637.5" rx="126.59" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4855.12" y="-632.45" font-family="Times,serif" font-size="14.00">slows_down_and_pushes_back</text>
 </g>
 <!-- n206&#45;&gt;n208 -->
@@ -2747,7 +2747,7 @@
 <!-- n209 -->
 <g id="node210" class="node">
 <title>n209</title>
-<polygon fill="none" stroke="black" points="4843.75,-567 4738.5,-567 4738.5,-531 4843.75,-531 4843.75,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4843.75,-567 4738.5,-567 4738.5,-531 4843.75,-531 4843.75,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="4791.12" y="-543.95" font-family="Times,serif" font-size="14.00">gigant_snowball</text>
 </g>
 <!-- n208&#45;&gt;n209 -->
@@ -2760,7 +2760,7 @@
 <!-- n210 -->
 <g id="node211" class="node">
 <title>n210</title>
-<ellipse fill="none" stroke="black" cx="4949.12" cy="-549" rx="87.69" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4949.12" cy="-549" rx="87.69" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4949.12" y="-543.95" font-family="Times,serif" font-size="14.00">killed_the_dinosaurs</text>
 </g>
 <!-- n208&#45;&gt;n210 -->
@@ -2773,7 +2773,7 @@
 <!-- n211 -->
 <g id="node212" class="node">
 <title>n211</title>
-<polygon fill="none" stroke="black" points="4925.62,-478.5 4870.62,-478.5 4870.62,-442.5 4925.62,-442.5 4925.62,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4925.62,-478.5 4870.62,-478.5 4870.62,-442.5 4925.62,-442.5 4925.62,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="4898.12" y="-455.45" font-family="Times,serif" font-size="14.00">fireball</text>
 </g>
 <!-- n210&#45;&gt;n211 -->
@@ -2786,7 +2786,7 @@
 <!-- n212 -->
 <g id="node213" class="node">
 <title>n212</title>
-<ellipse fill="none" stroke="black" cx="4989.12" cy="-460.5" rx="45.72" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="4989.12" cy="-460.5" rx="45.72" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="4989.12" y="-455.45" font-family="Times,serif" font-size="14.00">speed_up</text>
 </g>
 <!-- n210&#45;&gt;n212 -->
@@ -2799,7 +2799,7 @@
 <!-- n213 -->
 <g id="node214" class="node">
 <title>n213</title>
-<polygon fill="none" stroke="black" points="4943.12,-390 4889.12,-390 4889.12,-354 4943.12,-354 4943.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="4943.12,-390 4889.12,-390 4889.12,-354 4943.12,-354 4943.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="4916.12" y="-366.95" font-family="Times,serif" font-size="14.00">rage</text>
 </g>
 <!-- n212&#45;&gt;n213 -->
@@ -2812,7 +2812,7 @@
 <!-- n214 -->
 <g id="node215" class="node">
 <title>n214</title>
-<ellipse fill="none" stroke="black" cx="5041.12" cy="-372" rx="80.01" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5041.12" cy="-372" rx="80.01" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5041.12" y="-366.95" font-family="Times,serif" font-size="14.00">turns_into_goblins</text>
 </g>
 <!-- n212&#45;&gt;n214 -->
@@ -2825,7 +2825,7 @@
 <!-- n215 -->
 <g id="node216" class="node">
 <title>n215</title>
-<polygon fill="none" stroke="black" points="5050,-301.5 4964.25,-301.5 4964.25,-265.5 5050,-265.5 5050,-301.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5050,-301.5 4964.25,-301.5 4964.25,-265.5 5050,-265.5 5050,-301.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5007.12" y="-278.45" font-family="Times,serif" font-size="14.00">goblin_curse</text>
 </g>
 <!-- n214&#45;&gt;n215 -->
@@ -2838,7 +2838,7 @@
 <!-- n216 -->
 <g id="node217" class="node">
 <title>n216</title>
-<ellipse fill="none" stroke="black" cx="5099.12" cy="-283.5" rx="30.88" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5099.12" cy="-283.5" rx="30.88" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5099.12" y="-278.45" font-family="Times,serif" font-size="14.00">drags</text>
 </g>
 <!-- n214&#45;&gt;n216 -->
@@ -2851,7 +2851,7 @@
 <!-- n217 -->
 <g id="node218" class="node">
 <title>n217</title>
-<polygon fill="none" stroke="black" points="5094.75,-213 5037.5,-213 5037.5,-177 5094.75,-177 5094.75,-213"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5094.75,-213 5037.5,-213 5037.5,-177 5094.75,-177 5094.75,-213"/>
 <text xml:space="preserve" text-anchor="middle" x="5066.12" y="-189.95" font-family="Times,serif" font-size="14.00">tornado</text>
 </g>
 <!-- n216&#45;&gt;n217 -->
@@ -2864,7 +2864,7 @@
 <!-- n218 -->
 <g id="node219" class="node">
 <title>n218</title>
-<ellipse fill="none" stroke="black" cx="5154.12" cy="-195" rx="41.12" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5154.12" cy="-195" rx="41.12" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5154.12" y="-189.95" font-family="Times,serif" font-size="14.00">delivery</text>
 </g>
 <!-- n216&#45;&gt;n218 -->
@@ -2877,7 +2877,7 @@
 <!-- n219 -->
 <g id="node220" class="node">
 <title>n219</title>
-<polygon fill="none" stroke="black" points="5155.5,-124.5 5060.75,-124.5 5060.75,-88.5 5155.5,-88.5 5155.5,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5155.5,-124.5 5060.75,-124.5 5060.75,-88.5 5155.5,-88.5 5155.5,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5108.12" y="-101.45" font-family="Times,serif" font-size="14.00">royal_delivery</text>
 </g>
 <!-- n218&#45;&gt;n219 -->
@@ -2890,7 +2890,7 @@
 <!-- n220 -->
 <g id="node221" class="node">
 <title>n220</title>
-<polygon fill="none" stroke="black" points="5227.12,-124.5 5173.12,-124.5 5173.12,-88.5 5227.12,-88.5 5227.12,-124.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5227.12,-124.5 5173.12,-124.5 5173.12,-88.5 5227.12,-88.5 5227.12,-124.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5200.12" y="-101.45" font-family="Times,serif" font-size="14.00">arrows</text>
 </g>
 <!-- n218&#45;&gt;n220 -->
@@ -2903,7 +2903,7 @@
 <!-- n222 -->
 <g id="node223" class="node">
 <title>n222</title>
-<polygon fill="none" stroke="black" points="5094.88,-655.5 4999.38,-655.5 4999.38,-619.5 5094.88,-619.5 5094.88,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5094.88,-655.5 4999.38,-655.5 4999.38,-619.5 5094.88,-619.5 5094.88,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5047.12" y="-632.45" font-family="Times,serif" font-size="14.00">goblin_barrel_</text>
 </g>
 <!-- n221&#45;&gt;n222 -->
@@ -2916,7 +2916,7 @@
 <!-- n223 -->
 <g id="node224" class="node">
 <title>n223</title>
-<ellipse fill="none" stroke="black" cx="5187.12" cy="-637.5" rx="73.87" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5187.12" cy="-637.5" rx="73.87" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5187.12" y="-632.45" font-family="Times,serif" font-size="14.00">log_for_destitute</text>
 </g>
 <!-- n221&#45;&gt;n223 -->
@@ -2929,7 +2929,7 @@
 <!-- n224 -->
 <g id="node225" class="node">
 <title>n224</title>
-<polygon fill="none" stroke="black" points="5159.75,-567 5054.5,-567 5054.5,-531 5159.75,-531 5159.75,-567"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5159.75,-567 5054.5,-567 5054.5,-531 5159.75,-531 5159.75,-567"/>
 <text xml:space="preserve" text-anchor="middle" x="5107.12" y="-543.95" font-family="Times,serif" font-size="14.00">barbarian_barrel</text>
 </g>
 <!-- n223&#45;&gt;n224 -->
@@ -2942,7 +2942,7 @@
 <!-- n225 -->
 <g id="node226" class="node">
 <title>n225</title>
-<ellipse fill="none" stroke="black" cx="5226.12" cy="-549" rx="48.28" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5226.12" cy="-549" rx="48.28" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5226.12" y="-543.95" font-family="Times,serif" font-size="14.00">duplicates</text>
 </g>
 <!-- n223&#45;&gt;n225 -->
@@ -2955,7 +2955,7 @@
 <!-- n226 -->
 <g id="node227" class="node">
 <title>n226</title>
-<polygon fill="none" stroke="black" points="5124.12,-478.5 5070.12,-478.5 5070.12,-442.5 5124.12,-442.5 5124.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5124.12,-478.5 5070.12,-478.5 5070.12,-442.5 5124.12,-442.5 5124.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5097.12" y="-455.45" font-family="Times,serif" font-size="14.00">clone</text>
 </g>
 <!-- n225&#45;&gt;n226 -->
@@ -2968,7 +2968,7 @@
 <!-- n227 -->
 <g id="node228" class="node">
 <title>n227</title>
-<ellipse fill="none" stroke="black" cx="5226.12" cy="-460.5" rx="83.6" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5226.12" cy="-460.5" rx="83.6" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5226.12" y="-455.45" font-family="Times,serif" font-size="14.00">good_for_buildings</text>
 </g>
 <!-- n225&#45;&gt;n227 -->
@@ -2981,7 +2981,7 @@
 <!-- n228 -->
 <g id="node229" class="node">
 <title>n228</title>
-<polygon fill="none" stroke="black" points="5225.75,-390 5150.5,-390 5150.5,-354 5225.75,-354 5225.75,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5225.75,-390 5150.5,-390 5150.5,-354 5225.75,-354 5225.75,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="5188.12" y="-366.95" font-family="Times,serif" font-size="14.00">earthquake</text>
 </g>
 <!-- n227&#45;&gt;n228 -->
@@ -2994,7 +2994,7 @@
 <!-- n229 -->
 <g id="node230" class="node">
 <title>n229</title>
-<polygon fill="none" stroke="black" points="5298.12,-390 5244.12,-390 5244.12,-354 5298.12,-354 5298.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5298.12,-390 5244.12,-390 5244.12,-354 5298.12,-354 5298.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="5271.12" y="-366.95" font-family="Times,serif" font-size="14.00">log</text>
 </g>
 <!-- n227&#45;&gt;n229 -->
@@ -3007,7 +3007,7 @@
 <!-- n231 -->
 <g id="node232" class="node">
 <title>n231</title>
-<polygon fill="none" stroke="black" points="5247.12,-744 5177.12,-744 5177.12,-708 5247.12,-708 5247.12,-744"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5247.12,-744 5177.12,-744 5177.12,-708 5247.12,-708 5247.12,-744"/>
 <text xml:space="preserve" text-anchor="middle" x="5212.12" y="-720.95" font-family="Times,serif" font-size="14.00">graveyard</text>
 </g>
 <!-- n230&#45;&gt;n231 -->
@@ -3020,7 +3020,7 @@
 <!-- n232 -->
 <g id="node233" class="node">
 <title>n232</title>
-<ellipse fill="none" stroke="black" cx="5351.12" cy="-726" rx="76.43" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5351.12" cy="-726" rx="76.43" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5351.12" y="-720.95" font-family="Times,serif" font-size="14.00">mirrors_last_card</text>
 </g>
 <!-- n230&#45;&gt;n232 -->
@@ -3033,7 +3033,7 @@
 <!-- n233 -->
 <g id="node234" class="node">
 <title>n233</title>
-<polygon fill="none" stroke="black" points="5378.12,-655.5 5324.12,-655.5 5324.12,-619.5 5378.12,-619.5 5378.12,-655.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5378.12,-655.5 5324.12,-655.5 5324.12,-619.5 5378.12,-619.5 5378.12,-655.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5351.12" y="-632.45" font-family="Times,serif" font-size="14.00">mirror</text>
 </g>
 <!-- n232&#45;&gt;n233 -->
@@ -3046,7 +3046,7 @@
 <!-- n234 -->
 <g id="node235" class="node">
 <title>n234</title>
-<ellipse fill="none" stroke="black" cx="5426.12" cy="-637.5" rx="29.86" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5426.12" cy="-637.5" rx="29.86" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5426.12" y="-632.45" font-family="Times,serif" font-size="14.00">stops</text>
 </g>
 <!-- n232&#45;&gt;n234 -->
@@ -3059,7 +3059,7 @@
 <!-- n235 -->
 <g id="node236" class="node">
 <title>n235</title>
-<ellipse fill="none" stroke="black" cx="5426.12" cy="-549" rx="43.16" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5426.12" cy="-549" rx="43.16" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5426.12" y="-543.95" font-family="Times,serif" font-size="14.00">not_cold</text>
 </g>
 <!-- n234&#45;&gt;n235 -->
@@ -3072,7 +3072,7 @@
 <!-- n238 -->
 <g id="node239" class="node">
 <title>n238</title>
-<ellipse fill="none" stroke="black" cx="5578.12" cy="-549" rx="78.99" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5578.12" cy="-549" rx="78.99" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5578.12" y="-543.95" font-family="Times,serif" font-size="14.00">sustained_damage</text>
 </g>
 <!-- n234&#45;&gt;n238 -->
@@ -3085,7 +3085,7 @@
 <!-- n236 -->
 <g id="node237" class="node">
 <title>n236</title>
-<polygon fill="none" stroke="black" points="5382.12,-478.5 5328.12,-478.5 5328.12,-442.5 5382.12,-442.5 5382.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5382.12,-478.5 5328.12,-478.5 5328.12,-442.5 5382.12,-442.5 5382.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5355.12" y="-455.45" font-family="Times,serif" font-size="14.00">vines</text>
 </g>
 <!-- n235&#45;&gt;n236 -->
@@ -3098,7 +3098,7 @@
 <!-- n237 -->
 <g id="node238" class="node">
 <title>n237</title>
-<polygon fill="none" stroke="black" points="5454.12,-478.5 5400.12,-478.5 5400.12,-442.5 5454.12,-442.5 5454.12,-478.5"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5454.12,-478.5 5400.12,-478.5 5400.12,-442.5 5454.12,-442.5 5454.12,-478.5"/>
 <text xml:space="preserve" text-anchor="middle" x="5427.12" y="-455.45" font-family="Times,serif" font-size="14.00">freeze</text>
 </g>
 <!-- n235&#45;&gt;n237 -->
@@ -3111,7 +3111,7 @@
 <!-- n239 -->
 <g id="node240" class="node">
 <title>n239</title>
-<ellipse fill="none" stroke="black" cx="5578.12" cy="-460.5" rx="105.6" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5578.12" cy="-460.5" rx="105.6" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5578.12" y="-455.45" font-family="Times,serif" font-size="14.00">depends_on_the_quantity</text>
 </g>
 <!-- n238&#45;&gt;n239 -->
@@ -3124,7 +3124,7 @@
 <!-- n242 -->
 <g id="node243" class="node">
 <title>n242</title>
-<ellipse fill="none" stroke="black" cx="5795.12" cy="-460.5" rx="93.83" ry="18"/>
+<ellipse fill="#6fa0d5" stroke="#6fa0d5" cx="5795.12" cy="-460.5" rx="93.83" ry="18"/>
 <text xml:space="preserve" text-anchor="middle" x="5795.12" y="-455.45" font-family="Times,serif" font-size="14.00">three_powerful_blows</text>
 </g>
 <!-- n238&#45;&gt;n242 -->
@@ -3137,7 +3137,7 @@
 <!-- n240 -->
 <g id="node241" class="node">
 <title>n240</title>
-<polygon fill="none" stroke="black" points="5564.12,-390 5510.12,-390 5510.12,-354 5564.12,-354 5564.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5564.12,-390 5510.12,-390 5510.12,-354 5564.12,-354 5564.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="5537.12" y="-366.95" font-family="Times,serif" font-size="14.00">void</text>
 </g>
 <!-- n239&#45;&gt;n240 -->
@@ -3150,7 +3150,7 @@
 <!-- n241 -->
 <g id="node242" class="node">
 <title>n241</title>
-<polygon fill="none" stroke="black" points="5636.12,-390 5582.12,-390 5582.12,-354 5636.12,-354 5636.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5636.12,-390 5582.12,-390 5582.12,-354 5636.12,-354 5636.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="5609.12" y="-366.95" font-family="Times,serif" font-size="14.00">poison</text>
 </g>
 <!-- n239&#45;&gt;n241 -->
@@ -3163,7 +3163,7 @@
 <!-- n243 -->
 <g id="node244" class="node">
 <title>n243</title>
-<polygon fill="none" stroke="black" points="5788.5,-390 5723.75,-390 5723.75,-354 5788.5,-354 5788.5,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5788.5,-390 5723.75,-390 5723.75,-354 5788.5,-354 5788.5,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="5756.12" y="-366.95" font-family="Times,serif" font-size="14.00">lightning</text>
 </g>
 <!-- n242&#45;&gt;n243 -->
@@ -3176,7 +3176,7 @@
 <!-- n244 -->
 <g id="node245" class="node">
 <title>n244</title>
-<polygon fill="none" stroke="black" points="5860.12,-390 5806.12,-390 5806.12,-354 5860.12,-354 5860.12,-390"/>
+<polygon fill="#86d14d" stroke="#86d14d" points="5860.12,-390 5806.12,-390 5806.12,-354 5860.12,-354 5860.12,-390"/>
 <text xml:space="preserve" text-anchor="middle" x="5833.12" y="-366.95" font-family="Times,serif" font-size="14.00">rocket</text>
 </g>
 <!-- n242&#45;&gt;n244 -->
