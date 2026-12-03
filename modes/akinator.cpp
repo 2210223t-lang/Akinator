@@ -30,7 +30,7 @@ guess ( tree_man* tree )
 
     while ( curr->nope || curr->yup )
     {
-        speak( curr->sentence, curr->sentence_size );
+        say_node( curr );
 
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
 
@@ -57,7 +57,7 @@ guess ( tree_man* tree )
             return Success;
         }
     }
-    speak( curr->sentence, curr->sentence_size );
+    say_node( curr );
     //TODO add asking about satisfied r not user with answer
     return Success;
 }

@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include <assert.h>
 #include <string.h>
+#include <getopt.h>
+#include <unistd.h>
 
 #include "../akin_config.h"
 #include "../debug/debug_utility.h"
@@ -12,21 +14,33 @@
 #include "compare.h"
 #include "change.h"
 #include "../debug/dump.h"
+#include "../graph/graphics.h"
+#include "../debug/debug_utility.h"
 
 
 
-int
+void
 Terminal ( int argc, char** argv )
 {
-    if ( argc > 2 )
-    {
-        if ( !strcmp( "-voicemode", argv[ 1 ] ) )
-            if ( open_channel( argv[ 2 ] ) == voiceNotFound )
-                printf( "Cannot find voice specified. Running program with common voice.\n" );
+    int ch = 0;
 
-        return VOICE_CHANGE;
+    while ( ( ch = getopt( argc, argv, "v:q" ) ) != -1 )
+    {
+        switch ( ch )
+        {
+            case 'v':
+                if ( open_channel( optarg ) == voiceNotFound )
+                    printf( "Cannot find voice specified.\n" );
+                break;
+            case 'q':
+                switch_quiz();
+                break;
+
+            default:
+                printlg( "Error: Getopt failure.\n\n" );
+                return;
+        }
     }
-    return NO_VOICE_CHANGE;
 }
 
 
@@ -66,7 +80,7 @@ run_prog ( int argc, char** argv )
     tree_man data = read_src( 0 );
 
     char d = 0;
-    while ( scanf( " %c", &d ) == 1 && ( d == '1' || d == '2' || d == '3' || d == '4' ) )
+    while ( scanf( "%c", &d ) == 1 && ( d == '1' || d == '2' || d == '3' || d == '4' ) )
     {
 
     check( data.status - Failure, "Failed to read from src-file. Data-base corruption " );

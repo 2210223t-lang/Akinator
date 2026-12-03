@@ -4,6 +4,7 @@
 #include <string.h>
 
 #include "../akin_config.h"
+#include "../debug/colours.h"
 
 
 static SpeechChannel chan = 0;
@@ -56,7 +57,9 @@ say_node ( node* current )
 
     if ( chan == 0 )
     {
+        printf( HCYN );
         my_print( current->sentence, current->sentence_size );
+        printf( reset "\nEnter answer: " );
         return Success;
     }
 
