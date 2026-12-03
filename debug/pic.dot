@@ -1,492 +1,528 @@
 digraph {
   graph [ rankdir=TB ];
-  n0 [shape=ellipse, color = "#6fa0d5", style = filled, label="is_moving"]
+  n0 [shape=ellipse, color = "#6fa0d5", style = filled, label="Not connected with uni?"]
   n0 -> n1 [ color = "#05ee5a", label="yup"];
-  n1 [shape=ellipse, color = "#6fa0d5", style = filled, label="alive"]
+  n1 [shape=ellipse, color = "#6fa0d5", style = filled, label="is moving?"]
   n1 -> n2 [ color = "#05ee5a", label="yup"];
-  n2 [shape=ellipse, color = "#6fa0d5", style = filled, label="person"]
+  n2 [shape=ellipse, color = "#6fa0d5", style = filled, label="alive?"]
   n2 -> n3 [ color = "#05ee5a", label="yup"];
-  n3 [shape=ellipse, color = "#6fa0d5", style = filled, label="magic"]
+  n3 [shape=ellipse, color = "#6fa0d5", style = filled, label="person?"]
   n3 -> n4 [ color = "#05ee5a", label="yup"];
-  n4 [shape=ellipse, color = "#6fa0d5", style = filled, label="man"]
+  n4 [shape=ellipse, color = "#6fa0d5", style = filled, label="magic?"]
   n4 -> n5 [ color = "#05ee5a", label="yup"];
-  n5 [shape=ellipse, color = "#6fa0d5", style = filled, label="he_is_electro"]
+  n5 [shape=ellipse, color = "#6fa0d5", style = filled, label="man?"]
   n5 -> n6 [ color = "#05ee5a", label="yup"];
-  n6 [shape=box, color = "#86d14d", style = filled, label="thunderer"]
-  n5 -> n7 [ color = "#ee0595", label="nope"];
-  n7 [shape=ellipse, color = "#6fa0d5", style = filled, label="flashes"]
-  n7 -> n8 [ color = "#05ee5a", label="yup"];
-  n8 [shape=box, color = "#86d14d", style = filled, label="magic_archer"]
-  n7 -> n9 [ color = "#ee0595", label="nope"];
-  n9 [shape=ellipse, color = "#6fa0d5", style = filled, label="Ice"]
-  n9 -> n10 [ color = "#05ee5a", label="yup"];
-  n10 [shape=box, color = "#86d14d", style = filled, label="ice_wizard"]
-  n9 -> n11 [ color = "#ee0595", label="nope"];
-  n11 [shape=ellipse, color = "#6fa0d5", style = filled, label="prays"]
-  n11 -> n12 [ color = "#05ee5a", label="yup"];
-  n12 [shape=box, color = "#86d14d", style = filled, label="monk"]
-  n11 -> n13 [ color = "#ee0595", label="nope"];
-  n13 [shape=box, color = "#86d14d", style = filled, label="wizard"]
-  n4 -> n14 [ color = "#ee0595", label="nope"];
-  n14 [shape=ellipse, color = "#6fa0d5", style = filled, label="legendary_card"]
-  n14 -> n15 [ color = "#05ee5a", label="yup"];
-  n15 [shape=ellipse, color = "#6fa0d5", style = filled, label="turns_enemies_into_pigs"]
+  n6 [shape=ellipse, color = "#6fa0d5", style = filled, label="he is electro?"]
+  n6 -> n7 [ color = "#05ee5a", label="yup"];
+  n7 [shape=box, color = "#86d14d", style = filled, label="thunderer"]
+  n6 -> n8 [ color = "#ee0595", label="nope"];
+  n8 [shape=ellipse, color = "#6fa0d5", style = filled, label="flashes?"]
+  n8 -> n9 [ color = "#05ee5a", label="yup"];
+  n9 [shape=box, color = "#86d14d", style = filled, label="magic archer"]
+  n8 -> n10 [ color = "#ee0595", label="nope"];
+  n10 [shape=ellipse, color = "#6fa0d5", style = filled, label="Ice?"]
+  n10 -> n11 [ color = "#05ee5a", label="yup"];
+  n11 [shape=box, color = "#86d14d", style = filled, label="ice wizard"]
+  n10 -> n12 [ color = "#ee0595", label="nope"];
+  n12 [shape=ellipse, color = "#6fa0d5", style = filled, label="prays?"]
+  n12 -> n13 [ color = "#05ee5a", label="yup"];
+  n13 [shape=box, color = "#86d14d", style = filled, label="monk"]
+  n12 -> n14 [ color = "#ee0595", label="nope"];
+  n14 [shape=box, color = "#86d14d", style = filled, label="wizard"]
+  n5 -> n15 [ color = "#ee0595", label="nope"];
+  n15 [shape=ellipse, color = "#6fa0d5", style = filled, label="legendary card?"]
   n15 -> n16 [ color = "#05ee5a", label="yup"];
-  n16 [shape=box, color = "#86d14d", style = filled, label="mother_witch"]
-  n15 -> n17 [ color = "#ee0595", label="nope"];
-  n17 [shape=ellipse, color = "#6fa0d5", style = filled, label="flies_on_a_dragon"]
-  n17 -> n18 [ color = "#05ee5a", label="yup"];
-  n18 [shape=box, color = "#86d14d", style = filled, label="spirit_empress"]
-  n17 -> n19 [ color = "#ee0595", label="nope"];
-  n19 [shape=box, color = "#86d14d", style = filled, label="night_witch"]
-  n14 -> n20 [ color = "#ee0595", label="nope"];
-  n20 [shape=ellipse, color = "#6fa0d5", style = filled, label="Heal"]
-  n20 -> n21 [ color = "#05ee5a", label="yup"];
-  n21 [shape=box, color = "#86d14d", style = filled, label="battle_healer"]
-  n20 -> n22 [ color = "#ee0595", label="nope"];
-  n22 [shape=ellipse, color = "#6fa0d5", style = filled, label="Gigant"]
-  n22 -> n23 [ color = "#05ee5a", label="yup"];
-  n23 [shape=box, color = "#86d14d", style = filled, label="rune_gigant"]
-  n22 -> n24 [ color = "#ee0595", label="nope"];
-  n24 [shape=box, color = "#86d14d", style = filled, label="witch"]
-  n3 -> n25 [ color = "#ee0595", label="nope"];
-  n25 [shape=ellipse, color = "#6fa0d5", style = filled, label="close_fight"]
-  n25 -> n26 [ color = "#05ee5a", label="yup"];
-  n26 [shape=ellipse, color = "#6fa0d5", style = filled, label="many_fighters"]
+  n16 [shape=ellipse, color = "#6fa0d5", style = filled, label="turns enemies into pigs?"]
+  n16 -> n17 [ color = "#05ee5a", label="yup"];
+  n17 [shape=box, color = "#86d14d", style = filled, label="mother witch"]
+  n16 -> n18 [ color = "#ee0595", label="nope"];
+  n18 [shape=ellipse, color = "#6fa0d5", style = filled, label="flies on a dragon?"]
+  n18 -> n19 [ color = "#05ee5a", label="yup"];
+  n19 [shape=box, color = "#86d14d", style = filled, label="spirit empress"]
+  n18 -> n20 [ color = "#ee0595", label="nope"];
+  n20 [shape=box, color = "#86d14d", style = filled, label="night witch"]
+  n15 -> n21 [ color = "#ee0595", label="nope"];
+  n21 [shape=ellipse, color = "#6fa0d5", style = filled, label="Heal?"]
+  n21 -> n22 [ color = "#05ee5a", label="yup"];
+  n22 [shape=box, color = "#86d14d", style = filled, label="battle healer"]
+  n21 -> n23 [ color = "#ee0595", label="nope"];
+  n23 [shape=ellipse, color = "#6fa0d5", style = filled, label="Gigant?"]
+  n23 -> n24 [ color = "#05ee5a", label="yup"];
+  n24 [shape=box, color = "#86d14d", style = filled, label="rune gigant"]
+  n23 -> n25 [ color = "#ee0595", label="nope"];
+  n25 [shape=box, color = "#86d14d", style = filled, label="witch"]
+  n4 -> n26 [ color = "#ee0595", label="nope"];
+  n26 [shape=ellipse, color = "#6fa0d5", style = filled, label="close fight?"]
   n26 -> n27 [ color = "#05ee5a", label="yup"];
-  n27 [shape=ellipse, color = "#6fa0d5", style = filled, label="they_are_attacking_only_tower"]
+  n27 [shape=ellipse, color = "#6fa0d5", style = filled, label="many fighters?"]
   n27 -> n28 [ color = "#05ee5a", label="yup"];
-  n28 [shape=box, color = "#86d14d", style = filled, label="battle_ram"]
-  n27 -> n29 [ color = "#ee0595", label="nope"];
-  n29 [shape=ellipse, color = "#6fa0d5", style = filled, label="they_are_yellow"]
-  n29 -> n30 [ color = "#05ee5a", label="yup"];
-  n30 [shape=ellipse, color = "#6fa0d5", style = filled, label="LGBT"]
+  n28 [shape=ellipse, color = "#6fa0d5", style = filled, label="they are attacking only tower?"]
+  n28 -> n29 [ color = "#05ee5a", label="yup"];
+  n29 [shape=box, color = "#86d14d", style = filled, label="battle ram"]
+  n28 -> n30 [ color = "#ee0595", label="nope"];
+  n30 [shape=ellipse, color = "#6fa0d5", style = filled, label="they are yellow?"]
   n30 -> n31 [ color = "#05ee5a", label="yup"];
-  n31 [shape=box, color = "#86d14d", style = filled, label="elite_barbarians"]
-  n30 -> n32 [ color = "#ee0595", label="nope"];
-  n32 [shape=box, color = "#86d14d", style = filled, label="barbarians"]
-  n29 -> n33 [ color = "#ee0595", label="nope"];
-  n33 [shape=ellipse, color = "#6fa0d5", style = filled, label="across_the_entire_map"]
-  n33 -> n34 [ color = "#05ee5a", label="yup"];
-  n34 [shape=box, color = "#86d14d", style = filled, label="royal_recruits"]
-  n33 -> n35 [ color = "#ee0595", label="nope"];
-  n35 [shape=box, color = "#86d14d", style = filled, label="skeleton_army"]
-  n26 -> n36 [ color = "#ee0595", label="nope"];
-  n36 [shape=ellipse, color = "#6fa0d5", style = filled, label="fast"]
-  n36 -> n37 [ color = "#05ee5a", label="yup"];
-  n37 [shape=ellipse, color = "#6fa0d5", style = filled, label="drop_rage_after_death"]
+  n31 [shape=ellipse, color = "#6fa0d5", style = filled, label="LGBT?"]
+  n31 -> n32 [ color = "#05ee5a", label="yup"];
+  n32 [shape=box, color = "#86d14d", style = filled, label="elite barbarians"]
+  n31 -> n33 [ color = "#ee0595", label="nope"];
+  n33 [shape=box, color = "#86d14d", style = filled, label="barbarians"]
+  n30 -> n34 [ color = "#ee0595", label="nope"];
+  n34 [shape=ellipse, color = "#6fa0d5", style = filled, label="across the entire map?"]
+  n34 -> n35 [ color = "#05ee5a", label="yup"];
+  n35 [shape=box, color = "#86d14d", style = filled, label="royal recruits"]
+  n34 -> n36 [ color = "#ee0595", label="nope"];
+  n36 [shape=box, color = "#86d14d", style = filled, label="skeleton army"]
+  n27 -> n37 [ color = "#ee0595", label="nope"];
+  n37 [shape=ellipse, color = "#6fa0d5", style = filled, label="fast?"]
   n37 -> n38 [ color = "#05ee5a", label="yup"];
-  n38 [shape=box, color = "#86d14d", style = filled, label="lumberjack"]
-  n37 -> n39 [ color = "#ee0595", label="nope"];
-  n39 [shape=ellipse, color = "#6fa0d5", style = filled, label="nigger"]
-  n39 -> n40 [ color = "#05ee5a", label="yup"];
-  n40 [shape=ellipse, color = "#6fa0d5", style = filled, label="ram"]
+  n38 [shape=ellipse, color = "#6fa0d5", style = filled, label="drop rage after death?"]
+  n38 -> n39 [ color = "#05ee5a", label="yup"];
+  n39 [shape=box, color = "#86d14d", style = filled, label="lumberjack"]
+  n38 -> n40 [ color = "#ee0595", label="nope"];
+  n40 [shape=ellipse, color = "#6fa0d5", style = filled, label="nigger?"]
   n40 -> n41 [ color = "#05ee5a", label="yup"];
-  n41 [shape=box, color = "#86d14d", style = filled, label="Ram_rider"]
-  n40 -> n42 [ color = "#ee0595", label="nope"];
-  n42 [shape=box, color = "#86d14d", style = filled, label="hog_rider"]
-  n39 -> n43 [ color = "#ee0595", label="nope"];
-  n43 [shape=ellipse, color = "#6fa0d5", style = filled, label="fast_attacks"]
-  n43 -> n44 [ color = "#05ee5a", label="yup"];
-  n44 [shape=ellipse, color = "#6fa0d5", style = filled, label="jump"]
+  n41 [shape=ellipse, color = "#6fa0d5", style = filled, label="ram?"]
+  n41 -> n42 [ color = "#05ee5a", label="yup"];
+  n42 [shape=box, color = "#86d14d", style = filled, label="Ram rider"]
+  n41 -> n43 [ color = "#ee0595", label="nope"];
+  n43 [shape=box, color = "#86d14d", style = filled, label="hog rider"]
+  n40 -> n44 [ color = "#ee0595", label="nope"];
+  n44 [shape=ellipse, color = "#6fa0d5", style = filled, label="fast attacks?"]
   n44 -> n45 [ color = "#05ee5a", label="yup"];
-  n45 [shape=ellipse, color = "#6fa0d5", style = filled, label="Champion"]
+  n45 [shape=ellipse, color = "#6fa0d5", style = filled, label="jump?"]
   n45 -> n46 [ color = "#05ee5a", label="yup"];
-  n46 [shape=box, color = "#86d14d", style = filled, label="boss_bandit"]
-  n45 -> n47 [ color = "#ee0595", label="nope"];
-  n47 [shape=box, color = "#86d14d", style = filled, label="bandit"]
-  n44 -> n48 [ color = "#ee0595", label="nope"];
-  n48 [shape=ellipse, color = "#6fa0d5", style = filled, label="champion"]
-  n48 -> n49 [ color = "#05ee5a", label="yup"];
-  n49 [shape=box, color = "#86d14d", style = filled, label="mighty_miner"]
-  n48 -> n50 [ color = "#ee0595", label="nope"];
-  n50 [shape=box, color = "#86d14d", style = filled, label="berserker"]
-  n43 -> n51 [ color = "#ee0595", label="nope"];
-  n51 [shape=ellipse, color = "#6fa0d5", style = filled, label="dark"]
-  n51 -> n52 [ color = "#05ee5a", label="yup"];
-  n52 [shape=box, color = "#86d14d", style = filled, label="dark_prince"]
-  n51 -> n53 [ color = "#ee0595", label="nope"];
-  n53 [shape=ellipse, color = "#6fa0d5", style = filled, label="shovel"]
-  n53 -> n54 [ color = "#05ee5a", label="yup"];
-  n54 [shape=box, color = "#86d14d", style = filled, label="miner"]
-  n53 -> n55 [ color = "#ee0595", label="nope"];
-  n55 [shape=box, color = "#86d14d", style = filled, label="prince"]
-  n36 -> n56 [ color = "#ee0595", label="nope"];
-  n56 [shape=ellipse, color = "#6fa0d5", style = filled, label="many_units_attacked"]
-  n56 -> n57 [ color = "#05ee5a", label="yup"];
-  n57 [shape=ellipse, color = "#6fa0d5", style = filled, label="attacks_only_towers"]
+  n46 [shape=ellipse, color = "#6fa0d5", style = filled, label="Champion?"]
+  n46 -> n47 [ color = "#05ee5a", label="yup"];
+  n47 [shape=box, color = "#86d14d", style = filled, label="boss bandit"]
+  n46 -> n48 [ color = "#ee0595", label="nope"];
+  n48 [shape=box, color = "#86d14d", style = filled, label="bandit"]
+  n45 -> n49 [ color = "#ee0595", label="nope"];
+  n49 [shape=ellipse, color = "#6fa0d5", style = filled, label="champion?"]
+  n49 -> n50 [ color = "#05ee5a", label="yup"];
+  n50 [shape=box, color = "#86d14d", style = filled, label="mighty miner"]
+  n49 -> n51 [ color = "#ee0595", label="nope"];
+  n51 [shape=box, color = "#86d14d", style = filled, label="berserker"]
+  n44 -> n52 [ color = "#ee0595", label="nope"];
+  n52 [shape=ellipse, color = "#6fa0d5", style = filled, label="dark?"]
+  n52 -> n53 [ color = "#05ee5a", label="yup"];
+  n53 [shape=box, color = "#86d14d", style = filled, label="dark prince"]
+  n52 -> n54 [ color = "#ee0595", label="nope"];
+  n54 [shape=ellipse, color = "#6fa0d5", style = filled, label="shovel?"]
+  n54 -> n55 [ color = "#05ee5a", label="yup"];
+  n55 [shape=box, color = "#86d14d", style = filled, label="miner"]
+  n54 -> n56 [ color = "#ee0595", label="nope"];
+  n56 [shape=box, color = "#86d14d", style = filled, label="prince"]
+  n37 -> n57 [ color = "#ee0595", label="nope"];
+  n57 [shape=ellipse, color = "#6fa0d5", style = filled, label="many units attacked?"]
   n57 -> n58 [ color = "#05ee5a", label="yup"];
-  n58 [shape=box, color = "#86d14d", style = filled, label="electro_gigant"]
-  n57 -> n59 [ color = "#ee0595", label="nope"];
-  n59 [shape=ellipse, color = "#6fa0d5", style = filled, label="GAY"]
-  n59 -> n60 [ color = "#05ee5a", label="yup"];
-  n60 [shape=box, color = "#86d14d", style = filled, label="mega_knight"]
-  n59 -> n61 [ color = "#ee0595", label="nope"];
-  n61 [shape=box, color = "#86d14d", style = filled, label="valkyrie"]
-  n56 -> n62 [ color = "#ee0595", label="nope"];
-  n62 [shape=ellipse, color = "#6fa0d5", style = filled, label="attacks_towers"]
-  n62 -> n63 [ color = "#05ee5a", label="yup"];
-  n63 [shape=box, color = "#86d14d", style = filled, label="gigant"]
-  n62 -> n64 [ color = "#ee0595", label="nope"];
-  n64 [shape=ellipse, color = "#6fa0d5", style = filled, label="anchor"]
-  n64 -> n65 [ color = "#05ee5a", label="yup"];
-  n65 [shape=box, color = "#86d14d", style = filled, label="fisherman"]
-  n64 -> n66 [ color = "#ee0595", label="nope"];
-  n66 [shape=ellipse, color = "#6fa0d5", style = filled, label="hat"]
-  n66 -> n67 [ color = "#05ee5a", label="yup"];
-  n67 [shape=box, color = "#86d14d", style = filled, label="ronin"]
-  n66 -> n68 [ color = "#ee0595", label="nope"];
-  n68 [shape=ellipse, color = "#6fa0d5", style = filled, label="golden"]
-  n68 -> n69 [ color = "#05ee5a", label="yup"];
-  n69 [shape=box, color = "#86d14d", style = filled, label="golden_knight"]
-  n68 -> n70 [ color = "#ee0595", label="nope"];
-  n70 [shape=box, color = "#86d14d", style = filled, label="knight"]
-  n25 -> n71 [ color = "#ee0595", label="nope"];
-  n71 [shape=ellipse, color = "#6fa0d5", style = filled, label="does_not_increase_damage_in_close_proximity"]
-  n71 -> n72 [ color = "#05ee5a", label="yup"];
-  n72 [shape=ellipse, color = "#6fa0d5", style = filled, label="there_are_three_of_them"]
+  n58 [shape=ellipse, color = "#6fa0d5", style = filled, label="attacks only towers?"]
+  n58 -> n59 [ color = "#05ee5a", label="yup"];
+  n59 [shape=box, color = "#86d14d", style = filled, label="electro gigant"]
+  n58 -> n60 [ color = "#ee0595", label="nope"];
+  n60 [shape=ellipse, color = "#6fa0d5", style = filled, label="GAY?"]
+  n60 -> n61 [ color = "#05ee5a", label="yup"];
+  n61 [shape=box, color = "#86d14d", style = filled, label="mega knight"]
+  n60 -> n62 [ color = "#ee0595", label="nope"];
+  n62 [shape=box, color = "#86d14d", style = filled, label="valkyrie"]
+  n57 -> n63 [ color = "#ee0595", label="nope"];
+  n63 [shape=ellipse, color = "#6fa0d5", style = filled, label="attacks towers?"]
+  n63 -> n64 [ color = "#05ee5a", label="yup"];
+  n64 [shape=box, color = "#86d14d", style = filled, label="gigant"]
+  n63 -> n65 [ color = "#ee0595", label="nope"];
+  n65 [shape=ellipse, color = "#6fa0d5", style = filled, label="anchor?"]
+  n65 -> n66 [ color = "#05ee5a", label="yup"];
+  n66 [shape=box, color = "#86d14d", style = filled, label="fisherman"]
+  n65 -> n67 [ color = "#ee0595", label="nope"];
+  n67 [shape=ellipse, color = "#6fa0d5", style = filled, label="hat?"]
+  n67 -> n68 [ color = "#05ee5a", label="yup"];
+  n68 [shape=box, color = "#86d14d", style = filled, label="ronin"]
+  n67 -> n69 [ color = "#ee0595", label="nope"];
+  n69 [shape=ellipse, color = "#6fa0d5", style = filled, label="golden?"]
+  n69 -> n70 [ color = "#05ee5a", label="yup"];
+  n70 [shape=box, color = "#86d14d", style = filled, label="golden knight"]
+  n69 -> n71 [ color = "#ee0595", label="nope"];
+  n71 [shape=box, color = "#86d14d", style = filled, label="knight"]
+  n26 -> n72 [ color = "#ee0595", label="nope"];
+  n72 [shape=ellipse, color = "#6fa0d5", style = filled, label="does not increase damage in close proximity?"]
   n72 -> n73 [ color = "#05ee5a", label="yup"];
-  n73 [shape=ellipse, color = "#6fa0d5", style = filled, label="chewing_gum"]
+  n73 [shape=ellipse, color = "#6fa0d5", style = filled, label="there are three of them?"]
   n73 -> n74 [ color = "#05ee5a", label="yup"];
-  n74 [shape=box, color = "#86d14d", style = filled, label="rascals"]
-  n73 -> n75 [ color = "#ee0595", label="nope"];
-  n75 [shape=box, color = "#86d14d", style = filled, label="three_musketeers"]
-  n72 -> n76 [ color = "#ee0595", label="nope"];
-  n76 [shape=ellipse, color = "#6fa0d5", style = filled, label="only_attacks_buildings"]
-  n76 -> n77 [ color = "#05ee5a", label="yup"];
-  n77 [shape=box, color = "#86d14d", style = filled, label="royal_gigant"]
-  n76 -> n78 [ color = "#ee0595", label="nope"];
-  n78 [shape=ellipse, color = "#6fa0d5", style = filled, label="have_a_bow"]
-  n78 -> n79 [ color = "#05ee5a", label="yup"];
-  n79 [shape=ellipse, color = "#6fa0d5", style = filled, label="she_is_legendary"]
+  n74 [shape=ellipse, color = "#6fa0d5", style = filled, label="chewing gum?"]
+  n74 -> n75 [ color = "#05ee5a", label="yup"];
+  n75 [shape=box, color = "#86d14d", style = filled, label="rascals"]
+  n74 -> n76 [ color = "#ee0595", label="nope"];
+  n76 [shape=box, color = "#86d14d", style = filled, label="three musketeers"]
+  n73 -> n77 [ color = "#ee0595", label="nope"];
+  n77 [shape=ellipse, color = "#6fa0d5", style = filled, label="only attacks buildings?"]
+  n77 -> n78 [ color = "#05ee5a", label="yup"];
+  n78 [shape=box, color = "#86d14d", style = filled, label="royal gigant"]
+  n77 -> n79 [ color = "#ee0595", label="nope"];
+  n79 [shape=ellipse, color = "#6fa0d5", style = filled, label="have a bow?"]
   n79 -> n80 [ color = "#05ee5a", label="yup"];
-  n80 [shape=box, color = "#86d14d", style = filled, label="princess"]
-  n79 -> n81 [ color = "#ee0595", label="nope"];
-  n81 [shape=box, color = "#86d14d", style = filled, label="archers"]
-  n78 -> n82 [ color = "#ee0595", label="nope"];
-  n82 [shape=ellipse, color = "#6fa0d5", style = filled, label="wearing_a_mask"]
-  n82 -> n83 [ color = "#05ee5a", label="yup"];
-  n83 [shape=box, color = "#86d14d", style = filled, label="executioner"]
-  n82 -> n84 [ color = "#ee0595", label="nope"];
-  n84 [shape=ellipse, color = "#6fa0d5", style = filled, label="further"]
-  n84 -> n85 [ color = "#05ee5a", label="yup"];
-  n85 [shape=box, color = "#86d14d", style = filled, label="firecracker"]
-  n84 -> n86 [ color = "#ee0595", label="nope"];
-  n86 [shape=ellipse, color = "#6fa0d5", style = filled, label="X_bow"]
-  n86 -> n87 [ color = "#05ee5a", label="yup"];
-  n87 [shape=box, color = "#86d14d", style = filled, label="archer_queen"]
-  n86 -> n88 [ color = "#ee0595", label="nope"];
-  n88 [shape=box, color = "#86d14d", style = filled, label="musketeer"]
-  n71 -> n89 [ color = "#ee0595", label="nope"];
-  n89 [shape=ellipse, color = "#6fa0d5", style = filled, label="have_guard"]
-  n89 -> n90 [ color = "#05ee5a", label="yup"];
-  n90 [shape=box, color = "#86d14d", style = filled, label="little_prince"]
-  n89 -> n91 [ color = "#ee0595", label="nope"];
-  n91 [shape=box, color = "#86d14d", style = filled, label="hunter"]
-  n2 -> n92 [ color = "#ee0595", label="nope"];
-  n92 [shape=ellipse, color = "#6fa0d5", style = filled, label="fly"]
-  n92 -> n93 [ color = "#05ee5a", label="yup"];
-  n93 [shape=ellipse, color = "#6fa0d5", style = filled, label="electro"]
+  n80 [shape=ellipse, color = "#6fa0d5", style = filled, label="she is legendary?"]
+  n80 -> n81 [ color = "#05ee5a", label="yup"];
+  n81 [shape=box, color = "#86d14d", style = filled, label="princess"]
+  n80 -> n82 [ color = "#ee0595", label="nope"];
+  n82 [shape=box, color = "#86d14d", style = filled, label="archers"]
+  n79 -> n83 [ color = "#ee0595", label="nope"];
+  n83 [shape=ellipse, color = "#6fa0d5", style = filled, label="wearing a mask?"]
+  n83 -> n84 [ color = "#05ee5a", label="yup"];
+  n84 [shape=box, color = "#86d14d", style = filled, label="executioner"]
+  n83 -> n85 [ color = "#ee0595", label="nope"];
+  n85 [shape=ellipse, color = "#6fa0d5", style = filled, label="further?"]
+  n85 -> n86 [ color = "#05ee5a", label="yup"];
+  n86 [shape=box, color = "#86d14d", style = filled, label="firecracker"]
+  n85 -> n87 [ color = "#ee0595", label="nope"];
+  n87 [shape=ellipse, color = "#6fa0d5", style = filled, label="X bow?"]
+  n87 -> n88 [ color = "#05ee5a", label="yup"];
+  n88 [shape=box, color = "#86d14d", style = filled, label="archer queen"]
+  n87 -> n89 [ color = "#ee0595", label="nope"];
+  n89 [shape=box, color = "#86d14d", style = filled, label="musketeer"]
+  n72 -> n90 [ color = "#ee0595", label="nope"];
+  n90 [shape=ellipse, color = "#6fa0d5", style = filled, label="have guard?"]
+  n90 -> n91 [ color = "#05ee5a", label="yup"];
+  n91 [shape=box, color = "#86d14d", style = filled, label="little prince"]
+  n90 -> n92 [ color = "#ee0595", label="nope"];
+  n92 [shape=box, color = "#86d14d", style = filled, label="hunter"]
+  n3 -> n93 [ color = "#ee0595", label="nope"];
+  n93 [shape=ellipse, color = "#6fa0d5", style = filled, label="fly?"]
   n93 -> n94 [ color = "#05ee5a", label="yup"];
-  n94 [shape=box, color = "#86d14d", style = filled, label="eletcrogragon"]
-  n93 -> n95 [ color = "#ee0595", label="nope"];
-  n95 [shape=ellipse, color = "#6fa0d5", style = filled, label="they_are_made_of_bones"]
-  n95 -> n96 [ color = "#05ee5a", label="yup"];
-  n96 [shape=box, color = "#86d14d", style = filled, label="skeleton_dragons"]
-  n95 -> n97 [ color = "#ee0595", label="nope"];
-  n97 [shape=ellipse, color = "#6fa0d5", style = filled, label="they_are_blue"]
-  n97 -> n98 [ color = "#05ee5a", label="yup"];
-  n98 [shape=ellipse, color = "#6fa0d5", style = filled, label="horde"]
+  n94 [shape=ellipse, color = "#6fa0d5", style = filled, label="electro?"]
+  n94 -> n95 [ color = "#05ee5a", label="yup"];
+  n95 [shape=box, color = "#86d14d", style = filled, label="eletcrogragon"]
+  n94 -> n96 [ color = "#ee0595", label="nope"];
+  n96 [shape=ellipse, color = "#6fa0d5", style = filled, label="they are made of bones?"]
+  n96 -> n97 [ color = "#05ee5a", label="yup"];
+  n97 [shape=box, color = "#86d14d", style = filled, label="skeleton dragons"]
+  n96 -> n98 [ color = "#ee0595", label="nope"];
+  n98 [shape=ellipse, color = "#6fa0d5", style = filled, label="they are blue?"]
   n98 -> n99 [ color = "#05ee5a", label="yup"];
-  n99 [shape=box, color = "#86d14d", style = filled, label="minions_horde"]
-  n98 -> n100 [ color = "#ee0595", label="nope"];
-  n100 [shape=ellipse, color = "#6fa0d5", style = filled, label="he_is_big"]
-  n100 -> n101 [ color = "#05ee5a", label="yup"];
-  n101 [shape=ellipse, color = "#6fa0d5", style = filled, label="he_is_gigant"]
+  n99 [shape=ellipse, color = "#6fa0d5", style = filled, label="horde?"]
+  n99 -> n100 [ color = "#05ee5a", label="yup"];
+  n100 [shape=box, color = "#86d14d", style = filled, label="minions horde"]
+  n99 -> n101 [ color = "#ee0595", label="nope"];
+  n101 [shape=ellipse, color = "#6fa0d5", style = filled, label="he is big?"]
   n101 -> n102 [ color = "#05ee5a", label="yup"];
-  n102 [shape=box, color = "#86d14d", style = filled, label="minion_gigant"]
-  n101 -> n103 [ color = "#ee0595", label="nope"];
-  n103 [shape=box, color = "#86d14d", style = filled, label="megaminion"]
-  n100 -> n104 [ color = "#ee0595", label="nope"];
-  n104 [shape=box, color = "#86d14d", style = filled, label="minions"]
-  n97 -> n105 [ color = "#ee0595", label="nope"];
-  n105 [shape=ellipse, color = "#6fa0d5", style = filled, label="inferno"]
-  n105 -> n106 [ color = "#05ee5a", label="yup"];
-  n106 [shape=box, color = "#86d14d", style = filled, label="inferno_dragon"]
-  n105 -> n107 [ color = "#ee0595", label="nope"];
-  n107 [shape=ellipse, color = "#6fa0d5", style = filled, label="five_mobs"]
-  n107 -> n108 [ color = "#05ee5a", label="yup"];
-  n108 [shape=box, color = "#86d14d", style = filled, label="bats"]
-  n107 -> n109 [ color = "#ee0595", label="nope"];
-  n109 [shape=ellipse, color = "#6fa0d5", style = filled, label="may_be_revived"]
-  n109 -> n110 [ color = "#05ee5a", label="yup"];
-  n110 [shape=box, color = "#86d14d", style = filled, label="phoenix"]
-  n109 -> n111 [ color = "#ee0595", label="nope"];
-  n111 [shape=ellipse, color = "#6fa0d5", style = filled, label="fat"]
-  n111 -> n112 [ color = "#05ee5a", label="yup"];
-  n112 [shape=box, color = "#86d14d", style = filled, label="lava_hound"]
-  n111 -> n113 [ color = "#ee0595", label="nope"];
-  n113 [shape=box, color = "#86d14d", style = filled, label="baby_dragon"]
-  n92 -> n114 [ color = "#ee0595", label="nope"];
-  n114 [shape=ellipse, color = "#6fa0d5", style = filled, label="go_fast"]
-  n114 -> n115 [ color = "#05ee5a", label="yup"];
-  n115 [shape=ellipse, color = "#6fa0d5", style = filled, label="only_attack_buildings"]
+  n102 [shape=ellipse, color = "#6fa0d5", style = filled, label="he is gigant?"]
+  n102 -> n103 [ color = "#05ee5a", label="yup"];
+  n103 [shape=box, color = "#86d14d", style = filled, label="minion gigant"]
+  n102 -> n104 [ color = "#ee0595", label="nope"];
+  n104 [shape=box, color = "#86d14d", style = filled, label="megaminion"]
+  n101 -> n105 [ color = "#ee0595", label="nope"];
+  n105 [shape=box, color = "#86d14d", style = filled, label="minions"]
+  n98 -> n106 [ color = "#ee0595", label="nope"];
+  n106 [shape=ellipse, color = "#6fa0d5", style = filled, label="inferno?"]
+  n106 -> n107 [ color = "#05ee5a", label="yup"];
+  n107 [shape=box, color = "#86d14d", style = filled, label="inferno dragon"]
+  n106 -> n108 [ color = "#ee0595", label="nope"];
+  n108 [shape=ellipse, color = "#6fa0d5", style = filled, label="five mobs?"]
+  n108 -> n109 [ color = "#05ee5a", label="yup"];
+  n109 [shape=box, color = "#86d14d", style = filled, label="bats"]
+  n108 -> n110 [ color = "#ee0595", label="nope"];
+  n110 [shape=ellipse, color = "#6fa0d5", style = filled, label="may be revived?"]
+  n110 -> n111 [ color = "#05ee5a", label="yup"];
+  n111 [shape=box, color = "#86d14d", style = filled, label="phoenix"]
+  n110 -> n112 [ color = "#ee0595", label="nope"];
+  n112 [shape=ellipse, color = "#6fa0d5", style = filled, label="fat?"]
+  n112 -> n113 [ color = "#05ee5a", label="yup"];
+  n113 [shape=box, color = "#86d14d", style = filled, label="lava hound"]
+  n112 -> n114 [ color = "#ee0595", label="nope"];
+  n114 [shape=box, color = "#86d14d", style = filled, label="baby dragon"]
+  n93 -> n115 [ color = "#ee0595", label="nope"];
+  n115 [shape=ellipse, color = "#6fa0d5", style = filled, label="go fast?"]
   n115 -> n116 [ color = "#05ee5a", label="yup"];
-  n116 [shape=ellipse, color = "#6fa0d5", style = filled, label="blast"]
+  n116 [shape=ellipse, color = "#6fa0d5", style = filled, label="only attack buildings?"]
   n116 -> n117 [ color = "#05ee5a", label="yup"];
-  n117 [shape=box, color = "#86d14d", style = filled, label="wall_breakers"]
-  n116 -> n118 [ color = "#ee0595", label="nope"];
-  n118 [shape=box, color = "#86d14d", style = filled, label="royal_hogs"]
-  n115 -> n119 [ color = "#ee0595", label="nope"];
-  n119 [shape=ellipse, color = "#6fa0d5", style = filled, label="Light_def"]
-  n119 -> n120 [ color = "#05ee5a", label="yup"];
-  n120 [shape=ellipse, color = "#6fa0d5", style = filled, label="two_elixirs"]
+  n117 [shape=ellipse, color = "#6fa0d5", style = filled, label="blast?"]
+  n117 -> n118 [ color = "#05ee5a", label="yup"];
+  n118 [shape=box, color = "#86d14d", style = filled, label="wall breakers"]
+  n117 -> n119 [ color = "#ee0595", label="nope"];
+  n119 [shape=box, color = "#86d14d", style = filled, label="royal hogs"]
+  n116 -> n120 [ color = "#ee0595", label="nope"];
+  n120 [shape=ellipse, color = "#6fa0d5", style = filled, label="Light def?"]
   n120 -> n121 [ color = "#05ee5a", label="yup"];
-  n121 [shape=ellipse, color = "#6fa0d5", style = filled, label="attack_from_afar"]
+  n121 [shape=ellipse, color = "#6fa0d5", style = filled, label="two elixirs?"]
   n121 -> n122 [ color = "#05ee5a", label="yup"];
-  n122 [shape=box, color = "#86d14d", style = filled, label="spear_goblins"]
-  n121 -> n123 [ color = "#ee0595", label="nope"];
-  n123 [shape=box, color = "#86d14d", style = filled, label="goblins"]
-  n120 -> n124 [ color = "#ee0595", label="nope"];
-  n124 [shape=ellipse, color = "#6fa0d5", style = filled, label="rapid_damage_from_a_distance"]
-  n124 -> n125 [ color = "#05ee5a", label="yup"];
-  n125 [shape=box, color = "#86d14d", style = filled, label="dart_goblin"]
-  n124 -> n126 [ color = "#ee0595", label="nope"];
-  n126 [shape=ellipse, color = "#6fa0d5", style = filled, label="six_mobs"]
-  n126 -> n127 [ color = "#05ee5a", label="yup"];
-  n127 [shape=box, color = "#86d14d", style = filled, label="goblin_gang"]
-  n126 -> n128 [ color = "#ee0595", label="nope"];
-  n128 [shape=ellipse, color = "#6fa0d5", style = filled, label="shield"]
-  n128 -> n129 [ color = "#05ee5a", label="yup"];
-  n129 [shape=box, color = "#86d14d", style = filled, label="guards"]
-  n128 -> n130 [ color = "#ee0595", label="nope"];
-  n130 [shape=box, color = "#86d14d", style = filled, label="ice_spirit"]
-  n119 -> n131 [ color = "#ee0595", label="nope"];
-  n131 [shape=ellipse, color = "#6fa0d5", style = filled, label="light_support"]
-  n131 -> n132 [ color = "#05ee5a", label="yup"];
-  n132 [shape=ellipse, color = "#6fa0d5", style = filled, label="light_stunning"]
+  n122 [shape=ellipse, color = "#6fa0d5", style = filled, label="attack from afar?"]
+  n122 -> n123 [ color = "#05ee5a", label="yup"];
+  n123 [shape=box, color = "#86d14d", style = filled, label="spear goblins"]
+  n122 -> n124 [ color = "#ee0595", label="nope"];
+  n124 [shape=box, color = "#86d14d", style = filled, label="goblins"]
+  n121 -> n125 [ color = "#ee0595", label="nope"];
+  n125 [shape=ellipse, color = "#6fa0d5", style = filled, label="rapid damage from a distance?"]
+  n125 -> n126 [ color = "#05ee5a", label="yup"];
+  n126 [shape=box, color = "#86d14d", style = filled, label="dart goblin"]
+  n125 -> n127 [ color = "#ee0595", label="nope"];
+  n127 [shape=ellipse, color = "#6fa0d5", style = filled, label="six mobs?"]
+  n127 -> n128 [ color = "#05ee5a", label="yup"];
+  n128 [shape=box, color = "#86d14d", style = filled, label="goblin gang"]
+  n127 -> n129 [ color = "#ee0595", label="nope"];
+  n129 [shape=ellipse, color = "#6fa0d5", style = filled, label="shield?"]
+  n129 -> n130 [ color = "#05ee5a", label="yup"];
+  n130 [shape=box, color = "#86d14d", style = filled, label="guards"]
+  n129 -> n131 [ color = "#ee0595", label="nope"];
+  n131 [shape=box, color = "#86d14d", style = filled, label="ice spirit"]
+  n120 -> n132 [ color = "#ee0595", label="nope"];
+  n132 [shape=ellipse, color = "#6fa0d5", style = filled, label="light support?"]
   n132 -> n133 [ color = "#05ee5a", label="yup"];
-  n133 [shape=box, color = "#86d14d", style = filled, label="electro_spirit"]
-  n132 -> n134 [ color = "#ee0595", label="nope"];
-  n134 [shape=ellipse, color = "#6fa0d5", style = filled, label="heal"]
-  n134 -> n135 [ color = "#05ee5a", label="yup"];
-  n135 [shape=box, color = "#86d14d", style = filled, label="heal_spirit"]
-  n134 -> n136 [ color = "#ee0595", label="nope"];
-  n136 [shape=box, color = "#86d14d", style = filled, label="fire_spirit"]
-  n131 -> n137 [ color = "#ee0595", label="nope"];
-  n137 [shape=box, color = "#86d14d", style = filled, label="mini_pekka"]
-  n114 -> n138 [ color = "#ee0595", label="nope"];
-  n138 [shape=ellipse, color = "#6fa0d5", style = filled, label="not_close_fight"]
-  n138 -> n139 [ color = "#05ee5a", label="yup"];
-  n139 [shape=ellipse, color = "#6fa0d5", style = filled, label="throws_bombs"]
+  n133 [shape=ellipse, color = "#6fa0d5", style = filled, label="light stunning?"]
+  n133 -> n134 [ color = "#05ee5a", label="yup"];
+  n134 [shape=box, color = "#86d14d", style = filled, label="electro spirit"]
+  n133 -> n135 [ color = "#ee0595", label="nope"];
+  n135 [shape=ellipse, color = "#6fa0d5", style = filled, label="heal?"]
+  n135 -> n136 [ color = "#05ee5a", label="yup"];
+  n136 [shape=box, color = "#86d14d", style = filled, label="heal spirit"]
+  n135 -> n137 [ color = "#ee0595", label="nope"];
+  n137 [shape=box, color = "#86d14d", style = filled, label="fire spirit"]
+  n132 -> n138 [ color = "#ee0595", label="nope"];
+  n138 [shape=box, color = "#86d14d", style = filled, label="mini pekka"]
+  n115 -> n139 [ color = "#ee0595", label="nope"];
+  n139 [shape=ellipse, color = "#6fa0d5", style = filled, label="not close fight?"]
   n139 -> n140 [ color = "#05ee5a", label="yup"];
-  n140 [shape=ellipse, color = "#6fa0d5", style = filled, label="Goblin"]
+  n140 [shape=ellipse, color = "#6fa0d5", style = filled, label="throws bombs?"]
   n140 -> n141 [ color = "#05ee5a", label="yup"];
-  n141 [shape=box, color = "#86d14d", style = filled, label="goblin_demolisher"]
-  n140 -> n142 [ color = "#ee0595", label="nope"];
-  n142 [shape=box, color = "#86d14d", style = filled, label="bomber"]
-  n139 -> n143 [ color = "#ee0595", label="nope"];
-  n143 [shape=ellipse, color = "#6fa0d5", style = filled, label="fire"]
-  n143 -> n144 [ color = "#05ee5a", label="yup"];
-  n144 [shape=box, color = "#86d14d", style = filled, label="furnace"]
-  n143 -> n145 [ color = "#ee0595", label="nope"];
-  n145 [shape=box, color = "#86d14d", style = filled, label="bowler"]
-  n138 -> n146 [ color = "#ee0595", label="nope"];
-  n146 [shape=ellipse, color = "#6fa0d5", style = filled, label="light_def"]
-  n146 -> n147 [ color = "#05ee5a", label="yup"];
-  n147 [shape=ellipse, color = "#6fa0d5", style = filled, label="transfer_to_another_side"]
+  n141 [shape=ellipse, color = "#6fa0d5", style = filled, label="Goblin?"]
+  n141 -> n142 [ color = "#05ee5a", label="yup"];
+  n142 [shape=box, color = "#86d14d", style = filled, label="goblin demolisher"]
+  n141 -> n143 [ color = "#ee0595", label="nope"];
+  n143 [shape=box, color = "#86d14d", style = filled, label="bomber"]
+  n140 -> n144 [ color = "#ee0595", label="nope"];
+  n144 [shape=ellipse, color = "#6fa0d5", style = filled, label="fire?"]
+  n144 -> n145 [ color = "#05ee5a", label="yup"];
+  n145 [shape=box, color = "#86d14d", style = filled, label="furnace"]
+  n144 -> n146 [ color = "#ee0595", label="nope"];
+  n146 [shape=box, color = "#86d14d", style = filled, label="bowler"]
+  n139 -> n147 [ color = "#ee0595", label="nope"];
+  n147 [shape=ellipse, color = "#6fa0d5", style = filled, label="light def?"]
   n147 -> n148 [ color = "#05ee5a", label="yup"];
-  n148 [shape=box, color = "#86d14d", style = filled, label="ice_golem"]
-  n147 -> n149 [ color = "#ee0595", label="nope"];
-  n149 [shape=box, color = "#86d14d", style = filled, label="skeletones"]
-  n146 -> n150 [ color = "#ee0595", label="nope"];
-  n150 [shape=ellipse, color = "#6fa0d5", style = filled, label="invisible"]
-  n150 -> n151 [ color = "#05ee5a", label="yup"];
-  n151 [shape=box, color = "#86d14d", style = filled, label="suspicious_bush"]
-  n150 -> n152 [ color = "#ee0595", label="nope"];
-  n152 [shape=ellipse, color = "#6fa0d5", style = filled, label="stone"]
-  n152 -> n153 [ color = "#05ee5a", label="yup"];
-  n153 [shape=box, color = "#86d14d", style = filled, label="golem"]
-  n152 -> n154 [ color = "#ee0595", label="nope"];
-  n154 [shape=ellipse, color = "#6fa0d5", style = filled, label="skeletone"]
-  n154 -> n155 [ color = "#05ee5a", label="yup"];
-  n155 [shape=ellipse, color = "#6fa0d5", style = filled, label="king"]
+  n148 [shape=ellipse, color = "#6fa0d5", style = filled, label="transfer to another side?"]
+  n148 -> n149 [ color = "#05ee5a", label="yup"];
+  n149 [shape=box, color = "#86d14d", style = filled, label="ice golem"]
+  n148 -> n150 [ color = "#ee0595", label="nope"];
+  n150 [shape=box, color = "#86d14d", style = filled, label="skeletones"]
+  n147 -> n151 [ color = "#ee0595", label="nope"];
+  n151 [shape=ellipse, color = "#6fa0d5", style = filled, label="invisible?"]
+  n151 -> n152 [ color = "#05ee5a", label="yup"];
+  n152 [shape=box, color = "#86d14d", style = filled, label="suspicious bush"]
+  n151 -> n153 [ color = "#ee0595", label="nope"];
+  n153 [shape=ellipse, color = "#6fa0d5", style = filled, label="stone?"]
+  n153 -> n154 [ color = "#05ee5a", label="yup"];
+  n154 [shape=box, color = "#86d14d", style = filled, label="golem"]
+  n153 -> n155 [ color = "#ee0595", label="nope"];
+  n155 [shape=ellipse, color = "#6fa0d5", style = filled, label="skeletone?"]
   n155 -> n156 [ color = "#05ee5a", label="yup"];
-  n156 [shape=box, color = "#86d14d", style = filled, label="skeleton_king"]
-  n155 -> n157 [ color = "#ee0595", label="nope"];
-  n157 [shape=box, color = "#86d14d", style = filled, label="gigant_skeleton"]
-  n154 -> n158 [ color = "#ee0595", label="nope"];
-  n158 [shape=ellipse, color = "#6fa0d5", style = filled, label="goblin"]
-  n158 -> n159 [ color = "#05ee5a", label="yup"];
-  n159 [shape=ellipse, color = "#6fa0d5", style = filled, label="since"]
+  n156 [shape=ellipse, color = "#6fa0d5", style = filled, label="king?"]
+  n156 -> n157 [ color = "#05ee5a", label="yup"];
+  n157 [shape=box, color = "#86d14d", style = filled, label="skeleton king"]
+  n156 -> n158 [ color = "#ee0595", label="nope"];
+  n158 [shape=box, color = "#86d14d", style = filled, label="gigant skeleton"]
+  n155 -> n159 [ color = "#ee0595", label="nope"];
+  n159 [shape=ellipse, color = "#6fa0d5", style = filled, label="goblin?"]
   n159 -> n160 [ color = "#05ee5a", label="yup"];
-  n160 [shape=box, color = "#86d14d", style = filled, label="goblinstein"]
-  n159 -> n161 [ color = "#ee0595", label="nope"];
-  n161 [shape=box, color = "#86d14d", style = filled, label="goblin_gigant"]
-  n158 -> n162 [ color = "#ee0595", label="nope"];
-  n162 [shape=ellipse, color = "#6fa0d5", style = filled, label="have_sword"]
-  n162 -> n163 [ color = "#05ee5a", label="yup"];
-  n163 [shape=box, color = "#86d14d", style = filled, label="pekka"]
-  n162 -> n164 [ color = "#ee0595", label="nope"];
-  n164 [shape=box, color = "#86d14d", style = filled, label="elixir_golem"]
-  n1 -> n165 [ color = "#ee0595", label="nope"];
-  n165 [shape=ellipse, color = "#6fa0d5", style = filled, label="machine"]
-  n165 -> n166 [ color = "#05ee5a", label="yup"];
-  n166 [shape=ellipse, color = "#6fa0d5", style = filled, label="flying"]
+  n160 [shape=ellipse, color = "#6fa0d5", style = filled, label="since?"]
+  n160 -> n161 [ color = "#05ee5a", label="yup"];
+  n161 [shape=box, color = "#86d14d", style = filled, label="goblinstein"]
+  n160 -> n162 [ color = "#ee0595", label="nope"];
+  n162 [shape=box, color = "#86d14d", style = filled, label="goblin gigant"]
+  n159 -> n163 [ color = "#ee0595", label="nope"];
+  n163 [shape=ellipse, color = "#6fa0d5", style = filled, label="have sword?"]
+  n163 -> n164 [ color = "#05ee5a", label="yup"];
+  n164 [shape=box, color = "#86d14d", style = filled, label="pekka"]
+  n163 -> n165 [ color = "#ee0595", label="nope"];
+  n165 [shape=box, color = "#86d14d", style = filled, label="elixir golem"]
+  n2 -> n166 [ color = "#ee0595", label="nope"];
+  n166 [shape=ellipse, color = "#6fa0d5", style = filled, label="machine?"]
   n166 -> n167 [ color = "#05ee5a", label="yup"];
-  n167 [shape=box, color = "#86d14d", style = filled, label="fluing_machine"]
-  n166 -> n168 [ color = "#ee0595", label="nope"];
-  n168 [shape=ellipse, color = "#6fa0d5", style = filled, label="mini"]
-  n168 -> n169 [ color = "#05ee5a", label="yup"];
-  n169 [shape=box, color = "#86d14d", style = filled, label="zappies"]
-  n168 -> n170 [ color = "#ee0595", label="nope"];
-  n170 [shape=ellipse, color = "#6fa0d5", style = filled, label="can_become_a_building"]
-  n170 -> n171 [ color = "#05ee5a", label="yup"];
-  n171 [shape=box, color = "#86d14d", style = filled, label="cannon_cart"]
-  n170 -> n172 [ color = "#ee0595", label="nope"];
-  n172 [shape=ellipse, color = "#6fa0d5", style = filled, label="controlled_by_goblin"]
-  n172 -> n173 [ color = "#05ee5a", label="yup"];
-  n173 [shape=box, color = "#86d14d", style = filled, label="goblin_machine"]
-  n172 -> n174 [ color = "#ee0595", label="nope"];
-  n174 [shape=box, color = "#86d14d", style = filled, label="sparky"]
-  n165 -> n175 [ color = "#ee0595", label="nope"];
-  n175 [shape=ellipse, color = "#6fa0d5", style = filled, label="delivers_skeletons"]
-  n175 -> n176 [ color = "#05ee5a", label="yup"];
-  n176 [shape=box, color = "#86d14d", style = filled, label="skeleton_barrel"]
-  n175 -> n177 [ color = "#ee0595", label="nope"];
-  n177 [shape=ellipse, color = "#6fa0d5", style = filled, label="beard"]
-  n177 -> n178 [ color = "#05ee5a", label="yup"];
-  n178 [shape=box, color = "#86d14d", style = filled, label="royal_ghost"]
-  n177 -> n179 [ color = "#ee0595", label="nope"];
-  n179 [shape=box, color = "#86d14d", style = filled, label="baloon"]
-  n0 -> n180 [ color = "#ee0595", label="nope"];
-  n180 [shape=ellipse, color = "#6fa0d5", style = filled, label="building_1_or_spell_0"]
-  n180 -> n181 [ color = "#05ee5a", label="yup"];
-  n181 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawner"]
+  n167 [shape=ellipse, color = "#6fa0d5", style = filled, label="flying?"]
+  n167 -> n168 [ color = "#05ee5a", label="yup"];
+  n168 [shape=box, color = "#86d14d", style = filled, label="fluing machine"]
+  n167 -> n169 [ color = "#ee0595", label="nope"];
+  n169 [shape=ellipse, color = "#6fa0d5", style = filled, label="mini?"]
+  n169 -> n170 [ color = "#05ee5a", label="yup"];
+  n170 [shape=box, color = "#86d14d", style = filled, label="zappies"]
+  n169 -> n171 [ color = "#ee0595", label="nope"];
+  n171 [shape=ellipse, color = "#6fa0d5", style = filled, label="can become a building?"]
+  n171 -> n172 [ color = "#05ee5a", label="yup"];
+  n172 [shape=box, color = "#86d14d", style = filled, label="cannon cart"]
+  n171 -> n173 [ color = "#ee0595", label="nope"];
+  n173 [shape=ellipse, color = "#6fa0d5", style = filled, label="controlled by goblin?"]
+  n173 -> n174 [ color = "#05ee5a", label="yup"];
+  n174 [shape=box, color = "#86d14d", style = filled, label="goblin machine"]
+  n173 -> n175 [ color = "#ee0595", label="nope"];
+  n175 [shape=box, color = "#86d14d", style = filled, label="sparky"]
+  n166 -> n176 [ color = "#ee0595", label="nope"];
+  n176 [shape=ellipse, color = "#6fa0d5", style = filled, label="delivers skeletons?"]
+  n176 -> n177 [ color = "#05ee5a", label="yup"];
+  n177 [shape=box, color = "#86d14d", style = filled, label="skeleton barrel"]
+  n176 -> n178 [ color = "#ee0595", label="nope"];
+  n178 [shape=ellipse, color = "#6fa0d5", style = filled, label="beard?"]
+  n178 -> n179 [ color = "#05ee5a", label="yup"];
+  n179 [shape=box, color = "#86d14d", style = filled, label="royal ghost"]
+  n178 -> n180 [ color = "#ee0595", label="nope"];
+  n180 [shape=box, color = "#86d14d", style = filled, label="baloon"]
+  n1 -> n181 [ color = "#ee0595", label="nope"];
+  n181 [shape=ellipse, color = "#6fa0d5", style = filled, label="building 1 or spell 0?"]
   n181 -> n182 [ color = "#05ee5a", label="yup"];
-  n182 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawn_depends_on_the_zone"]
+  n182 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawner?"]
   n182 -> n183 [ color = "#05ee5a", label="yup"];
-  n183 [shape=box, color = "#86d14d", style = filled, label="goblin_huf"]
-  n182 -> n184 [ color = "#ee0595", label="nope"];
-  n184 [shape=ellipse, color = "#6fa0d5", style = filled, label="almost_no_one_uses_it"]
-  n184 -> n185 [ color = "#05ee5a", label="yup"];
-  n185 [shape=box, color = "#86d14d", style = filled, label="barbarian_huf"]
-  n184 -> n186 [ color = "#ee0595", label="nope"];
-  n186 [shape=ellipse, color = "#6fa0d5", style = filled, label="ships_anywhere"]
-  n186 -> n187 [ color = "#05ee5a", label="yup"];
-  n187 [shape=box, color = "#86d14d", style = filled, label="goblin_drill"]
-  n186 -> n188 [ color = "#ee0595", label="nope"];
-  n188 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawn_only_at_the_very_end"]
-  n188 -> n189 [ color = "#05ee5a", label="yup"];
-  n189 [shape=box, color = "#86d14d", style = filled, label="goblin_cage"]
-  n188 -> n190 [ color = "#ee0595", label="nope"];
-  n190 [shape=box, color = "#86d14d", style = filled, label="gravestone"]
-  n181 -> n191 [ color = "#ee0595", label="nope"];
-  n191 [shape=ellipse, color = "#6fa0d5", style = filled, label="The_damage_increases_over_time"]
-  n191 -> n192 [ color = "#05ee5a", label="yup"];
-  n192 [shape=box, color = "#86d14d", style = filled, label="inferno_tower"]
-  n191 -> n193 [ color = "#ee0595", label="nope"];
-  n193 [shape=ellipse, color = "#6fa0d5", style = filled, label="can_fire_at_the_royal_towers"]
-  n193 -> n194 [ color = "#05ee5a", label="yup"];
-  n194 [shape=ellipse, color = "#6fa0d5", style = filled, label="goblin_could_be_riding_on_a_bullet"]
+  n183 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawn depends on the zone?"]
+  n183 -> n184 [ color = "#05ee5a", label="yup"];
+  n184 [shape=box, color = "#86d14d", style = filled, label="goblin huf"]
+  n183 -> n185 [ color = "#ee0595", label="nope"];
+  n185 [shape=ellipse, color = "#6fa0d5", style = filled, label="almost no one uses it?"]
+  n185 -> n186 [ color = "#05ee5a", label="yup"];
+  n186 [shape=box, color = "#86d14d", style = filled, label="barbarian huf"]
+  n185 -> n187 [ color = "#ee0595", label="nope"];
+  n187 [shape=ellipse, color = "#6fa0d5", style = filled, label="ships anywhere?"]
+  n187 -> n188 [ color = "#05ee5a", label="yup"];
+  n188 [shape=box, color = "#86d14d", style = filled, label="goblin drill"]
+  n187 -> n189 [ color = "#ee0595", label="nope"];
+  n189 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawn only at the very end?"]
+  n189 -> n190 [ color = "#05ee5a", label="yup"];
+  n190 [shape=box, color = "#86d14d", style = filled, label="goblin cage"]
+  n189 -> n191 [ color = "#ee0595", label="nope"];
+  n191 [shape=box, color = "#86d14d", style = filled, label="gravestone"]
+  n182 -> n192 [ color = "#ee0595", label="nope"];
+  n192 [shape=ellipse, color = "#6fa0d5", style = filled, label="The damage increases over time?"]
+  n192 -> n193 [ color = "#05ee5a", label="yup"];
+  n193 [shape=box, color = "#86d14d", style = filled, label="inferno tower"]
+  n192 -> n194 [ color = "#ee0595", label="nope"];
+  n194 [shape=ellipse, color = "#6fa0d5", style = filled, label="can fire at the royal towers?"]
   n194 -> n195 [ color = "#05ee5a", label="yup"];
-  n195 [shape=box, color = "#86d14d", style = filled, label="mortar"]
-  n194 -> n196 [ color = "#ee0595", label="nope"];
-  n196 [shape=box, color = "#86d14d", style = filled, label="x_bow"]
-  n193 -> n197 [ color = "#ee0595", label="nope"];
-  n197 [shape=ellipse, color = "#6fa0d5", style = filled, label="scattered_damage"]
-  n197 -> n198 [ color = "#05ee5a", label="yup"];
-  n198 [shape=box, color = "#86d14d", style = filled, label="bomb_tower"]
-  n197 -> n199 [ color = "#ee0595", label="nope"];
-  n199 [shape=ellipse, color = "#6fa0d5", style = filled, label="sometimes_hides_from_spells"]
-  n199 -> n200 [ color = "#05ee5a", label="yup"];
-  n200 [shape=box, color = "#86d14d", style = filled, label="tesla"]
-  n199 -> n201 [ color = "#ee0595", label="nope"];
-  n201 [shape=ellipse, color = "#6fa0d5", style = filled, label="elixir_boost"]
-  n201 -> n202 [ color = "#05ee5a", label="yup"];
-  n202 [shape=box, color = "#86d14d", style = filled, label="elixir_collector"]
-  n201 -> n203 [ color = "#ee0595", label="nope"];
-  n203 [shape=box, color = "#86d14d", style = filled, label="cannon"]
-  n180 -> n204 [ color = "#ee0595", label="nope"];
-  n204 [shape=ellipse, color = "#6fa0d5", style = filled, label="lightweight"]
-  n204 -> n205 [ color = "#05ee5a", label="yup"];
-  n205 [shape=ellipse, color = "#6fa0d5", style = filled, label="damage_flying_units"]
+  n195 [shape=ellipse, color = "#6fa0d5", style = filled, label="goblin could be riding on a bullet?"]
+  n195 -> n196 [ color = "#05ee5a", label="yup"];
+  n196 [shape=box, color = "#86d14d", style = filled, label="mortar"]
+  n195 -> n197 [ color = "#ee0595", label="nope"];
+  n197 [shape=box, color = "#86d14d", style = filled, label="x bow"]
+  n194 -> n198 [ color = "#ee0595", label="nope"];
+  n198 [shape=ellipse, color = "#6fa0d5", style = filled, label="scattered damage?"]
+  n198 -> n199 [ color = "#05ee5a", label="yup"];
+  n199 [shape=box, color = "#86d14d", style = filled, label="bomb tower"]
+  n198 -> n200 [ color = "#ee0595", label="nope"];
+  n200 [shape=ellipse, color = "#6fa0d5", style = filled, label="sometimes hides from spells?"]
+  n200 -> n201 [ color = "#05ee5a", label="yup"];
+  n201 [shape=box, color = "#86d14d", style = filled, label="tesla"]
+  n200 -> n202 [ color = "#ee0595", label="nope"];
+  n202 [shape=ellipse, color = "#6fa0d5", style = filled, label="elixir boost?"]
+  n202 -> n203 [ color = "#05ee5a", label="yup"];
+  n203 [shape=box, color = "#86d14d", style = filled, label="elixir collector"]
+  n202 -> n204 [ color = "#ee0595", label="nope"];
+  n204 [shape=box, color = "#86d14d", style = filled, label="cannon"]
+  n181 -> n205 [ color = "#ee0595", label="nope"];
+  n205 [shape=ellipse, color = "#6fa0d5", style = filled, label="lightweight?"]
   n205 -> n206 [ color = "#05ee5a", label="yup"];
-  n206 [shape=ellipse, color = "#6fa0d5", style = filled, label="stunning"]
+  n206 [shape=ellipse, color = "#6fa0d5", style = filled, label="damage flying units?"]
   n206 -> n207 [ color = "#05ee5a", label="yup"];
-  n207 [shape=box, color = "#86d14d", style = filled, label="zap"]
-  n206 -> n208 [ color = "#ee0595", label="nope"];
-  n208 [shape=ellipse, color = "#6fa0d5", style = filled, label="slows_down_and_pushes_back"]
-  n208 -> n209 [ color = "#05ee5a", label="yup"];
-  n209 [shape=box, color = "#86d14d", style = filled, label="gigant_snowball"]
-  n208 -> n210 [ color = "#ee0595", label="nope"];
-  n210 [shape=ellipse, color = "#6fa0d5", style = filled, label="killed_the_dinosaurs"]
-  n210 -> n211 [ color = "#05ee5a", label="yup"];
-  n211 [shape=box, color = "#86d14d", style = filled, label="fireball"]
-  n210 -> n212 [ color = "#ee0595", label="nope"];
-  n212 [shape=ellipse, color = "#6fa0d5", style = filled, label="speed_up"]
-  n212 -> n213 [ color = "#05ee5a", label="yup"];
-  n213 [shape=box, color = "#86d14d", style = filled, label="rage"]
-  n212 -> n214 [ color = "#ee0595", label="nope"];
-  n214 [shape=ellipse, color = "#6fa0d5", style = filled, label="turns_into_goblins"]
-  n214 -> n215 [ color = "#05ee5a", label="yup"];
-  n215 [shape=box, color = "#86d14d", style = filled, label="goblin_curse"]
-  n214 -> n216 [ color = "#ee0595", label="nope"];
-  n216 [shape=ellipse, color = "#6fa0d5", style = filled, label="drags"]
-  n216 -> n217 [ color = "#05ee5a", label="yup"];
-  n217 [shape=box, color = "#86d14d", style = filled, label="tornado"]
-  n216 -> n218 [ color = "#ee0595", label="nope"];
-  n218 [shape=ellipse, color = "#6fa0d5", style = filled, label="delivery"]
-  n218 -> n219 [ color = "#05ee5a", label="yup"];
-  n219 [shape=box, color = "#86d14d", style = filled, label="royal_delivery"]
-  n218 -> n220 [ color = "#ee0595", label="nope"];
-  n220 [shape=box, color = "#86d14d", style = filled, label="arrows"]
-  n205 -> n221 [ color = "#ee0595", label="nope"];
-  n221 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawn_goblins_anywhere"]
-  n221 -> n222 [ color = "#05ee5a", label="yup"];
-  n222 [shape=box, color = "#86d14d", style = filled, label="goblin_barrel_"]
-  n221 -> n223 [ color = "#ee0595", label="nope"];
-  n223 [shape=ellipse, color = "#6fa0d5", style = filled, label="log_for_destitute"]
-  n223 -> n224 [ color = "#05ee5a", label="yup"];
-  n224 [shape=box, color = "#86d14d", style = filled, label="barbarian_barrel"]
-  n223 -> n225 [ color = "#ee0595", label="nope"];
-  n225 [shape=ellipse, color = "#6fa0d5", style = filled, label="duplicates"]
-  n225 -> n226 [ color = "#05ee5a", label="yup"];
-  n226 [shape=box, color = "#86d14d", style = filled, label="clone"]
-  n225 -> n227 [ color = "#ee0595", label="nope"];
-  n227 [shape=ellipse, color = "#6fa0d5", style = filled, label="good_for_buildings"]
-  n227 -> n228 [ color = "#05ee5a", label="yup"];
-  n228 [shape=box, color = "#86d14d", style = filled, label="earthquake"]
-  n227 -> n229 [ color = "#ee0595", label="nope"];
-  n229 [shape=box, color = "#86d14d", style = filled, label="log"]
-  n204 -> n230 [ color = "#ee0595", label="nope"];
-  n230 [shape=ellipse, color = "#6fa0d5", style = filled, label="can_spawn_it_everywhere"]
-  n230 -> n231 [ color = "#05ee5a", label="yup"];
-  n231 [shape=box, color = "#86d14d", style = filled, label="graveyard"]
-  n230 -> n232 [ color = "#ee0595", label="nope"];
-  n232 [shape=ellipse, color = "#6fa0d5", style = filled, label="mirrors_last_card"]
-  n232 -> n233 [ color = "#05ee5a", label="yup"];
-  n233 [shape=box, color = "#86d14d", style = filled, label="mirror"]
-  n232 -> n234 [ color = "#ee0595", label="nope"];
-  n234 [shape=ellipse, color = "#6fa0d5", style = filled, label="stops"]
-  n234 -> n235 [ color = "#05ee5a", label="yup"];
-  n235 [shape=ellipse, color = "#6fa0d5", style = filled, label="not_cold"]
+  n207 [shape=ellipse, color = "#6fa0d5", style = filled, label="stunning?"]
+  n207 -> n208 [ color = "#05ee5a", label="yup"];
+  n208 [shape=box, color = "#86d14d", style = filled, label="zap"]
+  n207 -> n209 [ color = "#ee0595", label="nope"];
+  n209 [shape=ellipse, color = "#6fa0d5", style = filled, label="slows down and pushes back?"]
+  n209 -> n210 [ color = "#05ee5a", label="yup"];
+  n210 [shape=box, color = "#86d14d", style = filled, label="gigant snowball"]
+  n209 -> n211 [ color = "#ee0595", label="nope"];
+  n211 [shape=ellipse, color = "#6fa0d5", style = filled, label="killed the dinosaurs?"]
+  n211 -> n212 [ color = "#05ee5a", label="yup"];
+  n212 [shape=box, color = "#86d14d", style = filled, label="fireball"]
+  n211 -> n213 [ color = "#ee0595", label="nope"];
+  n213 [shape=ellipse, color = "#6fa0d5", style = filled, label="speed up?"]
+  n213 -> n214 [ color = "#05ee5a", label="yup"];
+  n214 [shape=box, color = "#86d14d", style = filled, label="rage"]
+  n213 -> n215 [ color = "#ee0595", label="nope"];
+  n215 [shape=ellipse, color = "#6fa0d5", style = filled, label="turns into goblins?"]
+  n215 -> n216 [ color = "#05ee5a", label="yup"];
+  n216 [shape=box, color = "#86d14d", style = filled, label="goblin curse"]
+  n215 -> n217 [ color = "#ee0595", label="nope"];
+  n217 [shape=ellipse, color = "#6fa0d5", style = filled, label="drags?"]
+  n217 -> n218 [ color = "#05ee5a", label="yup"];
+  n218 [shape=box, color = "#86d14d", style = filled, label="tornado"]
+  n217 -> n219 [ color = "#ee0595", label="nope"];
+  n219 [shape=ellipse, color = "#6fa0d5", style = filled, label="delivery?"]
+  n219 -> n220 [ color = "#05ee5a", label="yup"];
+  n220 [shape=box, color = "#86d14d", style = filled, label="royal delivery"]
+  n219 -> n221 [ color = "#ee0595", label="nope"];
+  n221 [shape=box, color = "#86d14d", style = filled, label="arrows"]
+  n206 -> n222 [ color = "#ee0595", label="nope"];
+  n222 [shape=ellipse, color = "#6fa0d5", style = filled, label="spawn goblins anywhere?"]
+  n222 -> n223 [ color = "#05ee5a", label="yup"];
+  n223 [shape=box, color = "#86d14d", style = filled, label="goblin barrel"]
+  n222 -> n224 [ color = "#ee0595", label="nope"];
+  n224 [shape=ellipse, color = "#6fa0d5", style = filled, label="log for destitute?"]
+  n224 -> n225 [ color = "#05ee5a", label="yup"];
+  n225 [shape=box, color = "#86d14d", style = filled, label="barbarian barrel"]
+  n224 -> n226 [ color = "#ee0595", label="nope"];
+  n226 [shape=ellipse, color = "#6fa0d5", style = filled, label="duplicates?"]
+  n226 -> n227 [ color = "#05ee5a", label="yup"];
+  n227 [shape=box, color = "#86d14d", style = filled, label="clone"]
+  n226 -> n228 [ color = "#ee0595", label="nope"];
+  n228 [shape=ellipse, color = "#6fa0d5", style = filled, label="good for buildings?"]
+  n228 -> n229 [ color = "#05ee5a", label="yup"];
+  n229 [shape=box, color = "#86d14d", style = filled, label="earthquake"]
+  n228 -> n230 [ color = "#ee0595", label="nope"];
+  n230 [shape=box, color = "#86d14d", style = filled, label="log"]
+  n205 -> n231 [ color = "#ee0595", label="nope"];
+  n231 [shape=ellipse, color = "#6fa0d5", style = filled, label="can spawn it everywhere?"]
+  n231 -> n232 [ color = "#05ee5a", label="yup"];
+  n232 [shape=box, color = "#86d14d", style = filled, label="graveyard"]
+  n231 -> n233 [ color = "#ee0595", label="nope"];
+  n233 [shape=ellipse, color = "#6fa0d5", style = filled, label="mirrors last card?"]
+  n233 -> n234 [ color = "#05ee5a", label="yup"];
+  n234 [shape=box, color = "#86d14d", style = filled, label="mirror"]
+  n233 -> n235 [ color = "#ee0595", label="nope"];
+  n235 [shape=ellipse, color = "#6fa0d5", style = filled, label="stops?"]
   n235 -> n236 [ color = "#05ee5a", label="yup"];
-  n236 [shape=box, color = "#86d14d", style = filled, label="vines"]
-  n235 -> n237 [ color = "#ee0595", label="nope"];
-  n237 [shape=box, color = "#86d14d", style = filled, label="freeze"]
-  n234 -> n238 [ color = "#ee0595", label="nope"];
-  n238 [shape=ellipse, color = "#6fa0d5", style = filled, label="sustained_damage"]
-  n238 -> n239 [ color = "#05ee5a", label="yup"];
-  n239 [shape=ellipse, color = "#6fa0d5", style = filled, label="depends_on_the_quantity"]
+  n236 [shape=ellipse, color = "#6fa0d5", style = filled, label="not cold?"]
+  n236 -> n237 [ color = "#05ee5a", label="yup"];
+  n237 [shape=box, color = "#86d14d", style = filled, label="vines"]
+  n236 -> n238 [ color = "#ee0595", label="nope"];
+  n238 [shape=box, color = "#86d14d", style = filled, label="freeze"]
+  n235 -> n239 [ color = "#ee0595", label="nope"];
+  n239 [shape=ellipse, color = "#6fa0d5", style = filled, label="sustained damage?"]
   n239 -> n240 [ color = "#05ee5a", label="yup"];
-  n240 [shape=box, color = "#86d14d", style = filled, label="void"]
-  n239 -> n241 [ color = "#ee0595", label="nope"];
-  n241 [shape=box, color = "#86d14d", style = filled, label="poison"]
-  n238 -> n242 [ color = "#ee0595", label="nope"];
-  n242 [shape=ellipse, color = "#6fa0d5", style = filled, label="three_powerful_blows"]
-  n242 -> n243 [ color = "#05ee5a", label="yup"];
-  n243 [shape=box, color = "#86d14d", style = filled, label="lightning"]
-  n242 -> n244 [ color = "#ee0595", label="nope"];
-  n244 [shape=box, color = "#86d14d", style = filled, label="rocket"]
+  n240 [shape=ellipse, color = "#6fa0d5", style = filled, label="depends on the quantity?"]
+  n240 -> n241 [ color = "#05ee5a", label="yup"];
+  n241 [shape=box, color = "#86d14d", style = filled, label="void"]
+  n240 -> n242 [ color = "#ee0595", label="nope"];
+  n242 [shape=box, color = "#86d14d", style = filled, label="poison"]
+  n239 -> n243 [ color = "#ee0595", label="nope"];
+  n243 [shape=ellipse, color = "#6fa0d5", style = filled, label="three powerful blows?"]
+  n243 -> n244 [ color = "#05ee5a", label="yup"];
+  n244 [shape=box, color = "#86d14d", style = filled, label="lightning"]
+  n243 -> n245 [ color = "#ee0595", label="nope"];
+  n245 [shape=box, color = "#86d14d", style = filled, label="rocket"]
+  n0 -> n246 [ color = "#ee0595", label="nope"];
+  n246 [shape=ellipse, color = "#6fa0d5", style = filled, label="Human?"]
+  n246 -> n247 [ color = "#05ee5a", label="yup"];
+  n247 [shape=ellipse, color = "#6fa0d5", style = filled, label="Prep?"]
+  n247 -> n248 [ color = "#05ee5a", label="yup"];
+  n248 [shape=ellipse, color = "#6fa0d5", style = filled, label="Calculus?"]
+  n248 -> n249 [ color = "#05ee5a", label="yup"];
+  n249 [shape=ellipse, color = "#6fa0d5", style = filled, label="Big Daddy?"]
+  n249 -> n250 [ color = "#05ee5a", label="yup"];
+  n250 [shape=box, color = "#86d14d", style = filled, label="Shmidt"]
+  n249 -> n251 [ color = "#ee0595", label="nope"];
+  n251 [shape=box, color = "#86d14d", style = filled, label="Znamka"]
+  n248 -> n252 [ color = "#ee0595", label="nope"];
+  n252 [shape=ellipse, color = "#6fa0d5", style = filled, label="OG?"]
+  n252 -> n253 [ color = "#05ee5a", label="yup"];
+  n253 [shape=box, color = "#86d14d", style = filled, label="ded32"]
+  n252 -> n254 [ color = "#ee0595", label="nope"];
+  n254 [shape=box, color = "#86d14d", style = filled, label="Stukopin"]
+  n247 -> n255 [ color = "#ee0595", label="nope"];
+  n255 [shape=ellipse, color = "#6fa0d5", style = filled, label="Drunk beast?"]
+  n255 -> n256 [ color = "#05ee5a", label="yup"];
+  n256 [shape=box, color = "#86d14d", style = filled, label="Vitalya"]
+  n255 -> n257 [ color = "#ee0595", label="nope"];
+  n257 [shape=ellipse, color = "#6fa0d5", style = filled, label="The GOAT?"]
+  n257 -> n258 [ color = "#05ee5a", label="yup"];
+  n258 [shape=box, color = "#86d14d", style = filled, label="Yourself"]
+  n257 -> n259 [ color = "#ee0595", label="nope"];
+  n259 [shape=box, color = "#86d14d", style = filled, label="Kolya"]
+  n246 -> n260 [ color = "#ee0595", label="nope"];
+  n260 [shape=ellipse, color = "#6fa0d5", style = filled, label="Lives in my dorm?"]
+  n260 -> n261 [ color = "#05ee5a", label="yup"];
+  n261 [shape=box, color = "#86d14d", style = filled, label="Poltorashka"]
+  n260 -> n262 [ color = "#ee0595", label="nope"];
+  n262 [shape=box, color = "#86d14d", style = filled, label="Luna"]
 }

@@ -7,6 +7,7 @@
 #include "speak.h"
 #include "../debug/debug_utility.h"
 #include "mmu.h"
+#include "../graph/graphics.h"
 
 
 
@@ -21,27 +22,14 @@ print_my ( const char* sent, size_t size )
 
 
 static int
-guess ( tree_man* tree )
+no_answer ( tree_man* tree, node* curr, char* sent )
 {
     assert( tree );
+    assert( curr );
+    assert( sent );
 
-    struct node* curr = tree->tree;
-    char sent[ MAX_ANSW_SIZE ] = "";
-
-    while ( curr->nope || curr->yup )
-    {
-        say_node( curr );
-
-        check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
-
-        if ( !strcmp( sent, "yup" ) || !strcmp( sent, "yes" ) )
-            curr = curr->yup;
-
-        else if ( !strcmp( sent, "nope" ) || !strcmp( sent, "no" ) )
-            curr = curr->nope;
-    }
-
-    if ( !strncmp( curr->sentence, PLUG_TEXT, fmin( strlen( PLUG_TEXT ), curr->sentence_size ) ) && strlen( PLUG_TEXT ) == curr->sentence_size )
+    if ( !strncmp( curr->sentence, PLUG_TEXT, fmin( strlen( PLUG_TEXT ), curr->sentence_size ) ) &&
+          strlen( PLUG_TEXT ) == curr->sentence_size )
     {
         speak( NO_VARIANT_AKIN, strlen( NO_VARIANT_AKIN ) );
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
@@ -57,6 +45,50 @@ guess ( tree_man* tree )
             return Success;
         }
     }
+
+    return Success;
+}
+
+
+static int
+quiz_proceed ( node* curr, char* sent )
+{
+    int out = print_quiz( curr->sentence, curr->sentence_size );
+
+    if ( out == QUIZ_YUP )
+        strcpy( sent, "yup" );
+    else if ( out == QUIZ_NOPE )
+        strcpy( sent, "nope" );
+    else
+    return Failure;
+
+    return Success;
+}
+
+
+static int
+guess ( tree_man* tree )
+{
+    assert( tree );
+
+    struct node* curr = tree->tree;
+    char sent[ MAX_ANSW_SIZE ] = "";
+
+    while ( curr->nope || curr->yup )
+    {
+        say_node( curr );
+        if ( quiz_enabled() )
+            quiz_proceed( curr, sent );
+        else
+            check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
+
+        if ( !strcmp( sent, "yup" ) || !strcmp( sent, "yes" ) )
+            curr = curr->yup;
+        else if ( !strcmp( sent, "nope" ) || !strcmp( sent, "no" ) )
+            curr = curr->nope;
+    }
+
+    no_answer( tree, curr, sent );
     say_node( curr );
     //TODO add asking about satisfied r not user with answer
     return Success;

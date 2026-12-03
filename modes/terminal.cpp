@@ -33,7 +33,7 @@ Terminal ( int argc, char** argv )
                     printf( "Cannot find voice specified.\n" );
                 break;
             case 'q':
-                // switch_quiz();
+                switch_quiz();
                 break;
 
             default:
