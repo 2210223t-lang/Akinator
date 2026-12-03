@@ -80,7 +80,7 @@ run_prog ( int argc, char** argv )
     tree_man data = read_src( 0 );
 
     char d = 0;
-    while ( scanf( "%c", &d ) == 1 && ( d == '1' || d == '2' || d == '3' || d == '4' ) )
+    while ( scanf( "    %c", &d ) == 1 && ( d == '1' || d == '2' || d == '3' || d == '4' ) )
     {
 
     check( data.status - Failure, "Failed to read from src-file. Data-base corruption " );

@@ -52,7 +52,7 @@ find_leave ( node* curr, const char* leave, stack* stk )
             return false;
     }
     stack_push( stk, curr );
-    if ( !strcmp( curr->sentence, leave ) && curr->sentence_size == strlen( leave ) )
+    if ( !strncmp( curr->sentence, leave, fmin( strlen( leave ), curr->sentence_size ) ) && curr->sentence_size == strlen( leave ) )
         return true;
 
     bool status = find_leave( curr->yup,  leave, stk );
@@ -165,7 +165,7 @@ handle_leaves_cmp ( tree_man* tree )
     char leave2 [ MAX_ANSW_SIZE ] = "";
     char sentence [ MAX_ANSW_SIZE ] = "yup";
 
-    while ( !strcmp( sentence, "yup" ) || !strcmp( sentence, "нуы" ) )
+    while ( !strcmp( sentence, "yup" ) || !strcmp( sentence, "yes" ) )
     {
         printf( "Type 1st leave: " );
         scanf( "%127s", leave1 );
