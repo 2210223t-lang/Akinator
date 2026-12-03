@@ -524,5 +524,9 @@ digraph {
   n260 -> n261 [ color = "#05ee5a", label="yup"];
   n261 [shape=box, color = "#86d14d", style = filled, label="Poltorashka"]
   n260 -> n262 [ color = "#ee0595", label="nope"];
-  n262 [shape=box, color = "#86d14d", style = filled, label="Luna"]
+  n262 [shape=ellipse, color = "#6fa0d5", style = filled, label="A cat?"]
+  n262 -> n263 [ color = "#05ee5a", label="yup"];
+  n263 [shape=box, color = "#86d14d", style = filled, label="No appropriate answer\n"]
+  n262 -> n264 [ color = "#ee0595", label="nope"];
+  n264 [shape=box, color = "#86d14d", style = filled, label="Luna"]
 }
