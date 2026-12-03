@@ -27,3 +27,4 @@
 
 #define $db fprintf( stderr, HCYN "RTRTRTRT\n" reset );
 #define $s( sentence ) fprintf( stderr, HCYN "%s\n" reset, sentence );
+#define $RT fprintf( stderr, "RTRTRTRT" );

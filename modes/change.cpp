@@ -8,6 +8,7 @@
 #include "../debug/debug_utility.h"
 #include "speak.h"
 #include "mmu.h"
+#include "../debug/debug_utility.h"
 
 
 char plug_txt[ MAX_ANSW_SIZE ] = PLUG_TEXT;
@@ -113,7 +114,9 @@ integrate_node ( node* prev, node* new_elem, tree_man* data )
 
     while ( keep_going )
     {
+        $RT
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
+
         if ( !strcmp( sent, "leave" ) )
         {
             is_leave = true;

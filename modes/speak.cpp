@@ -9,6 +9,17 @@
 static SpeechChannel chan = 0;
 
 
+
+void
+my_print( const char* str, size_t size )
+{
+    assert( str );
+
+    for ( int i = 0; i < size; i++ )
+        putchar( *( str++ ) );
+}
+
+
 OSErr
 open_channel ( const char* name )
 {
@@ -43,6 +54,12 @@ say_node ( node* current )
 {
     assert( current );
 
+    if ( chan == 0 )
+    {
+        my_print( current->sentence, current->sentence_size );
+        return Success;
+    }
+
     CFStringRef text = CFStringCreateWithBytes( kCFAllocatorDefault, ( const UInt8* ) current->sentence,
                                                 current->sentence_size, kCFStringEncodingUTF8, false );
 
@@ -63,6 +80,12 @@ say_node ( node* current )
 int
 speak ( const char* speech, int size )
 {
+    if ( chan == 0 )
+    {
+        my_print( speech, size );
+        return Success;
+    }
+
 
     CFStringRef text = CFStringCreateWithBytes( kCFAllocatorDefault, ( const UInt8* ) speech,
                                                 size, kCFStringEncodingUTF8, false );

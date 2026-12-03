@@ -31,8 +31,6 @@ print_my ( char* string, size_t n )
     while ( count < n && *( string + count ) && *( string + count ) != '?' )
         putchar( *( string + count++ ) );
 
-    putchar( '\n' );
-
     return count;
 }
 
@@ -53,9 +51,7 @@ find_leave ( node* curr, const char* leave, stack* stk )
         else
             return false;
     }
-
     stack_push( stk, curr );
-
     if ( !strcmp( curr->sentence, leave ) && curr->sentence_size == strlen( leave ) )
         return true;
 
@@ -64,9 +60,7 @@ find_leave ( node* curr, const char* leave, stack* stk )
     if ( !status )
         status = find_leave( curr->nope, leave, stk );
 
-
-    if ( !status )
-        stack_pop( stk );
+    if ( !status ) stack_pop( stk );
 
     return status;
 }
@@ -82,20 +76,20 @@ prep_cycle( stack* to_print, size_t num, char answ[ 5 ] )
     if ( to_print->data[ num ]->yup == to_print->data[ num + 1 ] )
         memcpy( answ, "yup", 3 );
     else
-        memcpy( answ, "nope", 4 );
+        memcpy( answ, "nop", 3 );
 
 }
 
 
 static void
-print_dependencies ( stack* high, stack* deep )
+print_dependencies ( stack* high, stack* deep, const char* leave_high, const char* leave_deep )
 {
     assert( high );
     assert( deep );
 
     char answ[ 5 ] = "yup";
 
-    for ( int i = 0; i < deep->size - 1; i++ )
+    for ( int i = 1; i + 1 < deep->size; i++ )
     {
         prep_cycle( deep, i, answ );
 
@@ -105,8 +99,9 @@ print_dependencies ( stack* high, stack* deep )
         else
             printf( RED "--(%s)->" reset, answ );
     }
+    printf( HCYN "%s\n\n" reset, leave_deep );
 
-    for ( int i = 0 ; i < high->size - 1; i++ )
+    for ( int i = 1 ; i + 1 < high->size; i++ )
     {
         prep_cycle( high, i, answ );
 
@@ -116,16 +111,17 @@ print_dependencies ( stack* high, stack* deep )
         else
             printf( RED "--(%s)->" reset, answ );
     }
+    printf( HCYN "%s\n" reset, leave_high );
 }
 
 
 static int
-handle_dependencies ( stack* high, stack* deep )
+handle_dependencies ( stack* high, stack* deep, const char* leave_high, const char* leave_deep )
 {
     assert( high );
     assert( deep );
 
-    print_dependencies( high, deep );
+    print_dependencies( high, deep, leave_high, leave_deep );
 
     stack_destr( high );
     stack_destr( deep );
@@ -151,11 +147,10 @@ leaves_cmp ( tree_man* tree, const char* leave1, const char* leave2 )
     if ( !find_leave( tree->tree, leave2, &stk2 ) )
         return SECOND_FORBIDEN;
 
-
     if ( stk1.size > stk2.size )
-        handle_dependencies( &stk2, &stk1 );
+        handle_dependencies( &stk2, &stk1, leave2, leave1 );
     else
-        handle_dependencies( &stk1, &stk2 );
+        handle_dependencies( &stk1, &stk2, leave1, leave2 );
 
     return CMP_SUCCESS;
 }
@@ -198,5 +193,4 @@ handle_leaves_cmp ( tree_man* tree )
 
         scanf( "%127s", sentence );
     }
-
 }
