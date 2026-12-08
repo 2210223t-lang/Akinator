@@ -72,7 +72,7 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
     assert( prev );
     assert( new_elem );
 
-    node* backup = 0;
+    node* backup = nullptr;
 
     if ( is_leave )
     {
@@ -100,7 +100,6 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
         new_elem->nope = plug;
         check( choose_sequence( backup, new_elem ) -  Failure, "" );
     }
-
     return Success;
 }
 
@@ -108,6 +107,8 @@ fill_node ( node* prev, node* new_elem, bool is_yup, bool is_leave )
 static int
 fill_type ( char* sent, bool* is_leave )
 {
+    assert( sent );
+    assert( is_leave );
 
     bool keep_going = true;
     speak( CHANGING_TYPE, strlen( CHANGING_TYPE ) );
@@ -144,7 +145,6 @@ fill_option ( char* sent, bool* is_yup )
     bool keep_going = false;
 
     speak( CHANGING_OPTION, strlen( CHANGING_OPTION ) );
-
     while ( keep_going )
     {
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
@@ -160,9 +160,7 @@ fill_option ( char* sent, bool* is_yup )
             *is_yup = false;
         }
         else
-        {
             printf( "Incorrect option, try again: " );
-        }
     }
     return Success;
 }
@@ -219,8 +217,9 @@ int
 handle_changes ( tree_man* tree )
 {
     assert( tree );
-
+    //------------Initialization----------
     char sent[ MAX_ANSW_SIZE ] = "yup";
+    char tmp_to_add[ MAX_ANSW_SIZE ] = "";
     int ext_stat = ( tree->tree_mmu.areas )? true : init_mmu( tree );
     check( ext_stat - Failure, FAILURE_DETECTED );
 
@@ -229,7 +228,6 @@ handle_changes ( tree_man* tree )
     while ( !strncmp( sent, "yup", 3 ) || !strncmp( "yes", sent, 3 ) )
     {
         //-------------What to add------------
-        char tmp_to_add[ MAX_ANSW_SIZE ] = "";
         printf( "Enter sentence to add: " );
         skip_line();
         check( fgets( tmp_to_add, MAX_ANSW_SIZE, stdin ), "Failed to get value from the stdin " );
@@ -245,7 +243,6 @@ handle_changes ( tree_man* tree )
         add_aft[ strcspn( add_aft, "\n" ) ] = '\0';
 
         check( Failure - proceed_addition( to_add, add_aft, tree ), "Failure detected" );
-
         //-------------Loop condition------------
         speak( REPEAT_CHN, strlen( REPEAT_CHN ) );
         printf( "Enter decision: " );

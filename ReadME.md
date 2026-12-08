@@ -22,7 +22,7 @@ This repo represents a prototype of an simple akinator game, with enabled functi
  - To see a window for better immersion, use -q key for running
  - To turn on voicemode, enter -v and print expected voice
  Example:
- 'Jamie (Premium)'
+   -v 'Jamie (Premium)'
  ```
 ### Debugging
 
@@ -35,7 +35,7 @@ There you can find step by step dump of the current system status with expected 
 ## Structure
 ```
 |
-├── execute.cpp <-- runs programm
+├── execute.cpp <-- runs program
 |
 ├── modes <-- contains assembling func
 |   |

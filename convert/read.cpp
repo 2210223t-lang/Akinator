@@ -8,7 +8,6 @@
 #include <sys/stat.h>
 #include <assert.h>
 
-// #include "../debug/log.h"
 #include "../akin_config.h"
 #include "../debug/debug_utility.h"
 
@@ -38,7 +37,6 @@ read_elem ( char* data, int* offset, node* cell, int cell_offset )
     node* current_cell = cell + cell_offset;
     int temp = 0;
     bool type = *( ( unsigned char* ) data + *offset ) & 128; //< true if node, false if leave
-
     unsigned short length = *( ( unsigned char* ) data + ( *offset )++ ) - type * 128;
 
     current_cell->sentence_size = length;
@@ -50,14 +48,12 @@ read_elem ( char* data, int* offset, node* cell, int cell_offset )
     {
         current_cell->yup = cell + cell_offset;
         temp = read_elem( data, offset, cell, cell_offset );
-        if ( temp == Failure )
-            return Failure;
+        if ( temp == Failure ) return Failure;
         cell_offset = temp;
 
         current_cell->nope = cell + cell_offset;
         temp = read_elem( data, offset, cell, cell_offset );
-        if ( temp == Failure )
-            return Failure;
+        if ( temp == Failure ) return Failure;
         cell_offset = temp;
 
         return cell_offset;
@@ -66,7 +62,6 @@ read_elem ( char* data, int* offset, node* cell, int cell_offset )
     {
         current_cell->nope = NULL;
         current_cell->yup  = NULL;
-
         return cell_offset;
     }
 }
@@ -85,13 +80,11 @@ read_src ( tree_man* src )
     size_t byn_size = Getsize( desc );
 
     char* data = ( char* ) mmap( NULL, byn_size, PROT_READ, MAP_PRIVATE, desc, 0 );
-
     check_tree( ( data == MAP_FAILED ) ? false : true, "Failed to mmap src file in read_src " );
 
     int size = *( ( int* ) data );
 
     struct node* tree = ( node* ) calloc( size, sizeof( node ) );
-
     check_tree( tree, "Failed to allocate tree in read_src " );
 
     //------------Reading into tree------------------

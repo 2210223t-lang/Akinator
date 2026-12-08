@@ -188,9 +188,7 @@ handle_leaves_cmp ( tree_man* tree )
                 printlg( "Comparing mode success.\n\n" );
                 break;
         }
-
         speak( CONTINUE_CMP, strlen( CONTINUE_CMP ) );
-
         scanf( "%127s", sentence );
     }
 }

@@ -90,7 +90,7 @@ guess ( tree_man* tree )
 
     no_answer( tree, curr, sent );
     say_node( curr );
-    //TODO add asking about satisfied r not user with answer
+    //TODO mb add asking about satisfied r not user with answer
     return Success;
 }
 

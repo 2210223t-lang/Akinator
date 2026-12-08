@@ -17,6 +17,7 @@ static char filename[ PATH_MAX ] = "convert/akin.byn";
 static void
 write_tree ( node* node, int fd )
 {
+    assert( node );
 
     unsigned char metadata = 0;
 
@@ -42,6 +43,7 @@ static int
 exit_write ( tree_man* tree, int fd, char* temp_file )
 {
     assert( tree );
+    assert( temp_file );
 
     check( rename( temp_file, filename ) + 1, "Failed to rename resulting file " );
 
@@ -73,7 +75,6 @@ write_save ( tree_man* tree )
         close( fd );
         return Failure;
     }
-
     return Success;
 }
 
