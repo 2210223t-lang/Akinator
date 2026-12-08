@@ -71,12 +71,10 @@ prep_cycle( stack* to_print, size_t num, char answ[ 5 ] )
 {
     assert( to_print );
 
-    print_my( to_print->data[ num ]->sentence, to_print->data[ num ]->sentence_size );
-
     if ( to_print->data[ num ]->yup == to_print->data[ num + 1 ] )
-        memcpy( answ, "yup", 3 );
+        memcpy( answ, "yup", 4 );
     else
-        memcpy( answ, "nop", 3 );
+        memcpy( answ, "nop", 4 );
 
 }
 
@@ -87,31 +85,30 @@ print_dependencies ( stack* high, stack* deep, const char* leave_high, const cha
     assert( high );
     assert( deep );
 
-    char answ[ 5 ] = "yup";
+    char answ[ 4 ] = "";
 
-    for ( int i = 1; i + 1 < deep->size; i++ )
-    {
-        prep_cycle( deep, i, answ );
-
-        if ( i < high->size && deep->data[ i ]->sentence_size == high->data[ i ]->sentence_size &&
-             !strncmp( deep->data[ i ]->sentence, high->data[ i ]->sentence, deep->data[ i ]->sentence_size ) )
-            printf( GRN "--(%s)->" reset, answ );
-        else
-            printf( RED "--(%s)->" reset, answ );
-    }
-    printf( HCYN "%s\n\n" reset, leave_deep );
+    speak( "Both of them have in common: ", strlen( "Both of them have in common: " ) );
 
     for ( int i = 1 ; i + 1 < high->size; i++ )
     {
         prep_cycle( high, i, answ );
+        if ( i != 1 ) speak( "and ", 3 );
 
         if ( deep->data[ i ]->sentence_size == high->data[ i ]->sentence_size &&
              !strncmp( deep->data[ i ]->sentence, high->data[ i ]->sentence, deep->data[ i ]->sentence_size ) )
-            printf( GRN "--(%s)->" reset, answ );
-        else
-            printf( RED "--(%s)->" reset, answ );
+            {
+                if ( !strcmp( answ, "yup" ) )
+                    speak( "are ", strlen( "both are " ) );
+                else
+                    speak( "both aren't ", strlen ( "both aren't " ) );
+                speak( high->data[ i ]->sentence, high->data[ i ]->sentence_size - 1  );
+            }
     }
-    printf( HCYN "%s\n" reset, leave_high );
+    speak( "But also they have differences: \n\n" );
+    speak( "While " );
+
+    while( )
+
 }
 
 

@@ -116,7 +116,6 @@ fill_type ( char* sent, bool* is_leave )
     while ( keep_going )
     {
         check( 1 + scanf( "%127s", sent ), "Failure: can't read from stdin" );
-
         if ( !strcmp( sent, "leave" ) )
         {
             *is_leave = true;
@@ -141,8 +140,10 @@ fill_option ( char* sent, bool* is_yup )
 {
     assert( sent );
     assert( is_yup );
+    printf( "eerror\n\n" );
 
-    bool keep_going = false;
+    bool keep_going = true;
+
 
     speak( CHANGING_OPTION, strlen( CHANGING_OPTION ) );
     while ( keep_going )
@@ -162,6 +163,7 @@ fill_option ( char* sent, bool* is_yup )
         else
             printf( "Incorrect option, try again: " );
     }
+
     return Success;
 }
 
@@ -178,8 +180,8 @@ integrate_node ( node* prev, node* new_elem, tree_man* data )
     bool is_leave = true;
     bool is_yup = false;
 
-    check( fill_type( sent, &is_leave ), "Error in integrating node.\n" );
-    check( fill_option( sent, &is_yup ), "Error in integrating node.\n" );
+    check( fill_type( sent, &is_leave ) - Failure, "Error in integrating node.\n" );
+    check( fill_option( sent, &is_yup ) - Failure, "Error in integrating node.\n" );
     check( fill_node( prev, new_elem, is_yup, is_leave ) - Failure, "Failure: can't fill new node" );
 
     if ( !is_leave )
