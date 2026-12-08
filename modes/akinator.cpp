@@ -77,6 +77,7 @@ guess ( tree_man* tree )
     while ( curr->nope || curr->yup )
     {
         say_node( curr );
+        printf( "Enter answer: " );
         if ( quiz_enabled() )
             quiz_proceed( curr, sent );
         else
@@ -90,6 +91,7 @@ guess ( tree_man* tree )
 
     no_answer( tree, curr, sent );
     say_node( curr );
+    printf( reset );
     //TODO mb add asking about satisfied r not user with answer
     return Success;
 }

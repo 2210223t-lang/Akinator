@@ -59,7 +59,7 @@ say_node ( node* current )
     {
         printf( HCYN );
         my_print( current->sentence, current->sentence_size );
-        printf( reset "\nEnter answer: " );
+        printf( reset "\n" );
         return Success;
     }
 
